@@ -8,6 +8,9 @@
       "skills": {
         "fire": 2
       },
+      "skillElements": [
+        "fire"
+      ],
       "sigil": {
         "type": "royal",
         "rank": "Common"
@@ -19,11 +22,22 @@
       "skills": {
         "water": 1
       },
+      "skillElements": [
+        "water"
+      ],
       "sigil": {
         "type": "swift",
         "rank": "Common"
       }
+    },
+    {
+      "id": "dragon-26",
+      "level": 9,
+      "skills": {},
+      "skillElements": [
+        "water"
+      ]
     }
   ],
-  "updatedAt": "2026-12-21T22:35:08.313Z"
+  "updatedAt": "2026-12-21T23:14:13.250Z"
 }
