@@ -1,0 +1,25 @@
+{
+  "name": "Seiren",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-01",
+      "level": 10,
+      "skills": {},
+      "sigil": {
+        "type": "elemental",
+        "rank": "Hyper"
+      }
+    },
+    {
+      "id": "dragon-02",
+      "level": 10,
+      "skills": {},
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-21T22:21:05.227Z"
+}
