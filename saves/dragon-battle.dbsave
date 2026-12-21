@@ -1,57 +1,14 @@
 {
-  "game": "Dragon Battle",
-  "version": "1.0",
-  "format": "DBSAVE",
   "player": {
     "level": 5,
-    "xp": 204,
-    "coins": 415,
+    "xp": 362,
+    "coins": 35,
     "gems": 0,
-    "food": 2,
+    "food": 3,
     "energy": 0,
-    "energyAt": 1797890675177,
+    "energyAt": 1797891483932,
     "trophies": 0
   },
-  "dragons": [
-    {
-      "id": "dragon-01",
-      "level": 10,
-      "xp": 528,
-      "skills": [
-        "fire"
-      ],
-      "skillLevels": {
-        "fire": 1
-      },
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "elements": [
-        "fire"
-      ],
-      "sigil": {
-        "type": "royal",
-        "rank": "Common"
-      }
-    },
-    {
-      "id": "dragon-02",
-      "level": 10,
-      "xp": 117,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "elements": [
-        "water"
-      ],
-      "sigil": {
-        "type": "swift",
-        "rank": "Common"
-      }
-    }
-  ],
   "inventory": {
     "potions": 0,
     "trinkets": [
@@ -64,14 +21,9 @@
         "name": "ちからのトリンケット",
         "hp": 2,
         "attack": 1
-      },
-      {
-        "name": "ちからのトリンケット",
-        "hp": 2,
-        "attack": 1
       }
     ],
-    "sigilTrinkets": 8,
+    "sigilTrinkets": 5,
     "sigils": {
       "Common": 2,
       "Normal": 0,
@@ -80,8 +32,8 @@
       "Extreme": 0
     },
     "sigilTypes": {
-      "royal": 0,
-      "guardian": 1,
+      "royal": 1,
+      "guardian": 0,
       "vitality": 0,
       "swift": 0,
       "elemental": 0
@@ -91,30 +43,38 @@
     "habitat": 2,
     "training": 1,
     "market": 1,
-    "academy": 2,
+    "academy": 1,
     "temples": {},
     "farm": 3,
-    "gemMine": 1,
+    "gemMine": 3,
     "tree": 1,
-    "mineAt": 1797890956205
+    "mineAt": 1797891407736
   },
   "progress": {
     "wins": 5,
     "battles": 5,
-    "stageUnlocked": 4,
+    "stageUnlocked": 6,
     "stageCleared": [
       1,
       2,
-      3
+      3,
+      4,
+      5
     ],
     "claimed": {}
+  },
+  "settings": {
+    "bgm": true,
+    "sfx": true,
+    "bgmVolume": 35,
+    "sfxVolume": 65
   },
   "arena": {
     "team": [
       "dragon-01",
       "dragon-02"
     ],
-    "name": "Hirochi",
+    "name": "Seiren",
     "seasonSettled": false
   },
   "quests": {
@@ -125,14 +85,13 @@
         "name": "バトルに3回勝つ",
         "goal": 3,
         "progress": 5,
-        "reward": 150,
-        "claimed": true
+        "reward": 150
       },
       {
         "id": "feed",
         "name": "餌を3回あげる",
         "goal": 3,
-        "progress": 56,
+        "progress": 48,
         "reward": 100,
         "claimed": true
       },
@@ -140,7 +99,7 @@
         "id": "farm",
         "name": "農場から食料を受け取る",
         "goal": 1,
-        "progress": 5,
+        "progress": 2,
         "reward": 80,
         "claimed": true
       },
@@ -153,24 +112,57 @@
       }
     ]
   },
-  "settings": {
-    "bgm": true,
-    "sfx": true,
-    "bgmVolume": 35,
-    "sfxVolume": 65
-  },
+  "dragons": [
+    {
+      "id": "dragon-01",
+      "level": 10,
+      "xp": 344,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "elements": [
+        "fire"
+      ],
+      "sigil": {
+        "type": "elemental",
+        "rank": "Hyper"
+      }
+    },
+    {
+      "id": "dragon-02",
+      "level": 10,
+      "xp": 44,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "elements": [
+        "water"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      }
+    }
+  ],
   "stageTeam": [
     "dragon-01",
     "dragon-02"
   ],
+  "game": "Dragon Battle",
+  "version": "1.0",
+  "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-01",
-    "element": "fire",
-    "level": 2,
-    "end": 1797891350867
+    "dragon": "dragon-02",
+    "element": "water",
+    "level": 1,
+    "end": 1797891713681
   },
   "breedingJob": {
-    "id": "dragon-26",
-    "end": 1797894286120
+    "id": "dragon-49",
+    "end": 1797895242882
   }
 }
