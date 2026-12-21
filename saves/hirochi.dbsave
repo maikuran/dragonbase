@@ -4,12 +4,12 @@
   "format": "DBSAVE",
   "player": {
     "level": 5,
-    "xp": 240,
-    "coins": 415,
+    "xp": 420,
+    "coins": 305,
     "gems": 0,
-    "food": 8,
+    "food": 50,
     "energy": 0,
-    "energyAt": 1797890675177,
+    "energyAt": 1797892175177,
     "trophies": 0
   },
   "dragons": [
@@ -37,9 +37,13 @@
     {
       "id": "dragon-02",
       "level": 10,
-      "xp": 417,
-      "skills": [],
-      "skillLevels": {},
+      "xp": 469,
+      "skills": [
+        "water"
+      ],
+      "skillLevels": {
+        "water": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -69,9 +73,14 @@
         "name": "ちからのトリンケット",
         "hp": 2,
         "attack": 1
+      },
+      {
+        "name": "ちからのトリンケット",
+        "hp": 2,
+        "attack": 1
       }
     ],
-    "sigilTrinkets": 8,
+    "sigilTrinkets": 9,
     "sigils": {
       "Common": 2,
       "Normal": 0,
@@ -94,18 +103,19 @@
     "academy": 2,
     "temples": {},
     "farm": 3,
-    "gemMine": 1,
+    "gemMine": 2,
     "tree": 1,
     "mineAt": 1797890956205
   },
   "progress": {
-    "wins": 5,
-    "battles": 5,
-    "stageUnlocked": 4,
+    "wins": 6,
+    "battles": 6,
+    "stageUnlocked": 5,
     "stageCleared": [
       1,
       2,
-      3
+      3,
+      4
     ],
     "claimed": {}
   },
@@ -124,7 +134,7 @@
         "id": "battle",
         "name": "バトルに3回勝つ",
         "goal": 3,
-        "progress": 5,
+        "progress": 6,
         "reward": 150,
         "claimed": true
       },
@@ -166,8 +176,8 @@
   "academyJob": {
     "dragon": "dragon-02",
     "element": "water",
-    "level": 1,
-    "end": 1797892054384
+    "level": 2,
+    "end": 1797893091837
   },
   "breedingJob": {
     "id": "dragon-26",
