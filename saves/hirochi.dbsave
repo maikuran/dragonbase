@@ -163,7 +163,12 @@
     "dragon-01",
     "dragon-02"
   ],
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-02",
+    "element": "water",
+    "level": 1,
+    "end": 1797892054384
+  },
   "breedingJob": {
     "id": "dragon-26",
     "end": 1797894286120
