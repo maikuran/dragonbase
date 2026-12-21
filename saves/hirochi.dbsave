@@ -1,0 +1,171 @@
+{
+  "game": "Dragon Battle",
+  "version": "1.0",
+  "format": "DBSAVE",
+  "player": {
+    "level": 5,
+    "xp": 240,
+    "coins": 415,
+    "gems": 0,
+    "food": 8,
+    "energy": 0,
+    "energyAt": 1797890675177,
+    "trophies": 0
+  },
+  "dragons": [
+    {
+      "id": "dragon-01",
+      "level": 10,
+      "xp": 528,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 2
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "elements": [
+        "fire"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      }
+    },
+    {
+      "id": "dragon-02",
+      "level": 10,
+      "xp": 417,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "elements": [
+        "water"
+      ],
+      "sigil": {
+        "type": "swift",
+        "rank": "Common"
+      }
+    }
+  ],
+  "inventory": {
+    "potions": 0,
+    "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "hp": 2,
+        "attack": 1
+      },
+      {
+        "name": "ちからのトリンケット",
+        "hp": 2,
+        "attack": 1
+      },
+      {
+        "name": "ちからのトリンケット",
+        "hp": 2,
+        "attack": 1
+      }
+    ],
+    "sigilTrinkets": 8,
+    "sigils": {
+      "Common": 2,
+      "Normal": 0,
+      "Hyper": 0,
+      "Super": 0,
+      "Extreme": 0
+    },
+    "sigilTypes": {
+      "royal": 0,
+      "guardian": 1,
+      "vitality": 0,
+      "swift": 0,
+      "elemental": 0
+    }
+  },
+  "island": {
+    "habitat": 2,
+    "training": 1,
+    "market": 1,
+    "academy": 2,
+    "temples": {},
+    "farm": 3,
+    "gemMine": 1,
+    "tree": 1,
+    "mineAt": 1797890956205
+  },
+  "progress": {
+    "wins": 5,
+    "battles": 5,
+    "stageUnlocked": 4,
+    "stageCleared": [
+      1,
+      2,
+      3
+    ],
+    "claimed": {}
+  },
+  "arena": {
+    "team": [
+      "dragon-01",
+      "dragon-02"
+    ],
+    "name": "Hirochi",
+    "seasonSettled": false
+  },
+  "quests": {
+    "day": "Tue Dec 22 2026",
+    "items": [
+      {
+        "id": "battle",
+        "name": "バトルに3回勝つ",
+        "goal": 3,
+        "progress": 5,
+        "reward": 150,
+        "claimed": true
+      },
+      {
+        "id": "feed",
+        "name": "餌を3回あげる",
+        "goal": 3,
+        "progress": 62,
+        "reward": 100,
+        "claimed": true
+      },
+      {
+        "id": "farm",
+        "name": "農場から食料を受け取る",
+        "goal": 1,
+        "progress": 6,
+        "reward": 80,
+        "claimed": true
+      },
+      {
+        "id": "arena",
+        "name": "アリーナに1回挑戦",
+        "goal": 1,
+        "progress": 0,
+        "reward": 120
+      }
+    ]
+  },
+  "settings": {
+    "bgm": true,
+    "sfx": true,
+    "bgmVolume": 35,
+    "sfxVolume": 65
+  },
+  "stageTeam": [
+    "dragon-01",
+    "dragon-02"
+  ],
+  "academyJob": null,
+  "breedingJob": {
+    "id": "dragon-26",
+    "end": 1797894286120
+  }
+}
