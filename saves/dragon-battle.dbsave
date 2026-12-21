@@ -4,11 +4,11 @@
   "format": "DBSAVE",
   "player": {
     "level": 5,
-    "xp": 14,
-    "coins": 245,
+    "xp": 204,
+    "coins": 415,
     "gems": 0,
-    "food": 3,
-    "energy": 1,
+    "food": 2,
+    "energy": 0,
     "energyAt": 1797890675177,
     "trophies": 0
   },
@@ -36,8 +36,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 9,
-      "xp": 335,
+      "level": 10,
+      "xp": 117,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -64,9 +64,14 @@
         "name": "ちからのトリンケット",
         "hp": 2,
         "attack": 1
+      },
+      {
+        "name": "ちからのトリンケット",
+        "hp": 2,
+        "attack": 1
       }
     ],
-    "sigilTrinkets": 7,
+    "sigilTrinkets": 8,
     "sigils": {
       "Common": 2,
       "Normal": 0,
@@ -94,12 +99,13 @@
     "mineAt": 1797890956205
   },
   "progress": {
-    "wins": 4,
-    "battles": 4,
-    "stageUnlocked": 3,
+    "wins": 5,
+    "battles": 5,
+    "stageUnlocked": 4,
     "stageCleared": [
       1,
-      2
+      2,
+      3
     ],
     "claimed": {}
   },
@@ -118,7 +124,7 @@
         "id": "battle",
         "name": "バトルに3回勝つ",
         "goal": 3,
-        "progress": 4,
+        "progress": 5,
         "reward": 150,
         "claimed": true
       },
@@ -126,7 +132,7 @@
         "id": "feed",
         "name": "餌を3回あげる",
         "goal": 3,
-        "progress": 52,
+        "progress": 56,
         "reward": 100,
         "claimed": true
       },
