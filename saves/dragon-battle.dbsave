@@ -2,7 +2,7 @@
   "player": {
     "level": 5,
     "xp": 362,
-    "coins": 35,
+    "coins": 65,
     "gems": 0,
     "food": 3,
     "energy": 0,
@@ -23,7 +23,7 @@
         "attack": 1
       }
     ],
-    "sigilTrinkets": 5,
+    "sigilTrinkets": 6,
     "sigils": {
       "Common": 2,
       "Normal": 0,
@@ -85,7 +85,8 @@
         "name": "バトルに3回勝つ",
         "goal": 3,
         "progress": 5,
-        "reward": 150
+        "reward": 150,
+        "claimed": true
       },
       {
         "id": "feed",
@@ -134,8 +135,12 @@
       "id": "dragon-02",
       "level": 10,
       "xp": 44,
-      "skills": [],
-      "skillLevels": {},
+      "skills": [
+        "water"
+      ],
+      "skillLevels": {
+        "water": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -156,10 +161,10 @@
   "version": "1.0",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-02",
-    "element": "water",
+    "dragon": "dragon-01",
+    "element": "fire",
     "level": 1,
-    "end": 1797891713681
+    "end": 1797891855168
   },
   "breedingJob": {
     "id": "dragon-49",
