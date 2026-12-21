@@ -16,12 +16,14 @@
     {
       "id": "dragon-02",
       "level": 10,
-      "skills": {},
+      "skills": {
+        "water": 1
+      },
       "sigil": {
         "type": "swift",
         "rank": "Common"
       }
     }
   ],
-  "updatedAt": "2026-12-21T22:23:21.863Z"
+  "updatedAt": "2026-12-21T22:35:08.313Z"
 }
