@@ -1,0 +1,27 @@
+{
+  "name": "Hirochi",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-01",
+      "level": 10,
+      "skills": {
+        "fire": 2
+      },
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      }
+    },
+    {
+      "id": "dragon-02",
+      "level": 10,
+      "skills": {},
+      "sigil": {
+        "type": "swift",
+        "rank": "Common"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-21T22:23:21.863Z"
+}
