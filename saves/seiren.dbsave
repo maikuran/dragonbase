@@ -1,0 +1,172 @@
+{
+  "player": {
+    "level": 5,
+    "xp": 362,
+    "coins": 65,
+    "gems": 0,
+    "food": 3,
+    "energy": 0,
+    "energyAt": 1797891483932,
+    "trophies": 0
+  },
+  "inventory": {
+    "potions": 0,
+    "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "hp": 2,
+        "attack": 1
+      },
+      {
+        "name": "ちからのトリンケット",
+        "hp": 2,
+        "attack": 1
+      }
+    ],
+    "sigilTrinkets": 6,
+    "sigils": {
+      "Common": 2,
+      "Normal": 0,
+      "Hyper": 0,
+      "Super": 0,
+      "Extreme": 0
+    },
+    "sigilTypes": {
+      "royal": 1,
+      "guardian": 0,
+      "vitality": 0,
+      "swift": 0,
+      "elemental": 0
+    }
+  },
+  "island": {
+    "habitat": 2,
+    "training": 1,
+    "market": 1,
+    "academy": 1,
+    "temples": {},
+    "farm": 3,
+    "gemMine": 3,
+    "tree": 1,
+    "mineAt": 1797891407736
+  },
+  "progress": {
+    "wins": 5,
+    "battles": 5,
+    "stageUnlocked": 6,
+    "stageCleared": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "claimed": {}
+  },
+  "settings": {
+    "bgm": true,
+    "sfx": true,
+    "bgmVolume": 35,
+    "sfxVolume": 65
+  },
+  "arena": {
+    "team": [
+      "dragon-01",
+      "dragon-02"
+    ],
+    "name": "Seiren",
+    "seasonSettled": false
+  },
+  "quests": {
+    "day": "Tue Dec 22 2026",
+    "items": [
+      {
+        "id": "battle",
+        "name": "バトルに3回勝つ",
+        "goal": 3,
+        "progress": 5,
+        "reward": 150,
+        "claimed": true
+      },
+      {
+        "id": "feed",
+        "name": "餌を3回あげる",
+        "goal": 3,
+        "progress": 48,
+        "reward": 100,
+        "claimed": true
+      },
+      {
+        "id": "farm",
+        "name": "農場から食料を受け取る",
+        "goal": 1,
+        "progress": 2,
+        "reward": 80,
+        "claimed": true
+      },
+      {
+        "id": "arena",
+        "name": "アリーナに1回挑戦",
+        "goal": 1,
+        "progress": 0,
+        "reward": 120
+      }
+    ]
+  },
+  "dragons": [
+    {
+      "id": "dragon-01",
+      "level": 10,
+      "xp": 344,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "elements": [
+        "fire"
+      ],
+      "sigil": {
+        "type": "elemental",
+        "rank": "Hyper"
+      }
+    },
+    {
+      "id": "dragon-02",
+      "level": 10,
+      "xp": 44,
+      "skills": [
+        "water"
+      ],
+      "skillLevels": {
+        "water": 1
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "elements": [
+        "water"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      }
+    }
+  ],
+  "stageTeam": [
+    "dragon-01",
+    "dragon-02"
+  ],
+  "game": "Dragon Battle",
+  "version": "1.0",
+  "format": "DBSAVE",
+  "academyJob": null,
+  "breedingJob": {
+    "id": "dragon-49",
+    "end": 1797895242882
+  }
+}
