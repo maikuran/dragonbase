@@ -1,0 +1,43 @@
+{
+  "name": "かにちゃんさま",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-02",
+      "level": 3,
+      "skills": {},
+      "skillElements": [
+        "water"
+      ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 8,
+      "skills": {
+        "ancient": 1
+      },
+      "skillElements": [
+        "ancient",
+        "ice",
+        "light"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Normal"
+      }
+    },
+    {
+      "id": "dragon-68",
+      "level": 6,
+      "skills": {},
+      "skillElements": [
+        "earth"
+      ],
+      "sigil": {
+        "type": "fortress",
+        "rank": "Common"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-22T11:18:16.481Z"
+}
