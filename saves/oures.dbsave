@@ -1,19 +1,20 @@
 {
   "player": {
-    "level": 6,
-    "xp": 132,
-    "coins": 45,
-    "gems": 2,
-    "food": 9,
+    "level": 7,
+    "xp": 615,
+    "coins": 1120,
+    "gems": 4,
+    "food": 233,
     "energy": 0,
-    "energyAt": 1797945528425,
+    "energyAt": 1797975647285,
     "trophies": 125,
     "giftedLevels": [
       2,
       3,
       4,
       5,
-      6
+      6,
+      7
     ]
   },
   "events": {
@@ -33,15 +34,27 @@
     "academy": 3,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797945721417,
-    "farmStored": 0.9505761111110751,
+    "farmAt": 1797975727289,
+    "farmStored": 84.30022055555551,
     "gemMine": 2,
     "tree": 1,
-    "mineAt": 1797925112488
+    "mineAt": 1797953912488
   },
   "inventory": {
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -71,15 +84,17 @@
     }
   },
   "progress": {
-    "wins": 10,
-    "battles": 10,
-    "stageUnlocked": 6,
+    "wins": 15,
+    "battles": 15,
+    "stageUnlocked": 8,
     "stageCleared": [
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
     ],
     "claimed": {}
   },
@@ -102,47 +117,43 @@
     "seasonSettled": false
   },
   "quests": {
-    "day": "Tue Dec 22 2026",
+    "day": "Wed Dec 23 2026",
     "items": [
       {
         "id": "battle",
-        "name": "バトルに3回勝つ",
+        "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 10,
-        "reward": 150,
-        "claimed": true
+        "progress": 0,
+        "reward": 150
       },
       {
         "id": "feed",
-        "name": "ドラゴンに餌を3回あげる",
+        "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 51,
-        "reward": 40,
-        "claimed": true
+        "progress": 0,
+        "reward": 40
       },
       {
         "id": "farm",
-        "name": "農場から食料を受け取る",
+        "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 3,
-        "reward": 35,
-        "claimed": true
+        "progress": 0,
+        "reward": 35
       },
       {
         "id": "arena",
-        "name": "アリーナに1回挑戦",
+        "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 5,
-        "reward": 120,
-        "claimed": true
+        "progress": 0,
+        "reward": 120
       }
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 7,
-      "xp": 168,
+      "level": 8,
+      "xp": 117,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -163,8 +174,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 7,
-      "xp": 168,
+      "level": 8,
+      "xp": 117,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -222,7 +233,7 @@
     {
       "id": "dragon-61",
       "level": 10,
-      "xp": 244,
+      "xp": 528,
       "skills": [
         "ancient",
         "ice"
@@ -311,7 +322,33 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ]
+    },
+    {
+      "id": "dragon-13",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ]
     }
   ],
   "stageTeam": [
