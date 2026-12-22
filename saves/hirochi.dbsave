@@ -4,13 +4,13 @@
   "format": "DBSAVE",
   "player": {
     "level": 11,
-    "xp": 160,
-    "coins": 16,
+    "xp": 520,
+    "coins": 516,
     "gems": 1,
-    "food": 95,
+    "food": 195,
     "energy": 0,
-    "energyAt": 1797934158538,
-    "trophies": 25,
+    "energyAt": 1797944505829,
+    "trophies": 150,
     "giftedLevels": [
       2,
       3,
@@ -95,10 +95,12 @@
       "level": 10,
       "xp": 528,
       "skills": [
-        "water"
+        "water",
+        "dark"
       ],
       "skillLevels": {
-        "water": 1
+        "water": 1,
+        "dark": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -254,8 +256,8 @@
     },
     {
       "id": "dragon-13",
-      "level": 1,
-      "xp": 0,
+      "level": 2,
+      "xp": 20,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -314,7 +316,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ]
     },
     {
       "id": "dragon-19",
@@ -324,7 +334,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ]
     }
   ],
   "inventory": {
@@ -332,6 +350,34 @@
     "trinkets": [
       {
         "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
         "quality": "normal"
       }
     ],
@@ -365,15 +411,15 @@
     "academy": 3,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797934242601,
-    "farmStored": 60.507538888888874,
+    "farmAt": 1797944638882,
+    "farmStored": 89.38609722222222,
     "gemMine": 2,
     "tree": 1,
     "mineAt": 1797919756205
   },
   "progress": {
-    "wins": 18,
-    "battles": 18,
+    "wins": 23,
+    "battles": 23,
     "stageUnlocked": 14,
     "stageCleared": [
       1,
@@ -394,9 +440,9 @@
   },
   "arena": {
     "team": [
-      "dragon-01",
-      "dragon-61",
-      "dragon-13"
+      "dragon-54",
+      "dragon-65",
+      "dragon-61"
     ],
     "name": "Hirochi",
     "seasonSettled": false
@@ -408,7 +454,7 @@
         "id": "battle",
         "name": "バトルに3回勝つ",
         "goal": 3,
-        "progress": 18,
+        "progress": 23,
         "reward": 150,
         "claimed": true
       },
@@ -432,7 +478,7 @@
         "id": "arena",
         "name": "アリーナに1回挑戦",
         "goal": 1,
-        "progress": 1,
+        "progress": 6,
         "reward": 120,
         "claimed": true
       }
@@ -452,12 +498,7 @@
     "dragon-65",
     "dragon-61"
   ],
-  "academyJob": {
-    "dragon": "dragon-54",
-    "element": "dark",
-    "level": 1,
-    "end": 1797934263906
-  },
+  "academyJob": null,
   "breedingJob": null,
   "events": {
     "christmas2026": {
