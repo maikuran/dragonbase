@@ -2,7 +2,7 @@
   "player": {
     "level": 6,
     "xp": 451,
-    "coins": 492,
+    "coins": 12,
     "gems": 4,
     "food": 6,
     "energy": 0,
@@ -39,8 +39,8 @@
       }
     },
     "farm": 3,
-    "farmAt": 1797975299538,
-    "farmStored": 0.8612994444444098,
+    "farmAt": 1797975389538,
+    "farmStored": 1.1112994444444098,
     "gemMine": 2,
     "tree": 2,
     "mineAt": 1797971291593
@@ -65,7 +65,7 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 6,
+    "sigilTrinkets": 10,
     "sigils": {
       "Common": 1,
       "Normal": 0,
@@ -299,10 +299,12 @@
       "level": 9,
       "xp": 21,
       "skills": [
-        "wind"
+        "wind",
+        "thunder"
       ],
       "skillLevels": {
-        "wind": 1
+        "wind": 1,
+        "thunder": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -346,10 +348,5 @@
   "game": "Dragon Battle",
   "version": "1.0",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-67",
-    "element": "thunder",
-    "level": 1,
-    "end": 1797975308026
-  }
+  "academyJob": null
 }
