@@ -1,12 +1,12 @@
 {
   "player": {
     "level": 5,
-    "xp": 68,
+    "xp": 74,
     "coins": 61,
-    "gems": 0,
-    "food": 6,
+    "gems": 4,
+    "food": 5,
     "energy": 0,
-    "energyAt": 1797937569564,
+    "energyAt": 1797975591668,
     "trophies": 0,
     "giftedLevels": [
       2,
@@ -32,12 +32,12 @@
     "academy": 3,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797938150707,
-    "farmStored": 61.14141333333334,
+    "farmAt": 1797975671351,
+    "farmStored": 120,
     "gemMine": 2,
     "tree": 1,
-    "mineAt": 1797916177996,
-    "treeAt": 1797937781401
+    "mineAt": 1797973777996,
+    "treeAt": 1797970181401
   },
   "inventory": {
     "potions": 0,
@@ -102,34 +102,32 @@
     "seasonSettled": false
   },
   "quests": {
-    "day": "Tue Dec 22 2026",
+    "day": "Wed Dec 23 2026",
     "items": [
       {
         "id": "battle",
-        "name": "バトルに3回勝つ",
+        "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 5,
-        "reward": 150,
-        "claimed": true
+        "progress": 0,
+        "reward": 150
       },
       {
         "id": "feed",
-        "name": "ドラゴンに餌を3回与える",
+        "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 35,
-        "reward": 40,
-        "claimed": true
+        "progress": 1,
+        "reward": 40
       },
       {
         "id": "farm",
-        "name": "農場から食料を受け取る",
+        "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
         "progress": 0,
         "reward": 35
       },
       {
         "id": "arena",
-        "name": "アリーナに1回挑戦",
+        "name": "アリーナに1かいちょうせん",
         "goal": 1,
         "progress": 0,
         "reward": 120
@@ -181,7 +179,7 @@
         "ancient"
       ],
       "skillLevels": {
-        "ancient": 1
+        "ancient": 2
       },
       "masteries": {},
       "trinkets": [],
@@ -204,7 +202,7 @@
     {
       "id": "dragon-68",
       "level": 6,
-      "xp": 17,
+      "xp": 67,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -311,7 +309,7 @@
   "academyJob": {
     "dragon": "dragon-61",
     "element": "ancient",
-    "level": 2,
-    "end": 1797938730293
+    "level": 3,
+    "end": 1797979167316
   }
 }
