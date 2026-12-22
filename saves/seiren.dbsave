@@ -70,8 +70,8 @@
       }
     },
     "farm": 3,
-    "farmAt": 1797977859023,
-    "farmStored": 0.09278333333336715,
+    "farmAt": 1797978669917,
+    "farmStored": 2.3452666666667015,
     "gemMine": 3,
     "tree": 1,
     "mineAt": 1797977807736
@@ -161,7 +161,7 @@
         "fire"
       ],
       "skillLevels": {
-        "fire": 2
+        "fire": 3
       },
       "masteries": {},
       "trinkets": [],
@@ -459,10 +459,10 @@
   "version": "1.0",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-01",
-    "element": "fire",
-    "level": 3,
-    "end": 1797978103608
+    "dragon": "dragon-61",
+    "element": "ancient",
+    "level": 2,
+    "end": 1797979237835
   },
   "breedingJob": null,
   "events": {
