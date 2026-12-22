@@ -1,10 +1,10 @@
 {
   "player": {
     "level": 9,
-    "xp": 725,
-    "coins": 468,
+    "xp": 422,
+    "coins": 175,
     "gems": 3,
-    "food": 69,
+    "food": 4,
     "energy": 0,
     "energyAt": 1797935230464,
     "trophies": 0,
@@ -52,16 +52,16 @@
     "academy": 3,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797935476522,
-    "farmStored": 5.363613888888882,
+    "farmAt": 1797935750604,
+    "farmStored": 6.12495277777777,
     "gemMine": 3,
     "tree": 1,
     "mineAt": 1797920207736
   },
   "progress": {
-    "wins": 15,
-    "battles": 16,
-    "stageUnlocked": 14,
+    "wins": 14,
+    "battles": 15,
+    "stageUnlocked": 13,
     "stageCleared": [
       1,
       2,
@@ -74,8 +74,7 @@
       9,
       10,
       11,
-      12,
-      13
+      12
     ],
     "claimed": {}
   },
@@ -104,7 +103,7 @@
         "id": "battle",
         "name": "バトルに3回勝つ",
         "goal": 3,
-        "progress": 15,
+        "progress": 14,
         "reward": 150,
         "claimed": true
       },
@@ -278,7 +277,7 @@
     {
       "id": "dragon-61",
       "level": 10,
-      "xp": 464,
+      "xp": 385,
       "skills": [
         "ancient"
       ],
