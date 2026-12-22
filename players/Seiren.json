@@ -1,12 +1,12 @@
 {
   "name": "Seiren",
-  "trophies": 100,
+  "trophies": 88,
   "team": [
     {
       "id": "dragon-01",
       "level": 10,
       "skills": {
-        "fire": 1
+        "fire": 2
       },
       "skillElements": [
         "fire"
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T12:56:32.696Z"
+  "updatedAt": "2026-12-22T21:23:14.556Z"
 }
