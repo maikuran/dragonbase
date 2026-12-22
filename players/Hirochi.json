@@ -10,11 +10,7 @@
       },
       "skillElements": [
         "fire"
-      ],
-      "sigil": {
-        "type": "royal",
-        "rank": "Common"
-      }
+      ]
     },
     {
       "id": "dragon-61",
@@ -26,7 +22,11 @@
         "ancient",
         "ice",
         "light"
-      ]
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      }
     },
     {
       "id": "dragon-13",
@@ -37,5 +37,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T03:36:18.477Z"
+  "updatedAt": "2026-12-22T03:37:44.952Z"
 }
