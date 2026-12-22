@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-01",
-      "level": 1,
+      "level": 4,
       "skills": {},
       "skillElements": [
         "fire"
@@ -12,12 +12,28 @@
     },
     {
       "id": "dragon-02",
-      "level": 1,
+      "level": 3,
       "skills": {},
       "skillElements": [
         "water"
       ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 7,
+      "skills": {
+        "ancient": 1
+      },
+      "skillElements": [
+        "ancient",
+        "ice",
+        "light"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      }
     }
   ],
-  "updatedAt": "2026-12-22T04:29:23.406Z"
+  "updatedAt": "2026-12-22T04:33:57.263Z"
 }
