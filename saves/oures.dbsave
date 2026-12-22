@@ -1,13 +1,13 @@
 {
   "player": {
     "level": 8,
-    "xp": 101,
-    "coins": 320,
+    "xp": 207,
+    "coins": 20,
     "gems": 4,
-    "food": 7,
+    "food": 4,
     "energy": 0,
-    "energyAt": 1797975647285,
-    "trophies": 125,
+    "energyAt": 1797977147285,
+    "trophies": 150,
     "giftedLevels": [
       2,
       3,
@@ -41,8 +41,8 @@
       }
     },
     "farm": 3,
-    "farmAt": 1797975832324,
-    "farmStored": 0.5919844444443988,
+    "farmAt": 1797978416095,
+    "farmStored": 0.7691261111110659,
     "gemMine": 2,
     "tree": 1,
     "mineAt": 1797953912488
@@ -50,6 +50,14 @@
   "inventory": {
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -91,8 +99,8 @@
     }
   },
   "progress": {
-    "wins": 15,
-    "battles": 15,
+    "wins": 16,
+    "battles": 16,
     "stageUnlocked": 8,
     "stageCleared": [
       1,
@@ -130,28 +138,28 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 0,
+        "progress": 1,
         "reward": 150
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 31,
+        "progress": 34,
         "reward": 40
       },
       {
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 1,
+        "progress": 2,
         "reward": 35
       },
       {
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 120
       }
     ]
@@ -160,7 +168,7 @@
     {
       "id": "dragon-01",
       "level": 8,
-      "xp": 117,
+      "xp": 207,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -182,7 +190,7 @@
     {
       "id": "dragon-02",
       "level": 8,
-      "xp": 117,
+      "xp": 157,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -240,7 +248,7 @@
     {
       "id": "dragon-61",
       "level": 13,
-      "xp": 297,
+      "xp": 577,
       "skills": [
         "ancient",
         "ice"
@@ -365,7 +373,16 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind",
+        "thunder"
+      ]
     },
     {
       "id": "dragon-14",
@@ -375,7 +392,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ]
     }
   ],
   "stageTeam": [
