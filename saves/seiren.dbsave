@@ -1,13 +1,13 @@
 {
   "player": {
     "level": 10,
-    "xp": 697,
+    "xp": 791,
     "coins": 83,
-    "gems": 6,
-    "food": 9,
+    "gems": 9,
+    "food": 2,
     "energy": 0,
-    "energyAt": 1797976029073,
-    "trophies": 213,
+    "energyAt": 1797977529073,
+    "trophies": 238,
     "giftedLevels": [
       2,
       3,
@@ -70,15 +70,15 @@
       }
     },
     "farm": 3,
-    "farmAt": 1797977003402,
-    "farmStored": 0.7160583333333671,
+    "farmAt": 1797977859023,
+    "farmStored": 0.09278333333336715,
     "gemMine": 3,
     "tree": 1,
-    "mineAt": 1797949007736
+    "mineAt": 1797977807736
   },
   "progress": {
-    "wins": 24,
-    "battles": 26,
+    "wins": 25,
+    "battles": 27,
     "stageUnlocked": 14,
     "stageCleared": [
       1,
@@ -122,7 +122,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 5,
+        "progress": 6,
         "reward": 150,
         "claimed": true
       },
@@ -130,7 +130,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 19,
+        "progress": 22,
         "reward": 40,
         "claimed": true
       },
@@ -138,7 +138,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 1,
+        "progress": 2,
         "reward": 35,
         "claimed": true
       },
@@ -146,7 +146,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 5,
+        "progress": 6,
         "reward": 120,
         "claimed": true
       }
@@ -296,8 +296,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 12,
-      "xp": 466,
+      "level": 13,
+      "xp": 32,
       "skills": [
         "ancient"
       ],
