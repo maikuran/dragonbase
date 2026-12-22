@@ -1,12 +1,12 @@
 {
   "player": {
     "level": 5,
-    "xp": 74,
+    "xp": 146,
     "coins": 61,
     "gems": 4,
     "food": 5,
     "energy": 0,
-    "energyAt": 1797975591668,
+    "energyAt": 1797977091668,
     "trophies": 0,
     "giftedLevels": [
       2,
@@ -18,10 +18,12 @@
   "events": {
     "christmas2026": {
       "claimedDays": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "claimedIds": [
-        "dragon-68"
+        "dragon-68",
+        "dragon-65"
       ]
     }
   },
@@ -32,8 +34,8 @@
     "academy": 3,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797975671351,
-    "farmStored": 120,
+    "farmAt": 1797977211888,
+    "farmStored": 0.00855,
     "gemMine": 2,
     "tree": 1,
     "mineAt": 1797973777996,
@@ -72,7 +74,7 @@
   },
   "progress": {
     "wins": 5,
-    "battles": 5,
+    "battles": 6,
     "stageUnlocked": 6,
     "stageCleared": [
       1,
@@ -115,14 +117,14 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 1,
+        "progress": 13,
         "reward": 40
       },
       {
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 35
       },
       {
@@ -173,8 +175,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 8,
-      "xp": 253,
+      "level": 9,
+      "xp": 446,
       "skills": [
         "ancient"
       ],
@@ -296,6 +298,16 @@
       "elements": [
         "ice"
       ]
+    },
+    {
+      "id": "dragon-65",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
