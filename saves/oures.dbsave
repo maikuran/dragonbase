@@ -1,8 +1,8 @@
 {
   "player": {
     "level": 6,
-    "xp": 128,
-    "coins": 145,
+    "xp": 132,
+    "coins": 45,
     "gems": 2,
     "food": 9,
     "energy": 0,
@@ -33,8 +33,8 @@
     "academy": 3,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797945646417,
-    "farmStored": 0.7422427777777418,
+    "farmAt": 1797945721417,
+    "farmStored": 0.9505761111110751,
     "gemMine": 2,
     "tree": 1,
     "mineAt": 1797925112488
@@ -47,7 +47,7 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 2,
+    "sigilTrinkets": 3,
     "sigils": {
       "Common": 1,
       "Normal": 0,
@@ -133,7 +133,8 @@
         "name": "アリーナに1回挑戦",
         "goal": 1,
         "progress": 5,
-        "reward": 120
+        "reward": 120,
+        "claimed": true
       }
     ]
   },
@@ -185,7 +186,7 @@
     {
       "id": "dragon-03",
       "level": 1,
-      "xp": 0,
+      "xp": 35,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
