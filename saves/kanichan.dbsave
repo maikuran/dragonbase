@@ -4,10 +4,10 @@
     "xp": 248,
     "coins": 56,
     "gems": 4,
-    "food": 0,
+    "food": 8,
     "energy": 0,
-    "energyAt": 1797978591668,
-    "trophies": 25,
+    "energyAt": 1797980091668,
+    "trophies": 13,
     "giftedLevels": [
       2,
       3,
@@ -34,18 +34,30 @@
     "academy": 3,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797979293599,
-    "farmStored": 0.7910805555555552,
+    "farmAt": 1797981016227,
+    "farmStored": 0.5761583333333329,
     "gemMine": 2,
     "tree": 1,
     "mineAt": 1797973777996,
-    "treeAt": 1797970181401
+    "treeAt": 1797980981401
   },
   "inventory": {
     "potions": 0,
     "trinkets": [
       {
         "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
         "quality": "normal"
       },
       {
@@ -82,7 +94,7 @@
   },
   "progress": {
     "wins": 6,
-    "battles": 7,
+    "battles": 8,
     "stageUnlocked": 6,
     "stageCleared": [
       1,
@@ -133,7 +145,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 2,
+        "progress": 3,
         "reward": 35,
         "claimed": true
       },
