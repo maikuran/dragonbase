@@ -1,0 +1,289 @@
+{
+  "player": {
+    "level": 4,
+    "xp": 201,
+    "coins": 682,
+    "gems": 10,
+    "food": 80,
+    "energy": 5,
+    "energyAt": 1797934801618,
+    "trophies": 0,
+    "giftedLevels": [
+      2,
+      3,
+      4
+    ]
+  },
+  "events": {
+    "christmas2026": {
+      "claimedDays": [],
+      "claimedIds": []
+    }
+  },
+  "island": {
+    "habitat": 2,
+    "training": 2,
+    "market": 1,
+    "academy": 2,
+    "temples": {},
+    "farm": 2,
+    "farmAt": 1797935899963,
+    "farmStored": 49.434703333333324,
+    "gemMine": 1,
+    "tree": 2,
+    "mineAt": 1797913691593
+  },
+  "inventory": {
+    "potions": 0,
+    "trinkets": [
+      {
+        "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "力のトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "力のトリンケット",
+        "quality": "normal"
+      }
+    ],
+    "sigilTrinkets": 6,
+    "sigils": {
+      "Common": 1,
+      "Normal": 0,
+      "Hyper": 0,
+      "Super": 0,
+      "Extreme": 0
+    },
+    "sigilTypes": {
+      "royal": 0,
+      "guardian": 0,
+      "vitality": 0,
+      "swift": 0,
+      "elemental": 0,
+      "berserk": 0,
+      "fortune": 0,
+      "recovery": 0,
+      "piercing": 0,
+      "resonance": 0,
+      "fortress": 0,
+      "vampire": 0
+    }
+  },
+  "progress": {
+    "wins": 4,
+    "battles": 5,
+    "stageUnlocked": 5,
+    "stageCleared": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "claimed": {}
+  },
+  "settings": {
+    "bgm": true,
+    "sfx": true,
+    "bgmVolume": 35,
+    "sfxVolume": 65,
+    "savePath": "saves/Dragon_Battle_v1.0.dbsave",
+    "githubPath": "saves/hachiware.dbsave",
+    "githubBranch": "main"
+  },
+  "arena": {
+    "team": [
+      "dragon-01",
+      "dragon-02",
+      "dragon-61"
+    ],
+    "name": "Hachiware",
+    "seasonSettled": false
+  },
+  "quests": {
+    "day": "Tue Dec 22 2026",
+    "items": [
+      {
+        "id": "battle",
+        "name": "バトルに3回勝つ",
+        "goal": 3,
+        "progress": 4,
+        "reward": 150,
+        "claimed": true
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンに餌を3回与える",
+        "goal": 3,
+        "progress": 23,
+        "reward": 40,
+        "claimed": true
+      },
+      {
+        "id": "farm",
+        "name": "農場から食料を受け取る",
+        "goal": 1,
+        "progress": 0,
+        "reward": 35
+      },
+      {
+        "id": "arena",
+        "name": "アリーナに1回挑戦",
+        "goal": 1,
+        "progress": 0,
+        "reward": 120
+      }
+    ]
+  },
+  "dragons": [
+    {
+      "id": "dragon-01",
+      "level": 4,
+      "xp": 138,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ]
+    },
+    {
+      "id": "dragon-02",
+      "level": 3,
+      "xp": 31,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "water"
+      ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 7,
+      "xp": 203,
+      "skills": [
+        "ancient"
+      ],
+      "skillLevels": {
+        "ancient": 2
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient",
+        "ice",
+        "light"
+      ]
+    },
+    {
+      "id": "dragon-03",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ]
+    },
+    {
+      "id": "dragon-05",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ]
+    },
+    {
+      "id": "dragon-06",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ]
+    }
+  ],
+  "stageTeam": [
+    "dragon-01",
+    "dragon-02",
+    "dragon-61"
+  ],
+  "game": "Dragon Battle",
+  "version": "1.0",
+  "format": "DBSAVE",
+  "academyJob": null
+}
