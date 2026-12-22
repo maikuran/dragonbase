@@ -4,12 +4,12 @@
   "format": "DBSAVE",
   "player": {
     "level": 12,
-    "xp": 114,
-    "coins": 344,
+    "xp": 463,
+    "coins": 742,
     "gems": 3,
-    "food": 193,
+    "food": 354,
     "energy": 0,
-    "energyAt": 1797974789126,
+    "energyAt": 1797976289126,
     "trophies": 250,
     "giftedLevels": [
       2,
@@ -312,7 +312,7 @@
     {
       "id": "dragon-17",
       "level": 6,
-      "xp": 17,
+      "xp": 167,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -353,7 +353,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ]
     },
     {
       "id": "dragon-22",
@@ -363,12 +371,24 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ]
     }
   ],
   "inventory": {
     "potions": 13,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -416,16 +436,16 @@
     "academy": 4,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797974907305,
-    "farmStored": 120,
+    "farmAt": 1797976841180,
+    "farmStored": 0.22689166666666666,
     "gemMine": 2,
     "tree": 1,
     "mineAt": 1797948556205
   },
   "progress": {
-    "wins": 28,
-    "battles": 28,
-    "stageUnlocked": 15,
+    "wins": 29,
+    "battles": 29,
+    "stageUnlocked": 16,
     "stageCleared": [
       1,
       2,
@@ -440,7 +460,8 @@
       11,
       12,
       13,
-      14
+      14,
+      15
     ],
     "claimed": {}
   },
@@ -460,7 +481,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 5,
+        "progress": 6,
         "reward": 150,
         "claimed": true
       },
@@ -468,15 +489,17 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 0,
-        "reward": 40
+        "progress": 3,
+        "reward": 40,
+        "claimed": true
       },
       {
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 0,
-        "reward": 35
+        "progress": 1,
+        "reward": 35,
+        "claimed": true
       },
       {
         "id": "arena",
