@@ -1,10 +1,10 @@
 {
   "player": {
     "level": 7,
-    "xp": 201,
+    "xp": 207,
     "coins": 97,
     "gems": 4,
-    "food": 7,
+    "food": 0,
     "energy": 0,
     "energyAt": 1797979661650,
     "trophies": 300,
@@ -40,8 +40,8 @@
       }
     },
     "farm": 3,
-    "farmAt": 1797979808231,
-    "farmStored": 0.3854466666666338,
+    "farmAt": 1797981060727,
+    "farmStored": 0.8646022222221893,
     "gemMine": 2,
     "tree": 2,
     "mineAt": 1797971291593
@@ -126,7 +126,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 38,
+        "progress": 39,
         "reward": 40,
         "claimed": true
       },
@@ -134,7 +134,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 4,
+        "progress": 5,
         "reward": 35,
         "claimed": true
       },
@@ -291,8 +291,8 @@
     },
     {
       "id": "dragon-67",
-      "level": 9,
-      "xp": 456,
+      "level": 10,
+      "xp": 39,
       "skills": [
         "wind",
         "thunder"
@@ -358,7 +358,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ]
     }
   ],
   "stageTeam": [
