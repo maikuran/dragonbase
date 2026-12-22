@@ -1,17 +1,18 @@
 {
   "player": {
-    "level": 4,
-    "xp": 201,
-    "coins": 682,
+    "level": 5,
+    "xp": 15,
+    "coins": 322,
     "gems": 10,
-    "food": 80,
-    "energy": 5,
-    "energyAt": 1797934801618,
+    "food": 37,
+    "energy": 0,
+    "energyAt": 1797937543893,
     "trophies": 0,
     "giftedLevels": [
       2,
       3,
-      4
+      4,
+      5
     ]
   },
   "events": {
@@ -26,10 +27,10 @@
     "market": 1,
     "academy": 2,
     "temples": {},
-    "farm": 2,
-    "farmAt": 1797935899963,
-    "farmStored": 49.434703333333324,
-    "gemMine": 1,
+    "farm": 3,
+    "farmAt": 1797937984660,
+    "farmStored": 6.2088605555555425,
+    "gemMine": 2,
     "tree": 2,
     "mineAt": 1797913691593
   },
@@ -93,8 +94,8 @@
     }
   },
   "progress": {
-    "wins": 4,
-    "battles": 5,
+    "wins": 5,
+    "battles": 6,
     "stageUnlocked": 5,
     "stageCleared": [
       1,
@@ -129,7 +130,7 @@
         "id": "battle",
         "name": "バトルに3回勝つ",
         "goal": 3,
-        "progress": 4,
+        "progress": 5,
         "reward": 150,
         "claimed": true
       },
@@ -137,7 +138,7 @@
         "id": "feed",
         "name": "ドラゴンに餌を3回与える",
         "goal": 3,
-        "progress": 23,
+        "progress": 35,
         "reward": 40,
         "claimed": true
       },
@@ -145,8 +146,9 @@
         "id": "farm",
         "name": "農場から食料を受け取る",
         "goal": 1,
-        "progress": 0,
-        "reward": 35
+        "progress": 1,
+        "reward": 35,
+        "claimed": true
       },
       {
         "id": "arena",
@@ -161,7 +163,7 @@
     {
       "id": "dragon-01",
       "level": 4,
-      "xp": 138,
+      "xp": 181,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -179,7 +181,7 @@
     {
       "id": "dragon-02",
       "level": 3,
-      "xp": 31,
+      "xp": 74,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -196,13 +198,15 @@
     },
     {
       "id": "dragon-61",
-      "level": 7,
-      "xp": 203,
+      "level": 9,
+      "xp": 89,
       "skills": [
-        "ancient"
+        "ancient",
+        "ice"
       ],
       "skillLevels": {
-        "ancient": 2
+        "ancient": 2,
+        "ice": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -275,6 +279,16 @@
       "elements": [
         "dark"
       ]
+    },
+    {
+      "id": "dragon-08",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
