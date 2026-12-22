@@ -1,6 +1,6 @@
 {
   "name": "Seiren",
-  "trophies": 50,
+  "trophies": 75,
   "team": [
     {
       "id": "dragon-01",
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T12:55:15.037Z"
+  "updatedAt": "2026-12-22T12:55:41.691Z"
 }
