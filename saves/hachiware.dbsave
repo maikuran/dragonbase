@@ -1,27 +1,30 @@
 {
   "player": {
-    "level": 5,
-    "xp": 51,
-    "coins": 22,
-    "gems": 10,
-    "food": 3,
+    "level": 6,
+    "xp": 451,
+    "coins": 492,
+    "gems": 4,
+    "food": 6,
     "energy": 0,
-    "energyAt": 1797937543893,
-    "trophies": 0,
+    "energyAt": 1797975161650,
+    "trophies": 250,
     "giftedLevels": [
       2,
       3,
       4,
-      5
+      5,
+      6
     ]
   },
   "events": {
     "christmas2026": {
       "claimedDays": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "claimedIds": [
-        "dragon-67"
+        "dragon-67",
+        "dragon-66"
       ]
     }
   },
@@ -30,27 +33,35 @@
     "training": 2,
     "market": 1,
     "academy": 2,
-    "temples": {},
+    "temples": {
+      "wind": {
+        "level": 1
+      }
+    },
     "farm": 3,
-    "farmAt": 1797938074663,
-    "farmStored": 0.45886888888887567,
+    "farmAt": 1797975299538,
+    "farmStored": 0.8612994444444098,
     "gemMine": 2,
     "tree": 2,
-    "mineAt": 1797913691593
+    "mineAt": 1797971291593
   },
   "inventory": {
     "potions": 0,
     "trinkets": [
       {
-        "name": "力のトリンケット",
+        "name": "ちからのトリンケット",
         "quality": "normal"
       },
       {
-        "name": "力のトリンケット",
+        "name": "ちからのトリンケット",
         "quality": "normal"
       },
       {
-        "name": "力のトリンケット",
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
         "quality": "normal"
       }
     ],
@@ -78,8 +89,8 @@
     }
   },
   "progress": {
-    "wins": 5,
-    "battles": 6,
+    "wins": 15,
+    "battles": 16,
     "stageUnlocked": 5,
     "stageCleared": [
       1,
@@ -100,54 +111,53 @@
   },
   "arena": {
     "team": [
-      "dragon-01",
       "dragon-02",
-      "dragon-61"
+      "dragon-61",
+      "dragon-67"
     ],
     "name": "Hachiware",
     "seasonSettled": false
   },
   "quests": {
-    "day": "Tue Dec 22 2026",
+    "day": "Wed Dec 23 2026",
     "items": [
       {
         "id": "battle",
-        "name": "バトルに3回勝つ",
+        "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 5,
+        "progress": 10,
         "reward": 150,
         "claimed": true
       },
       {
         "id": "feed",
-        "name": "ドラゴンに餌を3回与える",
+        "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 39,
-        "reward": 40,
-        "claimed": true
+        "progress": 30,
+        "reward": 40
       },
       {
         "id": "farm",
-        "name": "農場から食料を受け取る",
+        "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 2,
-        "reward": 35,
-        "claimed": true
+        "progress": 1,
+        "reward": 35
       },
       {
         "id": "arena",
-        "name": "アリーナに1回挑戦",
+        "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 0,
-        "reward": 120
+        "progress": 10,
+        "reward": 120,
+        "claimed": true
       }
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 4,
-      "xp": 181,
+      "level": 6,
+      "xp": 150,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -164,8 +174,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 3,
-      "xp": 74,
+      "level": 5,
+      "xp": 141,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -182,15 +192,17 @@
     },
     {
       "id": "dragon-61",
-      "level": 9,
-      "xp": 89,
+      "level": 10,
+      "xp": 22,
       "skills": [
         "ancient",
-        "ice"
+        "ice",
+        "light"
       ],
       "skillLevels": {
         "ancient": 2,
-        "ice": 1
+        "ice": 1,
+        "light": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -272,12 +284,53 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ]
     },
     {
       "id": "dragon-67",
-      "level": 4,
-      "xp": 3,
+      "level": 9,
+      "xp": 21,
+      "skills": [
+        "wind"
+      ],
+      "skillLevels": {
+        "wind": 1
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 2,
+        "attack": 1,
+        "defense": 0
+      },
+      "elements": [
+        "wind",
+        "thunder"
+      ]
+    },
+    {
+      "id": "dragon-66",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-11",
+      "level": 1,
+      "xp": 0,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -294,9 +347,9 @@
   "version": "1.0",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-61",
-    "element": "light",
+    "dragon": "dragon-67",
+    "element": "thunder",
     "level": 1,
-    "end": 1797938160389
+    "end": 1797975308026
   }
 }
