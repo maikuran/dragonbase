@@ -3,14 +3,14 @@
   "version": "1.0",
   "format": "DBSAVE",
   "player": {
-    "level": 11,
-    "xp": 520,
-    "coins": 516,
-    "gems": 1,
-    "food": 195,
+    "level": 12,
+    "xp": 114,
+    "coins": 344,
+    "gems": 3,
+    "food": 193,
     "energy": 0,
-    "energyAt": 1797944505829,
-    "trophies": 150,
+    "energyAt": 1797974789126,
+    "trophies": 250,
     "giftedLevels": [
       2,
       3,
@@ -21,7 +21,8 @@
       8,
       9,
       10,
-      11
+      11,
+      12
     ]
   },
   "dragons": [
@@ -245,8 +246,8 @@
       },
       "trinketEnhancements": {
         "hp": 0,
-        "attack": 1,
-        "defense": 0
+        "attack": 2,
+        "defense": 1
       },
       "elements": [
         "ancient",
@@ -310,8 +311,8 @@
     },
     {
       "id": "dragon-17",
-      "level": 1,
-      "xp": 0,
+      "level": 6,
+      "xp": 17,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -343,27 +344,31 @@
       "elements": [
         "wind"
       ]
+    },
+    {
+      "id": "dragon-63",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-22",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "inventory": {
-    "potions": 8,
+    "potions": 13,
     "trinkets": [
-      {
-        "name": "力のトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -408,19 +413,19 @@
     "habitat": 3,
     "training": 1,
     "market": 3,
-    "academy": 3,
+    "academy": 4,
     "temples": {},
     "farm": 3,
-    "farmAt": 1797944638882,
-    "farmStored": 89.38609722222222,
+    "farmAt": 1797974907305,
+    "farmStored": 120,
     "gemMine": 2,
     "tree": 1,
-    "mineAt": 1797919756205
+    "mineAt": 1797948556205
   },
   "progress": {
-    "wins": 23,
-    "battles": 23,
-    "stageUnlocked": 14,
+    "wins": 28,
+    "battles": 28,
+    "stageUnlocked": 15,
     "stageCleared": [
       1,
       2,
@@ -434,7 +439,8 @@
       10,
       11,
       12,
-      13
+      13,
+      14
     ],
     "claimed": {}
   },
@@ -448,37 +454,35 @@
     "seasonSettled": false
   },
   "quests": {
-    "day": "Tue Dec 22 2026",
+    "day": "Wed Dec 23 2026",
     "items": [
       {
         "id": "battle",
-        "name": "バトルに3回勝つ",
+        "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 23,
+        "progress": 5,
         "reward": 150,
         "claimed": true
       },
       {
         "id": "feed",
-        "name": "餌を3回あげる",
+        "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 217,
-        "reward": 100,
-        "claimed": true
+        "progress": 0,
+        "reward": 40
       },
       {
         "id": "farm",
-        "name": "農場から食料を受け取る",
+        "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 23,
-        "reward": 80,
-        "claimed": true
+        "progress": 0,
+        "reward": 35
       },
       {
         "id": "arena",
-        "name": "アリーナに1回挑戦",
+        "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 6,
+        "progress": 4,
         "reward": 120,
         "claimed": true
       }
@@ -498,15 +502,22 @@
     "dragon-65",
     "dragon-61"
   ],
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-01",
+    "element": "fire",
+    "level": 3,
+    "end": 1797978376484
+  },
   "breedingJob": null,
   "events": {
     "christmas2026": {
       "claimedDays": [
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-23"
       ],
       "claimedIds": [
-        "dragon-65"
+        "dragon-65",
+        "dragon-63"
       ]
     }
   }
