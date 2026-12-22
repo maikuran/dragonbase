@@ -1,0 +1,212 @@
+{
+  "player": {
+    "level": 2,
+    "xp": 80,
+    "coins": 30,
+    "gems": 15,
+    "food": 30,
+    "energy": 5,
+    "energyAt": 1797896247386,
+    "trophies": 0,
+    "giftedLevels": [
+      2
+    ]
+  },
+  "events": {
+    "christmas2026": {
+      "claimedDays": [
+        "2026-12-22"
+      ],
+      "claimedIds": [
+        "dragon-64"
+      ]
+    }
+  },
+  "island": {
+    "habitat": 1,
+    "training": 2,
+    "market": 2,
+    "academy": 2,
+    "temples": {},
+    "farm": 2,
+    "farmAt": 1797914201747,
+    "farmStored": 39.86519833333333,
+    "gemMine": 1,
+    "tree": 1,
+    "mineAt": 1797896312488
+  },
+  "inventory": {
+    "potions": 0,
+    "trinkets": [],
+    "sigilTrinkets": 5,
+    "sigils": {
+      "Common": 3,
+      "Normal": 0,
+      "Hyper": 0,
+      "Super": 0,
+      "Extreme": 0
+    },
+    "sigilTypes": {
+      "royal": 1,
+      "guardian": 0,
+      "vitality": 0,
+      "swift": 0,
+      "elemental": 1,
+      "berserk": 0,
+      "fortune": 0,
+      "recovery": 0,
+      "piercing": 0,
+      "resonance": 0,
+      "fortress": 0,
+      "vampire": 0
+    }
+  },
+  "progress": {
+    "wins": 0,
+    "battles": 0,
+    "stageUnlocked": 1,
+    "stageCleared": [],
+    "claimed": {}
+  },
+  "settings": {
+    "bgm": true,
+    "sfx": true,
+    "bgmVolume": 35,
+    "sfxVolume": 65,
+    "savePath": "saves/Dragon_Battle_v1.0.dbsave",
+    "githubPath": "saves/oures.dbsave",
+    "githubBranch": "main"
+  },
+  "arena": {
+    "team": [
+      "dragon-01",
+      "dragon-02"
+    ],
+    "name": "プレイヤー",
+    "seasonSettled": false
+  },
+  "quests": {
+    "day": "Tue Dec 22 2026",
+    "items": [
+      {
+        "id": "battle",
+        "name": "バトルに3回勝つ",
+        "goal": 3,
+        "progress": 0,
+        "reward": 150
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンに餌を3回あげる",
+        "goal": 3,
+        "progress": 15,
+        "reward": 40
+      },
+      {
+        "id": "farm",
+        "name": "農場から食料を受け取る",
+        "goal": 1,
+        "progress": 0,
+        "reward": 35
+      },
+      {
+        "id": "arena",
+        "name": "アリーナに1回挑戦",
+        "goal": 1,
+        "progress": 0,
+        "reward": 120
+      }
+    ]
+  },
+  "dragons": [
+    {
+      "id": "dragon-01",
+      "level": 6,
+      "xp": 17,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ]
+    },
+    {
+      "id": "dragon-02",
+      "level": 6,
+      "xp": 17,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "water"
+      ]
+    },
+    {
+      "id": "dragon-03",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ]
+    },
+    {
+      "id": "dragon-64",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    }
+  ],
+  "stageTeam": [
+    "dragon-01",
+    "dragon-02"
+  ],
+  "game": "Dragon Battle",
+  "version": "1.0",
+  "format": "DBSAVE"
+}
