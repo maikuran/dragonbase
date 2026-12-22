@@ -3,10 +3,10 @@
     "level": 5,
     "xp": 172,
     "coins": 350,
-    "gems": 0,
-    "food": 0,
-    "energy": 0,
-    "energyAt": 1797914273552,
+    "gems": 2,
+    "food": 69,
+    "energy": 5,
+    "energyAt": 1797939773552,
     "trophies": 0,
     "giftedLevels": [
       2,
@@ -32,11 +32,11 @@
     "academy": 2,
     "temples": {},
     "farm": 2,
-    "farmAt": 1797914726747,
-    "farmStored": 1.0318649999999794,
+    "farmAt": 1797945466417,
+    "farmStored": 0.3422427777777419,
     "gemMine": 2,
     "tree": 1,
-    "mineAt": 1797896312488
+    "mineAt": 1797925112488
   },
   "inventory": {
     "potions": 0,
@@ -109,7 +109,7 @@
       "dragon-02",
       "dragon-61"
     ],
-    "name": "プレイヤー",
+    "name": "Oures",
     "seasonSettled": false
   },
   "quests": {
@@ -135,7 +135,7 @@
         "id": "farm",
         "name": "農場から食料を受け取る",
         "goal": 1,
-        "progress": 1,
+        "progress": 3,
         "reward": 35,
         "claimed": true
       },
@@ -237,7 +237,7 @@
         "ancient"
       ],
       "skillLevels": {
-        "ancient": 1
+        "ancient": 2
       },
       "masteries": {},
       "trinkets": [],
@@ -245,7 +245,17 @@
       "sigil": {
         "type": "royal",
         "rank": "Common"
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient",
+        "ice",
+        "light"
+      ]
     },
     {
       "id": "dragon-05",
@@ -255,7 +265,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ]
     },
     {
       "id": "dragon-06",
@@ -265,7 +283,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ]
     },
     {
       "id": "dragon-08",
@@ -275,7 +301,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ]
     }
   ],
   "stageTeam": [
@@ -286,10 +320,5 @@
   "game": "Dragon Battle",
   "version": "1.0",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ancient",
-    "level": 2,
-    "end": 1797915033226
-  }
+  "academyJob": null
 }
