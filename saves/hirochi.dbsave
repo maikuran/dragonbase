@@ -4,12 +4,12 @@
   "format": "DBSAVE",
   "player": {
     "level": 12,
-    "xp": 463,
-    "coins": 742,
-    "gems": 3,
-    "food": 354,
+    "xp": 1120,
+    "coins": 80,
+    "gems": 5,
+    "food": 3,
     "energy": 0,
-    "energyAt": 1797976289126,
+    "energyAt": 1797977789126,
     "trophies": 250,
     "giftedLevels": [
       2,
@@ -34,7 +34,7 @@
         "fire"
       ],
       "skillLevels": {
-        "fire": 2
+        "fire": 3
       },
       "masteries": {},
       "trinkets": [],
@@ -229,8 +229,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 10,
-      "xp": 528,
+      "level": 14,
+      "xp": 661,
       "skills": [
         "ancient"
       ],
@@ -247,7 +247,7 @@
       "trinketEnhancements": {
         "hp": 0,
         "attack": 2,
-        "defense": 1
+        "defense": 2
       },
       "elements": [
         "ancient",
@@ -383,16 +383,8 @@
     }
   ],
   "inventory": {
-    "potions": 13,
+    "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -434,18 +426,22 @@
     "training": 1,
     "market": 3,
     "academy": 4,
-    "temples": {},
+    "temples": {
+      "ice": {
+        "level": 1
+      }
+    },
     "farm": 3,
-    "farmAt": 1797976841180,
-    "farmStored": 0.22689166666666666,
+    "farmAt": 1797978836829,
+    "farmStored": 0.7703611111111118,
     "gemMine": 2,
     "tree": 1,
-    "mineAt": 1797948556205
+    "mineAt": 1797977356205
   },
   "progress": {
-    "wins": 29,
-    "battles": 29,
-    "stageUnlocked": 16,
+    "wins": 30,
+    "battles": 30,
+    "stageUnlocked": 17,
     "stageCleared": [
       1,
       2,
@@ -461,7 +457,8 @@
       12,
       13,
       14,
-      15
+      15,
+      16
     ],
     "claimed": {}
   },
@@ -481,7 +478,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 6,
+        "progress": 7,
         "reward": 150,
         "claimed": true
       },
@@ -489,7 +486,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 3,
+        "progress": 46,
         "reward": 40,
         "claimed": true
       },
@@ -497,7 +494,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 1,
+        "progress": 2,
         "reward": 35,
         "claimed": true
       },
@@ -526,10 +523,10 @@
     "dragon-61"
   ],
   "academyJob": {
-    "dragon": "dragon-01",
-    "element": "fire",
+    "dragon": "dragon-61",
+    "element": "ancient",
     "level": 3,
-    "end": 1797978376484
+    "end": 1797982355996
   },
   "breedingJob": null,
   "events": {
