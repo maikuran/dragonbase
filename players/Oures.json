@@ -1,10 +1,10 @@
 {
   "name": "Oures",
-  "trophies": 0,
+  "trophies": 25,
   "team": [
     {
       "id": "dragon-01",
-      "level": 6,
+      "level": 7,
       "skills": {},
       "skillElements": [
         "fire"
@@ -16,7 +16,7 @@
     },
     {
       "id": "dragon-02",
-      "level": 6,
+      "level": 7,
       "skills": {},
       "skillElements": [
         "water"
@@ -30,7 +30,7 @@
       "id": "dragon-61",
       "level": 8,
       "skills": {
-        "ancient": 1
+        "ancient": 2
       },
       "skillElements": [
         "ancient",
@@ -43,5 +43,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-22T04:45:52.786Z"
+  "updatedAt": "2026-12-22T13:19:21.490Z"
 }
