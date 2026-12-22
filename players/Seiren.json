@@ -29,7 +29,19 @@
         "type": "royal",
         "rank": "Common"
       }
+    },
+    {
+      "id": "dragon-61",
+      "level": 8,
+      "skills": {
+        "ancient": 1
+      },
+      "skillElements": [
+        "ancient",
+        "ice",
+        "light"
+      ]
     }
   ],
-  "updatedAt": "2026-12-22T04:18:49.774Z"
+  "updatedAt": "2026-12-22T04:26:18.765Z"
 }
