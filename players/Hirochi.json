@@ -1,15 +1,17 @@
 {
   "name": "Hirochi",
-  "trophies": 25,
+  "trophies": 50,
   "team": [
     {
-      "id": "dragon-01",
+      "id": "dragon-54",
       "level": 10,
       "skills": {
-        "fire": 2
+        "water": 1,
+        "dark": 1
       },
       "skillElements": [
-        "fire"
+        "water",
+        "dark"
       ]
     },
     {
@@ -37,5 +39,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-22T13:01:36.639Z"
+  "updatedAt": "2026-12-22T13:02:20.497Z"
 }
