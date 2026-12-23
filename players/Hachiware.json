@@ -1,11 +1,13 @@
 {
   "name": "Hachiware",
-  "trophies": 401,
+  "trophies": 426,
   "team": [
     {
       "id": "dragon-02",
       "level": 7,
-      "skills": {},
+      "skills": {
+        "water": 1
+      },
       "skillElements": [
         "water"
       ]
@@ -30,9 +32,10 @@
     },
     {
       "id": "dragon-70",
-      "level": 6,
+      "level": 8,
       "skills": {
-        "ancient": 1
+        "ancient": 1,
+        "light": 1
       },
       "skillElements": [
         "ancient",
@@ -40,5 +43,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-23T22:14:05.632Z"
+  "updatedAt": "2026-12-23T23:22:43.464Z"
 }
