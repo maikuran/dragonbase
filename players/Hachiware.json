@@ -1,6 +1,6 @@
 {
   "name": "Hachiware",
-  "trophies": 300,
+  "trophies": 325,
   "team": [
     {
       "id": "dragon-02",
@@ -27,19 +27,7 @@
         "type": "royal",
         "rank": "Common"
       }
-    },
-    {
-      "id": "dragon-67",
-      "level": 9,
-      "skills": {
-        "wind": 1,
-        "thunder": 1
-      },
-      "skillElements": [
-        "wind",
-        "thunder"
-      ]
     }
   ],
-  "updatedAt": "2026-12-22T22:48:11.537Z"
+  "updatedAt": "2026-12-23T21:29:06.501Z"
 }
