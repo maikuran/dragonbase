@@ -2,9 +2,9 @@
   "player": {
     "level": 9,
     "xp": 735,
-    "coins": 36,
+    "coins": 10,
     "gems": 0,
-    "food": 4,
+    "food": 5,
     "energy": 5,
     "energyAt": 1798061964199,
     "arenaEnergy": 0,
@@ -51,10 +51,10 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798064172614,
-    "coinAt": 1798064142613,
-    "coinFraction": 0.20732189999998374,
-    "farmStored": 0.08429722222222216,
+    "farmAt": 1798064651954,
+    "coinAt": 1798064651954,
+    "coinFraction": 0.4179357999999813,
+    "farmStored": 0.6820972222222222,
     "gemMine": 3,
     "tree": 2,
     "mineAt": 1798057691593
@@ -179,7 +179,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 3,
+        "progress": 4,
         "reward": 35,
         "claimed": true
       },
@@ -214,7 +214,11 @@
       },
       "elements": [
         "fire"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-02",
@@ -232,7 +236,11 @@
       },
       "elements": [
         "water"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-61",
@@ -264,7 +272,11 @@
         "ancient",
         "ice",
         "light"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-03",
@@ -282,7 +294,11 @@
       },
       "elements": [
         "wind"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-05",
@@ -300,7 +316,11 @@
       },
       "elements": [
         "light"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-06",
@@ -318,17 +338,23 @@
       },
       "elements": [
         "dark"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-70",
       "level": 8,
       "xp": 280,
       "skills": [
-        "ancient"
+        "ancient",
+        "light"
       ],
       "skillLevels": {
-        "ancient": 1
+        "ancient": 1,
+        "light": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -341,7 +367,11 @@
       "elements": [
         "ancient",
         "light"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-66",
@@ -359,7 +389,11 @@
       },
       "elements": [
         "water"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
@@ -371,10 +405,10 @@
   "version": "1.1",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-70",
-    "element": "light",
+    "dragon": "dragon-02",
+    "element": "water",
     "level": 1,
-    "end": 1798064265597,
-    "cost": 89
+    "end": 1798064770029,
+    "cost": 76
   }
 }
