@@ -2,9 +2,9 @@
   "player": {
     "level": 7,
     "xp": 207,
-    "coins": 97,
+    "coins": 118,
     "gems": 10,
-    "food": 0,
+    "food": 120,
     "energy": 1,
     "energyAt": 1797981161650,
     "arenaEnergy": 5,
@@ -25,11 +25,13 @@
     "christmas2026": {
       "claimedDays": [
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ],
       "claimedIds": [
         "dragon-67",
-        "dragon-66"
+        "dragon-66",
+        "dragon-70"
       ]
     },
     "iruDragon2027": {
@@ -47,10 +49,10 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798060228791,
-    "coinAt": 1798060213624,
-    "coinFraction": 0,
-    "farmStored": 120,
+    "farmAt": 1798061315861,
+    "coinAt": 1798061277906,
+    "coinFraction": 0.9242091999999984,
+    "farmStored": 0.14053888888888888,
     "gemMine": 2,
     "tree": 2,
     "mineAt": 1798057691593
@@ -81,6 +83,11 @@
         "id": "dragon-13",
         "level": 1,
         "receivedAt": 1798060213655
+      },
+      {
+        "id": "dragon-70",
+        "level": 1,
+        "receivedAt": 1798061278538
       }
     ],
     "potions": 0,
@@ -168,7 +175,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 35
       },
       {
