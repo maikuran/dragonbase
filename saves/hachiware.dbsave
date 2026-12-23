@@ -3,10 +3,14 @@
     "level": 7,
     "xp": 207,
     "coins": 97,
-    "gems": 4,
+    "gems": 10,
     "food": 0,
-    "energy": 0,
-    "energyAt": 1797979661650,
+    "energy": 1,
+    "energyAt": 1797981161650,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798060213624,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798060213624,
     "trophies": 300,
     "giftedLevels": [
       2,
@@ -27,6 +31,9 @@
         "dragon-67",
         "dragon-66"
       ]
+    },
+    "iruDragon2027": {
+      "claimed": false
     }
   },
   "island": {
@@ -40,13 +47,42 @@
       }
     },
     "farm": 3,
-    "farmAt": 1797981060727,
-    "farmStored": 0.8646022222221893,
+    "farmAt": 1798060228791,
+    "coinAt": 1798060213624,
+    "coinFraction": 0,
+    "farmStored": 120,
     "gemMine": 2,
     "tree": 2,
-    "mineAt": 1797971291593
+    "mineAt": 1798057691593
   },
   "inventory": {
+    "eggs": [
+      {
+        "id": "dragon-08",
+        "level": 1,
+        "receivedAt": 1798060213655
+      },
+      {
+        "id": "dragon-67",
+        "level": 10,
+        "receivedAt": 1798060213655
+      },
+      {
+        "id": "dragon-66",
+        "level": 1,
+        "receivedAt": 1798060213655
+      },
+      {
+        "id": "dragon-11",
+        "level": 1,
+        "receivedAt": 1798060213655
+      },
+      {
+        "id": "dragon-13",
+        "level": 1,
+        "receivedAt": 1798060213655
+      }
+    ],
     "potions": 0,
     "trinkets": [
       {
@@ -112,39 +148,35 @@
     "seasonSettled": false
   },
   "quests": {
-    "day": "Wed Dec 23 2026",
+    "day": "Thu Dec 24 2026",
     "items": [
       {
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 13,
-        "reward": 150,
-        "claimed": true
+        "progress": 0,
+        "reward": 150
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 39,
-        "reward": 40,
-        "claimed": true
+        "progress": 0,
+        "reward": 40
       },
       {
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 5,
-        "reward": 35,
-        "claimed": true
+        "progress": 0,
+        "reward": 35
       },
       {
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 12,
-        "reward": 120,
-        "claimed": true
+        "progress": 0,
+        "reward": 120
       }
     ]
   },
@@ -270,103 +302,6 @@
       "elements": [
         "dark"
       ]
-    },
-    {
-      "id": "dragon-08",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "ice"
-      ]
-    },
-    {
-      "id": "dragon-67",
-      "level": 10,
-      "xp": 39,
-      "skills": [
-        "wind",
-        "thunder"
-      ],
-      "skillLevels": {
-        "wind": 1,
-        "thunder": 1
-      },
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 3,
-        "attack": 1,
-        "defense": 0
-      },
-      "elements": [
-        "wind",
-        "thunder"
-      ]
-    },
-    {
-      "id": "dragon-66",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "water"
-      ]
-    },
-    {
-      "id": "dragon-11",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "wind"
-      ]
-    },
-    {
-      "id": "dragon-13",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "light"
-      ]
     }
   ],
   "stageTeam": [
@@ -375,7 +310,7 @@
     "dragon-61"
   ],
   "game": "Dragon Battle",
-  "version": "1.0",
+  "version": "1.1",
   "format": "DBSAVE",
   "academyJob": null
 }
