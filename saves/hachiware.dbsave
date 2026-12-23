@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 9,
-    "xp": 149,
-    "coins": 32,
+    "xp": 735,
+    "coins": 36,
     "gems": 0,
-    "food": 8,
+    "food": 4,
     "energy": 5,
     "energyAt": 1798061964199,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798061327878,
+    "arenaEnergyAt": 1798063727878,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798061532495,
-    "trophies": 425,
+    "expeditionEnergyAt": 1798063932495,
+    "trophies": 401,
     "giftedLevels": [
       2,
       3,
@@ -50,11 +50,11 @@
         "level": 1
       }
     },
-    "farm": 3,
-    "farmAt": 1798062055923,
-    "coinAt": 1798062010923,
-    "coinFraction": 0.14460089999999592,
-    "farmStored": 2.1962666666666664,
+    "farm": 4,
+    "farmAt": 1798064172614,
+    "coinAt": 1798064142613,
+    "coinFraction": 0.20732189999998374,
+    "farmStored": 0.08429722222222216,
     "gemMine": 3,
     "tree": 2,
     "mineAt": 1798057691593
@@ -95,54 +95,6 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
       }
     ],
     "sigilTrinkets": 10,
@@ -169,9 +121,9 @@
     }
   },
   "progress": {
-    "wins": 27,
-    "battles": 28,
-    "stageUnlocked": 9,
+    "wins": 29,
+    "battles": 32,
+    "stageUnlocked": 11,
     "stageCleared": [
       1,
       2,
@@ -180,7 +132,9 @@
       5,
       6,
       7,
-      8
+      8,
+      9,
+      10
     ],
     "claimed": {}
   },
@@ -196,7 +150,8 @@
   "arena": {
     "team": [
       "dragon-02",
-      "dragon-61"
+      "dragon-61",
+      "dragon-70"
     ],
     "name": "Hachiware",
     "seasonSettled": false
@@ -208,7 +163,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 9,
+        "progress": 11,
         "reward": 150,
         "claimed": true
       },
@@ -216,7 +171,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 39,
+        "progress": 51,
         "reward": 40,
         "claimed": true
       },
@@ -224,7 +179,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 1,
+        "progress": 3,
         "reward": 35,
         "claimed": true
       },
@@ -242,9 +197,13 @@
     {
       "id": "dragon-01",
       "level": 10,
-      "xp": 198,
-      "skills": [],
-      "skillLevels": {},
+      "xp": 335,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -363,8 +322,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 6,
-      "xp": 187,
+      "level": 8,
+      "xp": 280,
       "skills": [
         "ancient"
       ],
@@ -375,7 +334,7 @@
       "trinkets": [],
       "owned": true,
       "trinketEnhancements": {
-        "hp": 0,
+        "hp": 3,
         "attack": 0,
         "defense": 0
       },
@@ -405,17 +364,17 @@
   ],
   "stageTeam": [
     "dragon-01",
-    "dragon-02",
-    "dragon-61"
+    "dragon-61",
+    "dragon-70"
   ],
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-01",
-    "element": "fire",
+    "dragon": "dragon-70",
+    "element": "light",
     "level": 1,
-    "end": 1798062120337,
+    "end": 1798064265597,
     "cost": 89
   }
 }
