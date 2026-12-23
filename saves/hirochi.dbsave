@@ -3,14 +3,14 @@
   "version": "1.0",
   "format": "DBSAVE",
   "player": {
-    "level": 12,
-    "xp": 1120,
-    "coins": 80,
-    "gems": 5,
-    "food": 3,
+    "level": 13,
+    "xp": 394,
+    "coins": 152,
+    "gems": 7,
+    "food": 2,
     "energy": 0,
-    "energyAt": 1797977789126,
-    "trophies": 250,
+    "energyAt": 1798010541937,
+    "trophies": 375,
     "giftedLevels": [
       2,
       3,
@@ -22,7 +22,8 @@
       9,
       10,
       11,
-      12
+      12,
+      13
     ]
   },
   "dragons": [
@@ -229,13 +230,13 @@
     },
     {
       "id": "dragon-61",
-      "level": 14,
-      "xp": 661,
+      "level": 16,
+      "xp": 151,
       "skills": [
         "ancient"
       ],
       "skillLevels": {
-        "ancient": 2
+        "ancient": 3
       },
       "masteries": {},
       "trinkets": [],
@@ -380,11 +381,53 @@
       "elements": [
         "dark"
       ]
+    },
+    {
+      "id": "dragon-23",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "inventory": {
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -431,16 +474,16 @@
         "level": 1
       }
     },
-    "farm": 3,
-    "farmAt": 1797978836829,
-    "farmStored": 0.7703611111111118,
+    "farm": 4,
+    "farmAt": 1798010678743,
+    "farmStored": 0.24335222222222525,
     "gemMine": 2,
     "tree": 1,
-    "mineAt": 1797977356205
+    "mineAt": 1798006156205
   },
   "progress": {
-    "wins": 30,
-    "battles": 30,
+    "wins": 35,
+    "battles": 35,
     "stageUnlocked": 17,
     "stageCleared": [
       1,
@@ -478,7 +521,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 7,
+        "progress": 12,
         "reward": 150,
         "claimed": true
       },
@@ -486,7 +529,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 46,
+        "progress": 65,
         "reward": 40,
         "claimed": true
       },
@@ -494,7 +537,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 2,
+        "progress": 3,
         "reward": 35,
         "claimed": true
       },
@@ -502,7 +545,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 4,
+        "progress": 9,
         "reward": 120,
         "claimed": true
       }
@@ -525,8 +568,8 @@
   "academyJob": {
     "dragon": "dragon-61",
     "element": "ancient",
-    "level": 3,
-    "end": 1797982355996
+    "level": 4,
+    "end": 1798021458300
   },
   "breedingJob": null,
   "events": {
@@ -539,6 +582,9 @@
         "dragon-65",
         "dragon-63"
       ]
+    },
+    "iruDragon2027": {
+      "claimed": false
     }
   }
 }
