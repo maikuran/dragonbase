@@ -1,12 +1,12 @@
 {
   "player": {
     "level": 9,
-    "xp": 141,
-    "coins": 10,
-    "gems": 10,
+    "xp": 149,
+    "coins": 32,
+    "gems": 0,
     "food": 8,
-    "energy": 1,
-    "energyAt": 1797981161650,
+    "energy": 5,
+    "energyAt": 1798061964199,
     "arenaEnergy": 0,
     "arenaEnergyAt": 1798061327878,
     "expeditionEnergy": 0,
@@ -43,7 +43,7 @@
   "island": {
     "habitat": 3,
     "training": 2,
-    "market": 1,
+    "market": 2,
     "academy": 3,
     "temples": {
       "wind": {
@@ -51,10 +51,10 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798061735478,
-    "coinAt": 1798061706044,
-    "coinFraction": 0.6994525999999974,
-    "farmStored": 1.3061416666666665,
+    "farmAt": 1798062055923,
+    "coinAt": 1798062010923,
+    "coinFraction": 0.14460089999999592,
+    "farmStored": 2.1962666666666664,
     "gemMine": 3,
     "tree": 2,
     "mineAt": 1798057691593
@@ -209,28 +209,32 @@
         "name": "バトルに3かいかつ",
         "goal": 3,
         "progress": 9,
-        "reward": 150
+        "reward": 150,
+        "claimed": true
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
         "progress": 39,
-        "reward": 40
+        "reward": 40,
+        "claimed": true
       },
       {
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
         "progress": 1,
-        "reward": 35
+        "reward": 35,
+        "claimed": true
       },
       {
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
         "progress": 5,
-        "reward": 120
+        "reward": 120,
+        "claimed": true
       }
     ]
   },
@@ -360,9 +364,13 @@
     {
       "id": "dragon-70",
       "level": 6,
-      "xp": 117,
-      "skills": [],
-      "skillLevels": {},
+      "xp": 187,
+      "skills": [
+        "ancient"
+      ],
+      "skillLevels": {
+        "ancient": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -404,10 +412,10 @@
   "version": "1.1",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-70",
-    "element": "ancient",
+    "dragon": "dragon-01",
+    "element": "fire",
     "level": 1,
-    "end": 1798061817681,
-    "cost": 112
+    "end": 1798062120337,
+    "cost": 89
   }
 }
