@@ -2,15 +2,15 @@
   "player": {
     "level": 9,
     "xp": 735,
-    "coins": 10,
+    "coins": 105,
     "gems": 0,
-    "food": 5,
+    "food": 17,
     "energy": 5,
     "energyAt": 1798061964199,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798063727878,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798063932495,
+    "arenaEnergy": 3,
+    "arenaEnergyAt": 1798067327878,
+    "expeditionEnergy": 3,
+    "expeditionEnergyAt": 1798067532495,
     "trophies": 401,
     "giftedLevels": [
       2,
@@ -51,10 +51,10 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798064651954,
-    "coinAt": 1798064651954,
-    "coinFraction": 0.4179357999999813,
-    "farmStored": 0.6820972222222222,
+    "farmAt": 1798068105635,
+    "coinAt": 1798068060689,
+    "coinFraction": 0.5216422999999741,
+    "farmStored": 0.19436722222221983,
     "gemMine": 3,
     "tree": 2,
     "mineAt": 1798057691593
@@ -143,6 +143,7 @@
     "sfx": true,
     "bgmVolume": 100,
     "sfxVolume": 100,
+    "uiZoom": 100,
     "savePath": "saves/Dragon_Battle_v1.0.dbsave",
     "githubPath": "saves/hachiware.dbsave",
     "githubBranch": "main"
@@ -179,7 +180,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 4,
+        "progress": 5,
         "reward": 35,
         "claimed": true
       },
@@ -224,8 +225,12 @@
       "id": "dragon-02",
       "level": 7,
       "xp": 167,
-      "skills": [],
-      "skillLevels": {},
+      "skills": [
+        "water"
+      ],
+      "skillLevels": {
+        "water": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -404,11 +409,5 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-02",
-    "element": "water",
-    "level": 1,
-    "end": 1798064770029,
-    "cost": 76
-  }
+  "academyJob": null
 }
