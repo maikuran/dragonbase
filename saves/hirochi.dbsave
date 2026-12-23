@@ -15,351 +15,63 @@
     "expeditionEnergy": 4,
     "expeditionEnergyAt": 1798060772019,
     "trophies": 400,
-    "giftedLevels": [
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13
-    ]
+    "giftedLevels": [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
   },
   "dragons": [
-    {
-      "id": "dragon-01",
-      "level": 10,
-      "xp": 528,
-      "skills": [
-        "fire"
-      ],
-      "skillLevels": {
-        "fire": 3
-      },
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "elements": [
-        "fire"
-      ],
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      }
-    },
-    {
-      "id": "dragon-02",
-      "level": 10,
-      "xp": 528,
-      "skills": [
-        "water"
-      ],
-      "skillLevels": {
-        "water": 1
-      },
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "elements": [
-        "water"
-      ],
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      }
-    },
-    {
-      "id": "dragon-26",
-      "level": 10,
-      "xp": 528,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "trinketEnhancements": {
-        "hp": 1,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "water"
-      ],
-      "sigil": {
-        "type": "guardian",
-        "rank": "Common"
-      }
-    },
-    {
-      "id": "dragon-54",
-      "level": 10,
-      "xp": 528,
-      "skills": [
-        "water",
-        "dark"
-      ],
-      "skillLevels": {
-        "water": 1,
-        "dark": 1
-      },
-      "masteries": {},
-      "trinkets": [],
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "water",
-        "dark"
-      ]
-    },
-    {
-      "id": "dragon-03",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "wind"
-      ]
-    },
-    {
-      "id": "dragon-05",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "light"
-      ]
-    },
-    {
-      "id": "dragon-06",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "dark"
-      ]
-    },
-    {
-      "id": "dragon-08",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
-      "masteries": {},
-      "trinkets": [],
-      "owned": true,
-      "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
-      },
-      "elements": [
-        "ice"
-      ]
-    }
+    {"id":"dragon-01","level":10,"xp":528,"skills":["fire"],"skillLevels":{"fire":3},"masteries":{},"trinkets":[],"owned":true,"elements":["fire"],"trinketEnhancements":{"hp":0,"attack":0,"defense":0}},
+    {"id":"dragon-02","level":10,"xp":528,"skills":["water"],"skillLevels":{"water":1},"masteries":{},"trinkets":[],"owned":true,"elements":["water"],"trinketEnhancements":{"hp":0,"attack":0,"defense":0}},
+    {"id":"dragon-26","level":10,"xp":528,"skills":[],"skillLevels":{},"masteries":{},"trinkets":[],"trinketEnhancements":{"hp":1,"attack":0,"defense":0},"elements":["water"],"sigil":{"type":"guardian","rank":"Common"}},
+    {"id":"dragon-54","level":10,"xp":528,"skills":["water","dark"],"skillLevels":{"water":1,"dark":1},"masteries":{},"trinkets":[],"trinketEnhancements":{"hp":0,"attack":0,"defense":0},"elements":["water","dark"]},
+    {"id":"dragon-03","level":1,"xp":0,"skills":[],"skillLevels":{},"masteries":{},"trinkets":[],"owned":true,"trinketEnhancements":{"hp":0,"attack":0,"defense":0},"elements":["wind"]},
+    {"id":"dragon-05","level":1,"xp":0,"skills":[],"skillLevels":{},"masteries":{},"trinkets":[],"owned":true,"trinketEnhancements":{"hp":0,"attack":0,"defense":0},"elements":["light"]},
+    {"id":"dragon-06","level":1,"xp":0,"skills":[],"skillLevels":{},"masteries":{},"trinkets":[],"owned":true,"trinketEnhancements":{"hp":0,"attack":0,"defense":0},"elements":["dark"]},
+    {"id":"dragon-08","level":1,"xp":0,"skills":[],"skillLevels":{},"masteries":{},"trinkets":[],"owned":true,"trinketEnhancements":{"hp":0,"attack":0,"defense":0},"elements":["ice"]}
   ],
   "inventory": {
     "eggs": [
-      {
-        "id": "dragon-11",
-        "level": 1,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-65",
-        "level": 10,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-61",
-        "level": 16,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-13",
-        "level": 2,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-14",
-        "level": 1,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-16",
-        "level": 1,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-17",
-        "level": 6,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-19",
-        "level": 1,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-63",
-        "level": 1,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-22",
-        "level": 1,
-        "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-23",
-        "level": 1,
-        "receivedAt": 1798060567818
-      },
-      {
-        "id": "dragon-66",
-        "level": 1,
-        "receivedAt": 1798060579214
-      }
+      {"id":"dragon-11","level":1,"receivedAt":1798060567817},
+      {"id":"dragon-65","level":10,"receivedAt":1798060567817},
+      {"id":"dragon-61","level":16,"receivedAt":1798060567817},
+      {"id":"dragon-13","level":2,"receivedAt":1798060567817},
+      {"id":"dragon-14","level":1,"receivedAt":1798060567817},
+      {"id":"dragon-16","level":1,"receivedAt":1798060567817},
+      {"id":"dragon-17","level":6,"receivedAt":1798060567817},
+      {"id":"dragon-19","level":1,"receivedAt":1798060567817},
+      {"id":"dragon-63","level":1,"receivedAt":1798060567817},
+      {"id":"dragon-22","level":1,"receivedAt":1798060567817},
+      {"id":"dragon-23","level":1,"receivedAt":1798060567818},
+      {"id":"dragon-66","level":1,"receivedAt":1798060579214}
     ],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      }
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"},
+      {"name":"ちからのトリンケット","quality":"normal"}
     ],
     "sigilTrinkets": 3,
-    "sigils": {
-      "Common": 1,
-      "Normal": 0,
-      "Hyper": 0,
-      "Super": 0,
-      "Extreme": 0
-    },
-    "sigilTypes": {
-      "royal": 0,
-      "guardian": 0,
-      "vitality": 0,
-      "swift": 0,
-      "elemental": 0,
-      "berserk": 0,
-      "fortune": 0,
-      "recovery": 0,
-      "piercing": 0,
-      "resonance": 0,
-      "fortress": 0,
-      "vampire": 0
-    }
+    "sigils": {"Common":1,"Normal":0,"Hyper":0,"Super":0,"Extreme":0},
+    "sigilTypes": {"royal":0,"guardian":0,"vitality":0,"swift":0,"elemental":0,"berserk":0,"fortune":0,"recovery":0,"piercing":0,"resonance":0,"fortress":0,"vampire":0}
   },
   "island": {
     "habitat": 3,
     "training": 1,
     "market": 3,
     "academy": 4,
-    "temples": {
-      "ice": {
-        "level": 1
-      }
-    },
+    "temples": {"ice":{"level":1}},
     "farm": 4,
     "farmAt": 1798010678743,
     "coinAt": 1798060567813,
@@ -369,109 +81,23 @@
     "tree": 1,
     "mineAt": 1798006156205
   },
-  "progress": {
-    "wins": 37,
-    "battles": 37,
-    "stageUnlocked": 18,
-    "stageCleared": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17
-    ],
-    "claimed": {}
-  },
-  "arena": {
-    "team": [
-      "dragon-01",
-      "dragon-02",
-      "dragon-54"
-    ],
-    "name": "Hirochi",
-    "seasonSettled": false
-  },
+  "progress": {"wins":37,"battles":37,"stageUnlocked":18,"stageCleared":[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17],"claimed":{}},
+  "arena": {"team":["dragon-01","dragon-02","dragon-54"],"name":"Hirochi","seasonSettled":false},
   "quests": {
-    "day": "Thu Dec 24 2026",
-    "items": [
-      {
-        "id": "battle",
-        "name": "バトルに3かいかつ",
-        "goal": 3,
-        "progress": 1,
-        "reward": 150
-      },
-      {
-        "id": "feed",
-        "name": "ドラゴンにえさを3かいあげる",
-        "goal": 3,
-        "progress": 0,
-        "reward": 40
-      },
-      {
-        "id": "farm",
-        "name": "のうじょうからしょくりょうをうけとる",
-        "goal": 1,
-        "progress": 0,
-        "reward": 35
-      },
-      {
-        "id": "arena",
-        "name": "アリーナに1かいちょうせん",
-        "goal": 1,
-        "progress": 0,
-        "reward": 120
-      }
+    "day":"Thu Dec 24 2026",
+    "items":[
+      {"id":"battle","name":"バトルに3かいかつ","goal":3,"progress":1,"reward":150},
+      {"id":"feed","name":"ドラゴンにえさを3かいあげる","goal":3,"progress":0,"reward":40},
+      {"id":"farm","name":"のうじょうからしょくりょうをうけとる","goal":1,"progress":0,"reward":35},
+      {"id":"arena","name":"アリーナに1かいちょうせん","goal":1,"progress":0,"reward":120}
     ]
   },
-  "settings": {
-    "bgm": true,
-    "sfx": true,
-    "bgmVolume": 35,
-    "sfxVolume": 65,
-    "savePath": "saves/Dragon_Battle_v1.0.dbsave",
-    "githubPath": "saves/hirochi.dbsave",
-    "githubBranch": "main"
-  },
-  "stageTeam": [
-    "dragon-01",
-    "dragon-02",
-    "dragon-54"
-  ],
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ancient",
-    "level": 4,
-    "end": 1798021458300
-  },
+  "settings": {"bgm":true,"sfx":true,"bgmVolume":35,"sfxVolume":65,"savePath":"saves/Dragon_Battle_v1.0.dbsave","githubPath":"saves/hirochi.dbsave","githubBranch":"main"},
+  "stageTeam": ["dragon-01","dragon-02","dragon-54"],
+  "academyJob": {"dragon":"dragon-61","element":"ancient","level":4,"end":1798021458300},
   "breedingJob": null,
   "events": {
-    "christmas2026": {
-      "claimedDays": [
-        "2026-12-22",
-        "2026-12-23",
-        "2026-12-24"
-      ],
-      "claimedIds": [
-        "dragon-65",
-        "dragon-63",
-        "dragon-66"
-      ]
-    },
-    "iruDragon2027": {
-      "claimed": false
-    }
+    "christmas2026": {"claimedDays":["2026-12-22","2026-12-23","2026-12-24"],"claimedIds":["dragon-65","dragon-63","dragon-66"]},
+    "iruDragon2027": {"claimed":false}
   }
 }
