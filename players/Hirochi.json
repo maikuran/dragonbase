@@ -1,6 +1,6 @@
 {
   "name": "Hirochi",
-  "trophies": 325,
+  "trophies": 350,
   "team": [
     {
       "id": "dragon-54",
@@ -28,7 +28,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 14,
+      "level": 15,
       "skills": {
         "ancient": 3
       },
@@ -43,5 +43,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-23T07:23:09.758Z"
+  "updatedAt": "2026-12-23T07:23:19.387Z"
 }
