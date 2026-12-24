@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 11,
-    "xp": 1041,
-    "coins": 42,
-    "gems": 10,
-    "food": 17,
+    "xp": 1051,
+    "coins": 67,
+    "gems": 14,
+    "food": 15,
     "energy": 0,
     "energyAt": 1797980091668,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798087125842,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798086968093,
+    "arenaEnergy": 4,
+    "arenaEnergyAt": 1798091925842,
+    "expeditionEnergy": 4,
+    "expeditionEnergyAt": 1798091768093,
     "trophies": 363,
     "giftedLevels": [
       2,
@@ -56,14 +56,14 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798087214362,
-    "coinAt": 1798087199362,
-    "coinFraction": 0.31294959999987926,
-    "farmStored": 0.4923611111111097,
+    "farmAt": 1798092810873,
+    "coinAt": 1798092780796,
+    "coinFraction": 0.7561357999998393,
+    "farmStored": 1.0382249999999988,
     "gemMine": 4,
     "tree": 1,
-    "mineAt": 1798060177996,
-    "treeAt": 1798078181401
+    "mineAt": 1798088977996,
+    "treeAt": 1798088981401
   },
   "inventory": {
     "eggs": [
@@ -226,7 +226,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 75,
+        "progress": 76,
         "reward": 40,
         "claimed": true
       },
@@ -234,7 +234,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 5,
+        "progress": 6,
         "reward": 35,
         "claimed": true
       },
@@ -295,8 +295,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 13,
-      "xp": 701,
+      "level": 14,
+      "xp": 60,
       "skills": [
         "ancient"
       ],
@@ -496,5 +496,11 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": null
+  "academyJob": {
+    "dragon": "dragon-66",
+    "element": "water",
+    "level": 1,
+    "end": 1798092924108,
+    "cost": 66
+  }
 }
