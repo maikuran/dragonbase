@@ -1,10 +1,10 @@
 {
   "name": "Seiren",
-  "trophies": 863,
+  "trophies": 888,
   "team": [
     {
       "id": "dragon-02",
-      "level": 15,
+      "level": 16,
       "skills": {
         "water": 3
       },
@@ -49,5 +49,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T10:56:25.777Z"
+  "updatedAt": "2026-12-24T23:40:18.778Z"
 }
