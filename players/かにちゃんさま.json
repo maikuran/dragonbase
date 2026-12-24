@@ -12,7 +12,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 14,
+      "level": 16,
       "skills": {
         "ancient": 3
       },
@@ -28,7 +28,7 @@
     },
     {
       "id": "dragon-68",
-      "level": 13,
+      "level": 14,
       "skills": {
         "earth": 1
       },
@@ -41,5 +41,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T06:14:52.645Z"
+  "updatedAt": "2026-12-24T07:18:49.037Z"
 }
