@@ -1,15 +1,15 @@
 {
   "player": {
-    "level": 19,
-    "xp": 794,
-    "coins": 2545,
+    "level": 20,
+    "xp": 904,
+    "coins": 35,
     "gems": 12,
-    "food": 526,
+    "food": 520,
     "energy": 5,
     "energyAt": 1798105430978,
     "arenaEnergy": 0,
     "arenaEnergyAt": 1798154408411,
-    "expeditionEnergy": 3,
+    "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798154561783,
     "trophies": 838,
     "giftedLevels": [
@@ -30,7 +30,8 @@
       16,
       17,
       18,
-      19
+      19,
+      20
     ]
   },
   "events": {
@@ -66,39 +67,25 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798154593140,
-    "coinAt": 1798154593140,
-    "coinFraction": 0.44302339999894436,
-    "farmStored": 0.7196400000000001,
-    "gemMine": 4,
+    "farmAt": 1798154909952,
+    "coinAt": 1798154894951,
+    "coinFraction": 0.6542266999989401,
+    "farmStored": 1.7756800000000004,
+    "gemMine": 7,
     "tree": 1,
     "mineAt": 1798146577996,
     "treeAt": 1798153781401
   },
   "inventory": {
-    "eggs": [],
+    "eggs": [
+      {
+        "id": "dragon-23",
+        "level": 1,
+        "receivedAt": 1798154820132
+      }
+    ],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -140,9 +127,9 @@
     }
   },
   "progress": {
-    "wins": 72,
-    "battles": 74,
-    "stageUnlocked": 36,
+    "wins": 75,
+    "battles": 77,
+    "stageUnlocked": 39,
     "stageCleared": [
       1,
       2,
@@ -178,7 +165,10 @@
       32,
       33,
       34,
-      35
+      35,
+      36,
+      37,
+      38
     ],
     "claimed": {}
   },
@@ -210,7 +200,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 7,
+        "progress": 10,
         "reward": 150,
         "claimed": true
       },
@@ -218,7 +208,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 0,
+        "progress": 21,
         "reward": 40
       },
       {
@@ -322,8 +312,8 @@
     },
     {
       "id": "dragon-68",
-      "level": 18,
-      "xp": 746,
+      "level": 20,
+      "xp": 40,
       "skills": [
         "earth"
       ],
@@ -338,7 +328,7 @@
         "rank": "Common"
       },
       "trinketEnhancements": {
-        "hp": 6,
+        "hp": 7,
         "attack": 1,
         "defense": 0
       },
