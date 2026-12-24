@@ -2,15 +2,15 @@
   "player": {
     "level": 14,
     "xp": 295,
-    "coins": 55,
-    "gems": 12,
+    "coins": 1848,
+    "gems": 22,
     "food": 13,
     "energy": 0,
     "energyAt": 1797981647285,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798093476491,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798093329110,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798153476491,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798153329110,
     "trophies": 663,
     "giftedLevels": [
       2,
@@ -62,13 +62,13 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798093615375,
-    "coinAt": 1798093600376,
-    "coinFraction": 0.8815445999998319,
-    "farmStored": 1.892022222222239,
+    "farmAt": 1798154090959,
+    "coinAt": 1798154090959,
+    "coinFraction": 0.6815445999993699,
+    "farmStored": 120,
     "gemMine": 5,
     "tree": 1,
-    "mineAt": 1798069112488
+    "mineAt": 1798126712488
   },
   "inventory": {
     "eggs": [
@@ -162,39 +162,35 @@
     "seasonSettled": false
   },
   "quests": {
-    "day": "Thu Dec 24 2026",
+    "day": "Fri Dec 25 2026",
     "items": [
       {
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 39,
-        "reward": 150,
-        "claimed": true
+        "progress": 0,
+        "reward": 150
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 73,
-        "reward": 40,
-        "claimed": true
+        "progress": 0,
+        "reward": 40
       },
       {
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 4,
-        "reward": 35,
-        "claimed": true
+        "progress": 0,
+        "reward": 35
       },
       {
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 19,
-        "reward": 120,
-        "claimed": true
+        "progress": 0,
+        "reward": 120
       }
     ]
   },
@@ -458,7 +454,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ]
     },
     {
       "id": "dragon-06",
@@ -472,7 +476,15 @@
       "petting": {
         "date": "2026-12-24",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ]
     }
   ],
   "stageTeam": [
