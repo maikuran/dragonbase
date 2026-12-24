@@ -1,10 +1,10 @@
 {
   "player": {
     "level": 17,
-    "xp": 176,
-    "coins": 3455,
+    "xp": 202,
+    "coins": 69,
     "gems": 14,
-    "food": 58,
+    "food": 5,
     "energy": 0,
     "energyAt": 1797980091668,
     "arenaEnergy": 0,
@@ -49,9 +49,9 @@
     }
   },
   "island": {
-    "habitat": 6,
+    "habitat": 7,
     "training": 3,
-    "market": 2,
+    "market": 4,
     "academy": 3,
     "temples": {
       "earth": {
@@ -62,23 +62,17 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798104252895,
-    "coinAt": 1798104252895,
-    "coinFraction": 0.7534891999997084,
-    "farmStored": 25.061632777777763,
+    "farmAt": 1798104882879,
+    "coinAt": 1798104823442,
+    "coinFraction": 0.9115263999997048,
+    "farmStored": 0.16157944444442973,
     "gemMine": 4,
     "tree": 1,
     "mineAt": 1798088977996,
     "treeAt": 1798099781401
   },
   "inventory": {
-    "eggs": [
-      {
-        "id": "dragon-17",
-        "level": 1,
-        "receivedAt": 1798104249687
-      }
-    ],
+    "eggs": [],
     "potions": 0,
     "trinkets": [
       {
@@ -236,7 +230,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 149,
+        "progress": 152,
         "reward": 40,
         "claimed": true
       },
@@ -244,7 +238,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 7,
+        "progress": 8,
         "reward": 35,
         "claimed": true
       },
@@ -306,12 +300,14 @@
     {
       "id": "dragon-61",
       "level": 20,
-      "xp": 172,
+      "xp": 272,
       "skills": [
-        "ancient"
+        "ancient",
+        "light"
       ],
       "skillLevels": {
-        "ancient": 3
+        "ancient": 3,
+        "light": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -337,8 +333,8 @@
     },
     {
       "id": "dragon-68",
-      "level": 15,
-      "xp": 863,
+      "level": 16,
+      "xp": 118,
       "skills": [
         "earth"
       ],
@@ -568,6 +564,16 @@
       "masteries": {},
       "trinkets": [],
       "owned": true
+    },
+    {
+      "id": "dragon-17",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
@@ -578,11 +584,5 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "light",
-    "level": 1,
-    "end": 1798104257513,
-    "cost": 108
-  }
+  "academyJob": null
 }
