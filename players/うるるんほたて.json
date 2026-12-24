@@ -1,0 +1,34 @@
+{
+  "name": "うるるんほたて",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-01",
+      "level": 4,
+      "skills": {},
+      "skillElements": [
+        "fire"
+      ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 7,
+      "skills": {},
+      "skillElements": [
+        "ancient",
+        "ice",
+        "light"
+      ]
+    },
+    {
+      "id": "dragon-70",
+      "level": 4,
+      "skills": {},
+      "skillElements": [
+        "ancient",
+        "light"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-24T10:34:33.683Z"
+}
