@@ -1,6 +1,6 @@
 {
   "name": "Hachiware",
-  "trophies": 627,
+  "trophies": 652,
   "team": [
     {
       "id": "dragon-02",
@@ -14,7 +14,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 14,
+      "level": 15,
       "skills": {
         "ancient": 2,
         "ice": 1,
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T03:49:25.428Z"
+  "updatedAt": "2026-12-24T06:50:06.814Z"
 }
