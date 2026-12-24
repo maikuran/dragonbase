@@ -1,10 +1,10 @@
 {
   "name": "Oures",
-  "trophies": 413,
+  "trophies": 438,
   "team": [
     {
       "id": "dragon-01",
-      "level": 12,
+      "level": 13,
       "skills": {
         "fire": 2
       },
@@ -49,5 +49,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T04:20:33.688Z"
+  "updatedAt": "2026-12-24T04:21:20.606Z"
 }
