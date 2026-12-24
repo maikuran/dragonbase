@@ -5,7 +5,7 @@
   "player": {
     "level": 25,
     "xp": 662,
-    "coins": 253,
+    "coins": 286,
     "gems": 13,
     "food": 9,
     "energy": 5,
@@ -549,10 +549,10 @@
       }
     },
     "farm": 5,
-    "farmAt": 1798153081070,
-    "coinAt": 1798153036069,
-    "coinFraction": 0.5443556999998789,
-    "farmStored": 0.8421077777777778,
+    "farmAt": 1798153649573,
+    "coinAt": 1798153649573,
+    "coinFraction": 0.6735716999998793,
+    "farmStored": 3.052952777777778,
     "gemMine": 7,
     "tree": 1,
     "treeAt": 1798146556205,
