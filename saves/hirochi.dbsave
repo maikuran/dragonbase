@@ -4,17 +4,17 @@
   "format": "DBSAVE",
   "player": {
     "level": 23,
-    "xp": 705,
-    "coins": 69,
+    "xp": 2089,
+    "coins": 1716,
     "gems": 1,
-    "food": 17,
+    "food": 330,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798104638863,
+    "arenaEnergyAt": 1798107038863,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798105102758,
-    "trophies": 1125,
+    "expeditionEnergyAt": 1798107502758,
+    "trophies": 1175,
     "giftedLevels": [
       2,
       3,
@@ -303,7 +303,7 @@
     {
       "id": "dragon-70",
       "level": 20,
-      "xp": 881,
+      "xp": 1237,
       "skills": [
         "light",
         "ancient"
@@ -335,8 +335,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 19,
-      "xp": 1011,
+      "level": 20,
+      "xp": 230,
       "skills": [
         "fire"
       ],
@@ -489,6 +489,18 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 3,
@@ -534,19 +546,19 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798105202362,
-    "coinAt": 1798105142372,
-    "coinFraction": 0.4280636999998646,
-    "farmStored": 0.23095000000000787,
+    "farmAt": 1798107972928,
+    "coinAt": 1798107957939,
+    "coinFraction": 0.8084445999998744,
+    "farmStored": 9.466170000000005,
     "gemMine": 6,
     "tree": 1,
     "treeAt": 1798103356205,
     "mineAt": 1798092556205
   },
   "progress": {
-    "wins": 96,
-    "battles": 96,
-    "stageUnlocked": 36,
+    "wins": 100,
+    "battles": 100,
+    "stageUnlocked": 38,
     "stageCleared": [
       1,
       2,
@@ -582,7 +594,9 @@
       32,
       33,
       34,
-      35
+      35,
+      36,
+      37
     ],
     "claimed": {}
   },
@@ -602,7 +616,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 60,
+        "progress": 64,
         "reward": 150,
         "claimed": true
       },
@@ -626,7 +640,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 29,
+        "progress": 31,
         "reward": 120,
         "claimed": true
       }
