@@ -1,0 +1,51 @@
+{
+  "name": "リーナさま",
+  "trophies": 364,
+  "team": [
+    {
+      "id": "dragon-01",
+      "level": 10,
+      "skills": {
+        "fire": 1
+      },
+      "skillElements": [
+        "fire"
+      ],
+      "sigil": {
+        "type": "berserk",
+        "rank": "Common"
+      }
+    },
+    {
+      "id": "dragon-61",
+      "level": 16,
+      "skills": {
+        "ancient": 1
+      },
+      "skillElements": [
+        "ancient",
+        "ice",
+        "light"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Normal"
+      }
+    },
+    {
+      "id": "dragon-65",
+      "level": 10,
+      "skills": {
+        "fire": 1
+      },
+      "skillElements": [
+        "fire"
+      ],
+      "sigil": {
+        "type": "berserk",
+        "rank": "Common"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-24T09:17:52.298Z"
+}
