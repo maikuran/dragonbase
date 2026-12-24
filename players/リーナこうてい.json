@@ -1,10 +1,10 @@
 {
   "name": "リーナこうてい",
-  "trophies": 75,
+  "trophies": 100,
   "team": [
     {
       "id": "dragon-01",
-      "level": 3,
+      "level": 5,
       "skills": {},
       "skillElements": [
         "fire"
@@ -12,22 +12,32 @@
     },
     {
       "id": "dragon-61",
-      "level": 6,
+      "level": 7,
       "skills": {},
       "skillElements": [
         "ancient",
         "ice",
         "light"
-      ]
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Normal"
+      }
     },
     {
       "id": "dragon-65",
-      "level": 5,
-      "skills": {},
+      "level": 6,
+      "skills": {
+        "fire": 1
+      },
       "skillElements": [
         "fire"
-      ]
+      ],
+      "sigil": {
+        "type": "berserk",
+        "rank": "Common"
+      }
     }
   ],
-  "updatedAt": "2026-12-24T04:25:35.978Z"
+  "updatedAt": "2026-12-24T04:29:43.166Z"
 }
