@@ -1,28 +1,35 @@
 {
   "player": {
-    "level": 7,
-    "xp": 692,
-    "coins": 97,
+    "level": 8,
+    "xp": 64,
+    "coins": 299,
     "gems": 0,
-    "food": 12,
+    "food": 32,
     "energy": 5,
     "energyAt": 1798084917060,
-    "arenaEnergy": 3,
+    "arenaEnergy": 2,
     "arenaEnergyAt": 1798094610889,
     "expeditionEnergy": 3,
     "expeditionEnergyAt": 1798094873837,
-    "trophies": 151,
+    "trophies": 176,
     "giftedLevels": [
       2,
       3,
       4,
       5,
       6,
-      7
+      7,
+      8
     ]
   },
   "inventory": {
-    "eggs": [],
+    "eggs": [
+      {
+        "id": "dragon-13",
+        "level": 1,
+        "receivedAt": 1798095531292
+      }
+    ],
     "potions": 0,
     "trinkets": [
       {
@@ -141,17 +148,17 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798095483211,
-    "coinAt": 1798095468182,
-    "coinFraction": 0.36047819999997444,
-    "farmStored": 10.73769,
+    "farmAt": 1798095557782,
+    "coinAt": 1798095531508,
+    "coinFraction": 0.46923399999997395,
+    "farmStored": 10.944831666666671,
     "gemMine": 1,
     "tree": 1,
     "mineAt": 1798084970277
   },
   "progress": {
-    "wins": 17,
-    "battles": 19,
+    "wins": 18,
+    "battles": 20,
     "stageUnlocked": 9,
     "stageCleared": [
       1,
@@ -191,7 +198,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 17,
+        "progress": 18,
         "reward": 150,
         "claimed": true
       },
@@ -215,7 +222,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 7,
+        "progress": 8,
         "reward": 120,
         "claimed": true
       }
@@ -225,7 +232,7 @@
     {
       "id": "dragon-01",
       "level": 6,
-      "xp": 182,
+      "xp": 222,
       "skills": [
         "fire"
       ],
@@ -277,7 +284,7 @@
     {
       "id": "dragon-61",
       "level": 12,
-      "xp": 87,
+      "xp": 127,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -305,7 +312,7 @@
     {
       "id": "dragon-65",
       "level": 8,
-      "xp": 83,
+      "xp": 123,
       "skills": [
         "fire"
       ],
