@@ -1,16 +1,16 @@
 {
   "player": {
-    "level": 12,
-    "xp": 283,
-    "coins": 71,
+    "level": 13,
+    "xp": 1204,
+    "coins": 2169,
     "gems": 14,
-    "food": 15,
+    "food": 5,
     "energy": 0,
     "energyAt": 1797980091668,
     "arenaEnergy": 0,
     "arenaEnergyAt": 1798091925842,
-    "expeditionEnergy": 4,
-    "expeditionEnergyAt": 1798091768093,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798092968093,
     "trophies": 463,
     "giftedLevels": [
       2,
@@ -23,7 +23,8 @@
       9,
       10,
       11,
-      12
+      12,
+      13
     ]
   },
   "events": {
@@ -57,10 +58,10 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798092916623,
-    "coinAt": 1798092900877,
-    "coinFraction": 0.8869221999998391,
-    "farmStored": 1.3319749999999986,
+    "farmAt": 1798093005886,
+    "coinAt": 1798092975880,
+    "coinFraction": 0.46702539999983905,
+    "farmStored": 1.5799277777777765,
     "gemMine": 4,
     "tree": 1,
     "mineAt": 1798088977996,
@@ -76,6 +77,42 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -201,9 +238,9 @@
     }
   },
   "progress": {
-    "wins": 38,
-    "battles": 40,
-    "stageUnlocked": 18,
+    "wins": 43,
+    "battles": 45,
+    "stageUnlocked": 23,
     "stageCleared": [
       1,
       2,
@@ -221,7 +258,12 @@
       14,
       15,
       16,
-      17
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
     ],
     "claimed": {}
   },
@@ -230,7 +272,7 @@
     "sfx": true,
     "bgmVolume": 100,
     "sfxVolume": 100,
-    "uiZoom": 75,
+    "uiZoom": 60,
     "savePath": "saves/Dragon_Battle_v1.0.dbsave",
     "githubPath": "saves/kanichan.dbsave",
     "githubBranch": "main"
@@ -251,7 +293,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 32,
+        "progress": 37,
         "reward": 150,
         "claimed": true
       },
@@ -259,7 +301,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 80,
+        "progress": 102,
         "reward": 40,
         "claimed": true
       },
@@ -307,7 +349,7 @@
     {
       "id": "dragon-02",
       "level": 10,
-      "xp": 430,
+      "xp": 528,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -328,8 +370,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 14,
-      "xp": 595,
+      "level": 16,
+      "xp": 535,
       "skills": [
         "ancient"
       ],
@@ -360,8 +402,8 @@
     },
     {
       "id": "dragon-68",
-      "level": 13,
-      "xp": 416,
+      "level": 14,
+      "xp": 190,
       "skills": [
         "earth"
       ],
@@ -414,8 +456,12 @@
       "id": "dragon-66",
       "level": 1,
       "xp": 0,
-      "skills": [],
-      "skillLevels": {},
+      "skills": [
+        "water"
+      ],
+      "skillLevels": {
+        "water": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -529,11 +575,5 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-66",
-    "element": "water",
-    "level": 1,
-    "end": 1798092924108,
-    "cost": 66
-  }
+  "academyJob": null
 }
