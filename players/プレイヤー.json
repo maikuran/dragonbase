@@ -1,0 +1,35 @@
+{
+  "name": "プレイヤー",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-01",
+      "level": 3,
+      "skills": {},
+      "skillElements": [
+        "fire"
+      ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 7,
+      "skills": {
+        "ancient": 1
+      },
+      "skillElements": [
+        "ancient",
+        "ice",
+        "light"
+      ]
+    },
+    {
+      "id": "dragon-62",
+      "level": 6,
+      "skills": {},
+      "skillElements": [
+        "dark"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-24T03:55:37.127Z"
+}
