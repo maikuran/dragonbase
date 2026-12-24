@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 17,
-    "xp": 202,
-    "coins": 69,
-    "gems": 14,
-    "food": 5,
-    "energy": 0,
-    "energyAt": 1797980091668,
+    "xp": 872,
+    "coins": 58,
+    "gems": 4,
+    "food": 3,
+    "energy": 5,
+    "energyAt": 1798105430978,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798104022248,
+    "arenaEnergyAt": 1798105222248,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798104152953,
-    "trophies": 688,
+    "expeditionEnergyAt": 1798105352953,
+    "trophies": 713,
     "giftedLevels": [
       2,
       3,
@@ -62,10 +62,10 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798104882879,
-    "coinAt": 1798104823442,
-    "coinFraction": 0.9115263999997048,
-    "farmStored": 0.16157944444442973,
+    "farmAt": 1798105440472,
+    "coinAt": 1798105395470,
+    "coinFraction": 0.9705487999996967,
+    "farmStored": 1.0202227777777633,
     "gemMine": 4,
     "tree": 1,
     "mineAt": 1798088977996,
@@ -75,58 +75,6 @@
     "eggs": [],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -160,9 +108,9 @@
     }
   },
   "progress": {
-    "wins": 60,
-    "battles": 62,
-    "stageUnlocked": 30,
+    "wins": 62,
+    "battles": 64,
+    "stageUnlocked": 31,
     "stageCleared": [
       1,
       2,
@@ -192,7 +140,8 @@
       26,
       27,
       28,
-      29
+      29,
+      30
     ],
     "claimed": {}
   },
@@ -222,7 +171,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 54,
+        "progress": 56,
         "reward": 150,
         "claimed": true
       },
@@ -230,7 +179,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 152,
+        "progress": 159,
         "reward": 40,
         "claimed": true
       },
@@ -238,7 +187,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 8,
+        "progress": 9,
         "reward": 35,
         "claimed": true
       },
@@ -246,7 +195,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 27,
+        "progress": 28,
         "reward": 120,
         "claimed": true
       }
@@ -300,14 +249,16 @@
     {
       "id": "dragon-61",
       "level": 20,
-      "xp": 272,
+      "xp": 442,
       "skills": [
         "ancient",
-        "light"
+        "light",
+        "ice"
       ],
       "skillLevels": {
         "ancient": 3,
-        "light": 1
+        "light": 1,
+        "ice": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -317,7 +268,7 @@
         "rank": "Normal"
       },
       "trinketEnhancements": {
-        "hp": 5,
+        "hp": 8,
         "attack": 3,
         "defense": 1
       },
@@ -334,7 +285,7 @@
     {
       "id": "dragon-68",
       "level": 16,
-      "xp": 118,
+      "xp": 848,
       "skills": [
         "earth"
       ],
@@ -513,7 +464,11 @@
       },
       "elements": [
         "wind"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-13",
@@ -531,7 +486,11 @@
       },
       "elements": [
         "light"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-14",
@@ -563,7 +522,19 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     },
     {
       "id": "dragon-17",
@@ -573,7 +544,19 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ],
+      "petting": {
+        "date": "2026-12-24",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
