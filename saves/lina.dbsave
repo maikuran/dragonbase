@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 8,
-    "xp": 64,
-    "coins": 299,
+    "level": 9,
+    "xp": 287,
+    "coins": 91,
     "gems": 0,
-    "food": 32,
+    "food": 3,
     "energy": 5,
     "energyAt": 1798084917060,
-    "arenaEnergy": 2,
+    "arenaEnergy": 0,
     "arenaEnergyAt": 1798094610889,
-    "expeditionEnergy": 3,
+    "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798094873837,
-    "trophies": 176,
+    "trophies": 226,
     "giftedLevels": [
       2,
       3,
@@ -19,7 +19,8 @@
       5,
       6,
       7,
-      8
+      8,
+      9
     ]
   },
   "inventory": {
@@ -32,6 +33,34 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -141,25 +170,25 @@
     "habitat": 4,
     "training": 2,
     "market": 1,
-    "academy": 2,
+    "academy": 3,
     "temples": {
       "ice": {
         "level": 1
       }
     },
     "farm": 3,
-    "farmAt": 1798095557782,
-    "coinAt": 1798095531508,
-    "coinFraction": 0.46923399999997395,
-    "farmStored": 10.944831666666671,
+    "farmAt": 1798095767774,
+    "coinAt": 1798095737774,
+    "coinFraction": 0.3795149999999725,
+    "farmStored": 0.5281427777777841,
     "gemMine": 1,
     "tree": 1,
     "mineAt": 1798084970277
   },
   "progress": {
-    "wins": 18,
-    "battles": 20,
-    "stageUnlocked": 9,
+    "wins": 23,
+    "battles": 25,
+    "stageUnlocked": 11,
     "stageCleared": [
       1,
       2,
@@ -168,7 +197,9 @@
       5,
       6,
       7,
-      8
+      8,
+      9,
+      10
     ],
     "claimed": {}
   },
@@ -198,7 +229,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 18,
+        "progress": 23,
         "reward": 150,
         "claimed": true
       },
@@ -206,7 +237,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 58,
+        "progress": 73,
         "reward": 40,
         "claimed": true
       },
@@ -214,7 +245,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 1,
+        "progress": 2,
         "reward": 35,
         "claimed": true
       },
@@ -222,7 +253,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 8,
+        "progress": 10,
         "reward": 120,
         "claimed": true
       }
@@ -231,8 +262,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 6,
-      "xp": 222,
+      "level": 7,
+      "xp": 332,
       "skills": [
         "fire"
       ],
@@ -283,10 +314,14 @@
     },
     {
       "id": "dragon-61",
-      "level": 12,
-      "xp": 127,
-      "skills": [],
-      "skillLevels": {},
+      "level": 13,
+      "xp": 202,
+      "skills": [
+        "ancient"
+      ],
+      "skillLevels": {
+        "ancient": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -311,8 +346,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 8,
-      "xp": 123,
+      "level": 9,
+      "xp": 390,
       "skills": [
         "fire"
       ],
