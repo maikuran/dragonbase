@@ -1,6 +1,6 @@
 {
   "name": "Rugia",
-  "trophies": 25,
+  "trophies": 50,
   "team": [
     {
       "id": "dragon-01",
@@ -41,5 +41,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T03:57:53.453Z"
+  "updatedAt": "2026-12-24T03:58:11.026Z"
 }
