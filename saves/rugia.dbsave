@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 9,
-    "xp": 212,
-    "coins": 75,
+    "level": 11,
+    "xp": 188,
+    "coins": 2147,
     "gems": 4,
-    "food": 3,
+    "food": 428,
     "energy": 5,
     "energyAt": 1798084281751,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798109939995,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798110038364,
-    "trophies": 300,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798155982448,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798156082242,
+    "trophies": 425,
     "giftedLevels": [
       2,
       3,
@@ -20,13 +20,69 @@
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11
     ]
   },
   "inventory": {
-    "eggs": [],
+    "eggs": [
+      {
+        "id": "dragon-16",
+        "level": 1,
+        "receivedAt": 1798156106449
+      }
+    ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -187,18 +243,18 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798155970670,
-    "coinAt": 1798155970670,
-    "coinFraction": 0.7294162999994604,
-    "farmStored": 0.12095277777777778,
+    "farmAt": 1798156150670,
+    "coinAt": 1798156105669,
+    "coinFraction": 0.13687599999945865,
+    "farmStored": 0.6209527777777778,
     "gemMine": 2,
     "tree": 1,
     "mineAt": 1798141921681
   },
   "progress": {
-    "wins": 24,
-    "battles": 25,
-    "stageUnlocked": 11,
+    "wins": 34,
+    "battles": 35,
+    "stageUnlocked": 16,
     "stageCleared": [
       1,
       2,
@@ -209,7 +265,12 @@
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
     ],
     "claimed": {}
   },
@@ -230,7 +291,9 @@
       "dragon-62"
     ],
     "name": "Rugia",
-    "seasonSettled": false
+    "seasonSettled": false,
+    "trophies": 375,
+    "updatedAt": 1798156056221
   },
   "quests": {
     "day": "Fri Dec 25 2026",
@@ -239,7 +302,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 0,
+        "progress": 10,
         "reward": 150
       },
       {
@@ -260,7 +323,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 0,
+        "progress": 5,
         "reward": 120
       }
     ]
@@ -268,8 +331,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 8,
-      "xp": 181,
+      "level": 9,
+      "xp": 369,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -312,8 +375,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 12,
-      "xp": 80,
+      "level": 13,
+      "xp": 16,
       "skills": [
         "ancient",
         "ice"
@@ -346,8 +409,8 @@
     },
     {
       "id": "dragon-62",
-      "level": 11,
-      "xp": 58,
+      "level": 12,
+      "xp": 60,
       "skills": [
         "dark"
       ],
@@ -551,6 +614,12 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-61",
+    "element": "light",
+    "level": 1,
+    "end": 1798156168546,
+    "cost": 97
+  },
   "breedingJob": null
 }
