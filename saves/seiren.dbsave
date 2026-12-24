@@ -5,15 +5,15 @@
   "player": {
     "level": 19,
     "xp": 173,
-    "coins": 12,
-    "gems": 9,
-    "food": 4,
+    "coins": 2421,
+    "gems": 5,
+    "food": 16,
     "energy": 5,
     "energyAt": 1797977529073,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798109634483,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798109426730,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798155234483,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798155026730,
     "trophies": 863,
     "giftedLevels": [
       2,
@@ -481,6 +481,11 @@
         "id": "dragon-19",
         "level": 1,
         "receivedAt": 1798075816117
+      },
+      {
+        "id": "dragon-65",
+        "level": 1,
+        "receivedAt": 1798155459634
       }
     ],
     "potions": 0,
@@ -593,14 +598,14 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798109776601,
-    "coinAt": 1798109746601,
-    "coinFraction": 0.7233187999990123,
-    "farmStored": 0.683230555555565,
+    "farmAt": 1798155470662,
+    "coinAt": 1798155455643,
+    "coinFraction": 0.9429871999982424,
+    "farmStored": 120,
     "gemMine": 8,
-    "tree": 1,
-    "treeAt": 1798107407736,
-    "mineAt": 1798093007736
+    "tree": 2,
+    "treeAt": 1798150607736,
+    "mineAt": 1798150607736
   },
   "progress": {
     "wins": 74,
@@ -661,39 +666,35 @@
     "seasonSettled": false
   },
   "quests": {
-    "day": "Thu Dec 24 2026",
+    "day": "Fri Dec 25 2026",
     "items": [
       {
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 49,
-        "reward": 150,
-        "claimed": true
+        "progress": 0,
+        "reward": 150
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 141,
-        "reward": 40,
-        "claimed": true
+        "progress": 0,
+        "reward": 40
       },
       {
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 8,
-        "reward": 35,
-        "claimed": true
+        "progress": 0,
+        "reward": 35
       },
       {
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 25,
-        "reward": 120,
-        "claimed": true
+        "progress": 0,
+        "reward": 120
       }
     ]
   },
@@ -709,12 +710,14 @@
       "claimedDays": [
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "claimedIds": [
         "dragon-70",
         "dragon-64",
-        "dragon-62"
+        "dragon-62",
+        "dragon-65"
       ]
     },
     "iruDragon2027": {
