@@ -1,10 +1,10 @@
 {
   "name": "Rugia",
-  "trophies": 50,
+  "trophies": 75,
   "team": [
     {
       "id": "dragon-01",
-      "level": 3,
+      "level": 4,
       "skills": {},
       "skillElements": [
         "fire"
@@ -41,5 +41,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T03:58:11.026Z"
+  "updatedAt": "2026-12-24T03:58:25.773Z"
 }
