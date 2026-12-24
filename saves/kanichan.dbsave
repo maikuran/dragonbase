@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 15,
-    "xp": 283,
-    "coins": 11,
+    "xp": 649,
+    "coins": 722,
     "gems": 14,
-    "food": 30,
+    "food": 113,
     "energy": 0,
     "energyAt": 1797980091668,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798096725842,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798096568093,
-    "trophies": 563,
+    "arenaEnergyAt": 1798104022248,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798103768093,
+    "trophies": 688,
     "giftedLevels": [
       2,
       3,
@@ -60,14 +60,14 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798096909660,
-    "coinAt": 1798096909661,
-    "coinFraction": 0.029822199999792076,
-    "farmStored": 0.5841827777777737,
+    "farmAt": 1798104132879,
+    "coinAt": 1798104117927,
+    "coinFraction": 0.35600599999970983,
+    "farmStored": 24.661579444444435,
     "gemMine": 4,
     "tree": 1,
     "mineAt": 1798088977996,
-    "treeAt": 1798088981401
+    "treeAt": 1798099781401
   },
   "inventory": {
     "eggs": [],
@@ -118,8 +118,8 @@
     }
   },
   "progress": {
-    "wins": 50,
-    "battles": 52,
+    "wins": 55,
+    "battles": 57,
     "stageUnlocked": 25,
     "stageCleared": [
       1,
@@ -175,7 +175,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 44,
+        "progress": 49,
         "reward": 150,
         "claimed": true
       },
@@ -183,7 +183,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 120,
+        "progress": 121,
         "reward": 40,
         "claimed": true
       },
@@ -199,7 +199,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 22,
+        "progress": 27,
         "reward": 120,
         "claimed": true
       }
@@ -253,7 +253,7 @@
     {
       "id": "dragon-61",
       "level": 18,
-      "xp": 211,
+      "xp": 411,
       "skills": [
         "ancient"
       ],
@@ -285,7 +285,7 @@
     {
       "id": "dragon-68",
       "level": 15,
-      "xp": 8,
+      "xp": 258,
       "skills": [
         "earth"
       ],
@@ -300,7 +300,7 @@
         "rank": "Common"
       },
       "trinketEnhancements": {
-        "hp": 5,
+        "hp": 6,
         "attack": 1,
         "defense": 0
       },
@@ -474,7 +474,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ]
     },
     {
       "id": "dragon-14",
@@ -488,7 +496,15 @@
       "petting": {
         "date": "2026-12-24",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ]
     }
   ],
   "stageTeam": [
@@ -499,5 +515,11 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": null
+  "academyJob": {
+    "dragon": "dragon-61",
+    "element": "light",
+    "level": 1,
+    "end": 1798104257513,
+    "cost": 108
+  }
 }
