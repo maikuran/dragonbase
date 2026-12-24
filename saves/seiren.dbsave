@@ -5,13 +5,13 @@
   "player": {
     "level": 10,
     "xp": 911,
-    "coins": 989,
+    "coins": 1453,
     "gems": 18,
-    "food": 6,
+    "food": 9,
     "energy": 5,
     "energyAt": 1797977529073,
-    "arenaEnergy": 4,
-    "arenaEnergyAt": 1798070600274,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798075400274,
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1797977529073,
     "trophies": 263,
@@ -222,8 +222,12 @@
       "id": "dragon-70",
       "level": 9,
       "xp": 316,
-      "skills": [],
-      "skillLevels": {},
+      "skills": [
+        "ancient"
+      ],
+      "skillLevels": {
+        "ancient": 2
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -385,7 +389,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ]
     }
   ],
   "inventory": {
@@ -442,13 +454,13 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798070702309,
-    "coinAt": 1798070672310,
-    "coinFraction": 0.18502419999957986,
-    "farmStored": 0.14353055555555555,
+    "farmAt": 1798075746885,
+    "coinAt": 1798075716808,
+    "coinFraction": 0.5612173999995207,
+    "farmStored": 14.156241666666666,
     "gemMine": 3,
     "tree": 1,
-    "treeAt": 1798064207736,
+    "treeAt": 1798075007736,
     "mineAt": 1798064207736
   },
   "progress": {
@@ -506,21 +518,24 @@
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
         "progress": 8,
-        "reward": 40
+        "reward": 40,
+        "claimed": true
       },
       {
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
         "progress": 1,
-        "reward": 35
+        "reward": 35,
+        "claimed": true
       },
       {
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
         "progress": 1,
-        "reward": 120
+        "reward": 120,
+        "claimed": true
       }
     ]
   },
@@ -529,13 +544,7 @@
     "dragon-02",
     "dragon-61"
   ],
-  "academyJob": {
-    "dragon": "dragon-70",
-    "element": "ancient",
-    "level": 2,
-    "end": 1798071292845,
-    "cost": 477
-  },
+  "academyJob": null,
   "breedingJob": null,
   "events": {
     "christmas2026": {
