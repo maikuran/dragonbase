@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 14,
-    "xp": 659,
-    "coins": 87,
-    "gems": 0,
-    "food": 19,
+    "level": 16,
+    "xp": 464,
+    "coins": 246,
+    "gems": 3,
+    "food": 0,
     "energy": 5,
     "energyAt": 1798061964199,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798084045440,
+    "arenaEnergyAt": 1798094971367,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798083927327,
-    "trophies": 627,
+    "expeditionEnergyAt": 1798095267814,
+    "trophies": 715,
     "giftedLevels": [
       2,
       3,
@@ -25,7 +25,9 @@
       11,
       12,
       13,
-      14
+      14,
+      15,
+      16
     ]
   },
   "events": {
@@ -56,31 +58,36 @@
       },
       "ice": {
         "level": 1
+      },
+      "light": {
+        "level": 1
+      },
+      "fire": {
+        "level": 1
+      },
+      "earth": {
+        "level": 1
       }
     },
     "farm": 4,
-    "farmAt": 1798084219854,
-    "coinAt": 1798084189836,
-    "coinFraction": 0.21924889999993313,
-    "farmStored": 1.9084305555555499,
+    "farmAt": 1798095428848,
+    "coinAt": 1798095413814,
+    "coinFraction": 0.06592389999988679,
+    "farmStored": 2.2717438888888855,
     "gemMine": 3,
     "tree": 2,
-    "mineAt": 1798057691593
+    "mineAt": 1798086491593
   },
   "inventory": {
     "eggs": [
       {
-        "id": "dragon-14",
+        "id": "dragon-16",
         "level": 1,
-        "receivedAt": 1798083952513
+        "receivedAt": 1798095334846
       }
     ],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -146,9 +153,9 @@
     }
   },
   "progress": {
-    "wins": 52,
-    "battles": 57,
-    "stageUnlocked": 22,
+    "wins": 61,
+    "battles": 67,
+    "stageUnlocked": 26,
     "stageCleared": [
       1,
       2,
@@ -170,7 +177,11 @@
       18,
       19,
       20,
-      21
+      21,
+      22,
+      23,
+      24,
+      25
     ],
     "claimed": {}
   },
@@ -200,7 +211,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 34,
+        "progress": 43,
         "reward": 150,
         "claimed": true
       },
@@ -208,7 +219,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 122,
+        "progress": 153,
         "reward": 40,
         "claimed": true
       },
@@ -216,7 +227,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 7,
+        "progress": 8,
         "reward": 35,
         "claimed": true
       },
@@ -224,7 +235,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 15,
+        "progress": 19,
         "reward": 120,
         "claimed": true
       }
@@ -260,7 +271,7 @@
     {
       "id": "dragon-02",
       "level": 10,
-      "xp": 293,
+      "xp": 453,
       "skills": [
         "water"
       ],
@@ -285,8 +296,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 15,
-      "xp": 566,
+      "level": 18,
+      "xp": 18,
       "skills": [
         "ancient",
         "ice",
@@ -305,7 +316,7 @@
         "rank": "Common"
       },
       "trinketEnhancements": {
-        "hp": 1,
+        "hp": 3,
         "attack": 0,
         "defense": 0
       },
@@ -524,6 +535,26 @@
       "elements": [
         "ice"
       ]
+    },
+    {
+      "id": "dragon-58",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-14",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
@@ -534,9 +565,12 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": null,
-  "breedingJob": {
-    "id": "dragon-58",
-    "end": 1798087795339
-  }
+  "academyJob": {
+    "dragon": "dragon-70",
+    "element": "ancient",
+    "level": 2,
+    "end": 1798095736840,
+    "cost": 487
+  },
+  "breedingJob": null
 }
