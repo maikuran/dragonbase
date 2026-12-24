@@ -1,27 +1,36 @@
 {
   "player": {
-    "level": 1,
-    "xp": 0,
-    "coins": 1200,
-    "gems": 50,
-    "food": 180,
+    "level": 3,
+    "xp": 146,
+    "coins": 5,
+    "gems": 0,
+    "food": 8,
     "energy": 5,
     "energyAt": 1798084917060,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798084917060,
+    "arenaEnergy": 3,
+    "arenaEnergyAt": 1798086210889,
     "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798084917060,
-    "trophies": 0,
-    "giftedLevels": []
+    "expeditionEnergyAt": 1798086225350,
+    "trophies": 50,
+    "giftedLevels": [
+      2,
+      3
+    ]
   },
   "inventory": {
-    "eggs": [],
-    "potions": 3,
+    "eggs": [
+      {
+        "id": "dragon-03",
+        "level": 1,
+        "receivedAt": 1798084982998
+      }
+    ],
+    "potions": 0,
     "trinkets": [],
     "sigilTrinkets": 5,
     "sigils": {
-      "Common": 2,
-      "Normal": 0,
+      "Common": 3,
+      "Normal": 1,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
@@ -32,7 +41,7 @@
       "vitality": 0,
       "swift": 0,
       "elemental": 0,
-      "berserk": 0,
+      "berserk": 2,
       "fortune": 0,
       "recovery": 0,
       "piercing": 0,
@@ -55,24 +64,27 @@
     }
   },
   "island": {
-    "habitat": 1,
-    "training": 1,
+    "habitat": 3,
+    "training": 2,
     "market": 1,
-    "academy": 1,
+    "academy": 2,
     "temples": {},
-    "farm": 1,
-    "farmAt": 1798084947172,
-    "coinAt": 1798084917060,
-    "coinFraction": 0,
-    "farmStored": 0.05018666666666667,
-    "gemMine": 0,
-    "tree": 0
+    "farm": 2,
+    "farmAt": 1798086286014,
+    "coinAt": 1798086241033,
+    "coinFraction": 0.45234980000000014,
+    "farmStored": 2.2899211111111106,
+    "gemMine": 1,
+    "tree": 1,
+    "mineAt": 1798084970277
   },
   "progress": {
-    "wins": 0,
-    "battles": 0,
-    "stageUnlocked": 1,
-    "stageCleared": [],
+    "wins": 3,
+    "battles": 3,
+    "stageUnlocked": 2,
+    "stageCleared": [
+      1
+    ],
     "claimed": {}
   },
   "settings": {
@@ -88,9 +100,10 @@
   "arena": {
     "team": [
       "dragon-01",
-      "dragon-02"
+      "dragon-61",
+      "dragon-65"
     ],
-    "name": "プレイヤー",
+    "name": "リーナこうてい",
     "seasonSettled": false
   },
   "quests": {
@@ -100,15 +113,16 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 0,
+        "progress": 3,
         "reward": 150
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 0,
-        "reward": 40
+        "progress": 24,
+        "reward": 40,
+        "claimed": true
       },
       {
         "id": "farm",
@@ -121,7 +135,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 0,
+        "progress": 2,
         "reward": 120
       }
     ]
@@ -129,8 +143,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 1,
-      "xp": 0,
+      "level": 3,
+      "xp": 64,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -165,30 +179,56 @@
     },
     {
       "id": "dragon-61",
-      "level": 1,
-      "xp": 0,
+      "level": 6,
+      "xp": 125,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient",
+        "ice",
+        "light"
+      ]
     },
     {
       "id": "dragon-65",
-      "level": 1,
-      "xp": 0,
+      "level": 5,
+      "xp": 136,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ]
     }
   ],
   "stageTeam": [
     "dragon-01",
-    "dragon-02"
+    "dragon-61",
+    "dragon-65"
   ],
   "game": "Dragon Battle",
   "version": "1.1",
-  "format": "DBSAVE"
+  "format": "DBSAVE",
+  "academyJob": {
+    "dragon": "dragon-65",
+    "element": "fire",
+    "level": 1,
+    "end": 1798086383544,
+    "cost": 80
+  }
 }
