@@ -1,10 +1,10 @@
 {
   "player": {
     "level": 11,
-    "xp": 577,
-    "coins": 1289,
+    "xp": 663,
+    "coins": 191,
     "gems": 0,
-    "food": 229,
+    "food": 9,
     "energy": 5,
     "energyAt": 1798084917060,
     "arenaEnergy": 0,
@@ -34,28 +34,7 @@
       }
     ],
     "potions": 0,
-    "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      }
-    ],
+    "trinkets": [],
     "sigilTrinkets": 2,
     "sigils": {
       "Common": 1,
@@ -100,13 +79,16 @@
     "temples": {
       "ice": {
         "level": 1
+      },
+      "fire": {
+        "level": 1
       }
     },
     "farm": 3,
-    "farmAt": 1798103765184,
-    "coinAt": 1798103720207,
-    "coinFraction": 0.20933199999989238,
-    "farmStored": 10.743170555555562,
+    "farmAt": 1798103840186,
+    "coinAt": 1798103795185,
+    "coinFraction": 0.7810773999998917,
+    "farmStored": 0.9515094444444504,
     "gemMine": 1,
     "tree": 1,
     "mineAt": 1798084970277
@@ -167,7 +149,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 87,
+        "progress": 100,
         "reward": 40,
         "claimed": true
       },
@@ -175,7 +157,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 3,
+        "progress": 4,
         "reward": 35,
         "claimed": true
       },
@@ -192,8 +174,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 9,
-      "xp": 344,
+      "level": 10,
+      "xp": 27,
       "skills": [
         "fire"
       ],
@@ -244,8 +226,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 15,
-      "xp": 355,
+      "level": 16,
+      "xp": 60,
       "skills": [
         "ancient"
       ],
@@ -256,7 +238,7 @@
       "trinkets": [],
       "owned": true,
       "trinketEnhancements": {
-        "hp": 4,
+        "hp": 5,
         "attack": 1,
         "defense": 0
       },
