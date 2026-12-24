@@ -2,15 +2,15 @@
   "player": {
     "level": 18,
     "xp": 99,
-    "coins": 179,
-    "gems": 3,
+    "coins": 2311,
+    "gems": 0,
     "food": 5,
     "energy": 5,
     "energyAt": 1798061964199,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798109888569,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798109996050,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798155488569,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798155596050,
     "trophies": 840,
     "giftedLevels": [
       2,
@@ -72,13 +72,13 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798110118704,
-    "coinAt": 1798110058723,
-    "coinFraction": 0.3079498999997021,
-    "farmStored": 0.2379305555555506,
+    "farmAt": 1798156242964,
+    "coinAt": 1798156242965,
+    "coinFraction": 0.6984338999991451,
+    "farmStored": 144,
     "gemMine": 6,
     "tree": 2,
-    "mineAt": 1798086491593
+    "mineAt": 1798144091593
   },
   "inventory": {
     "eggs": [
@@ -101,7 +101,7 @@
     ],
     "sigilTrinkets": 10,
     "sigils": {
-      "Common": 1,
+      "Common": 2,
       "Normal": 0,
       "Hyper": 0,
       "Super": 0,
@@ -109,7 +109,7 @@
     },
     "sigilTypes": {
       "royal": 0,
-      "guardian": 0,
+      "guardian": 1,
       "vitality": 0,
       "swift": 0,
       "elemental": 0,
@@ -178,39 +178,35 @@
     "seasonSettled": false
   },
   "quests": {
-    "day": "Thu Dec 24 2026",
+    "day": "Fri Dec 25 2026",
     "items": [
       {
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 53,
-        "reward": 150,
-        "claimed": true
+        "progress": 0,
+        "reward": 150
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 186,
-        "reward": 40,
-        "claimed": true
+        "progress": 0,
+        "reward": 40
       },
       {
         "id": "farm",
-        "name": "のうじょうからしょくりょうをうけとる",
+        "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 9,
-        "reward": 35,
-        "claimed": true
+        "progress": 0,
+        "reward": 35
       },
       {
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 24,
-        "reward": 120,
-        "claimed": true
+        "progress": 0,
+        "reward": 120
       }
     ]
   },
