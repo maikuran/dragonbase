@@ -2,7 +2,7 @@
   "player": {
     "level": 11,
     "xp": 663,
-    "coins": 191,
+    "coins": 193,
     "gems": 0,
     "food": 9,
     "energy": 5,
@@ -85,10 +85,10 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798103840186,
-    "coinAt": 1798103795185,
-    "coinFraction": 0.7810773999998917,
-    "farmStored": 0.9515094444444504,
+    "farmAt": 1798103874367,
+    "coinAt": 1798103855185,
+    "coinFraction": 0.8390773999998911,
+    "farmStored": 1.0464566666666724,
     "gemMine": 1,
     "tree": 1,
     "mineAt": 1798084970277
@@ -131,7 +131,7 @@
       "dragon-61",
       "dragon-65"
     ],
-    "name": "リーナこうてい",
+    "name": "リーナさま",
     "seasonSettled": false
   },
   "quests": {
