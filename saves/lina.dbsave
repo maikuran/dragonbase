@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 13,
-    "xp": 408,
-    "coins": 2397,
+    "xp": 718,
+    "coins": 79,
     "gems": 2,
-    "food": 448,
+    "food": 8,
     "energy": 5,
     "energyAt": 1798084917060,
-    "arenaEnergy": 2,
+    "arenaEnergy": 0,
     "arenaEnergyAt": 1798155111797,
     "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798155160318,
-    "trophies": 439,
+    "trophies": 452,
     "giftedLevels": [
       2,
       3,
@@ -37,6 +37,14 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -108,18 +116,18 @@
         "level": 1
       }
     },
-    "farm": 3,
-    "farmAt": 1798155301761,
-    "coinAt": 1798155286696,
-    "coinFraction": 0.6970408999994082,
-    "farmStored": 0.8212194444444445,
-    "gemMine": 1,
+    "farm": 4,
+    "farmAt": 1798155451762,
+    "coinAt": 1798155421783,
+    "coinFraction": 0.3241619999994074,
+    "farmStored": 1.3128833333333338,
+    "gemMine": 4,
     "tree": 1,
     "mineAt": 1798142570277
   },
   "progress": {
-    "wins": 43,
-    "battles": 46,
+    "wins": 44,
+    "battles": 48,
     "stageUnlocked": 19,
     "stageCleared": [
       1,
@@ -161,8 +169,8 @@
     ],
     "name": "リーナさま",
     "seasonSettled": false,
-    "trophies": 389,
-    "updatedAt": 1798155127397
+    "trophies": 464,
+    "updatedAt": 1798155381946
   },
   "quests": {
     "day": "Fri Dec 25 2026",
@@ -171,7 +179,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 8,
+        "progress": 9,
         "reward": 150,
         "claimed": true
       },
@@ -179,7 +187,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 12,
+        "progress": 51,
         "reward": 40,
         "claimed": true
       },
@@ -195,7 +203,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 3,
+        "progress": 4,
         "reward": 120,
         "claimed": true
       }
@@ -205,7 +213,7 @@
     {
       "id": "dragon-01",
       "level": 11,
-      "xp": 67,
+      "xp": 107,
       "skills": [
         "fire"
       ],
@@ -256,13 +264,15 @@
     },
     {
       "id": "dragon-61",
-      "level": 16,
-      "xp": 629,
+      "level": 17,
+      "xp": 82,
       "skills": [
-        "ancient"
+        "ancient",
+        "light"
       ],
       "skillLevels": {
-        "ancient": 1
+        "ancient": 1,
+        "light": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -288,8 +298,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 11,
-      "xp": 568,
+      "level": 12,
+      "xp": 15,
       "skills": [
         "fire"
       ],
@@ -451,8 +461,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 5,
-      "xp": 108,
+      "level": 9,
+      "xp": 451,
       "skills": [
         "ancient"
       ],
@@ -488,7 +498,11 @@
       },
       "elements": [
         "light"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
@@ -499,12 +513,6 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "light",
-    "level": 1,
-    "end": 1798155417607,
-    "cost": 104
-  },
+  "academyJob": null,
   "breedingJob": null
 }
