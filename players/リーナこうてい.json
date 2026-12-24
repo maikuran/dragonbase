@@ -1,10 +1,10 @@
 {
   "name": "リーナこうてい",
-  "trophies": 176,
+  "trophies": 201,
   "team": [
     {
       "id": "dragon-01",
-      "level": 6,
+      "level": 7,
       "skills": {
         "fire": 1
       },
@@ -18,7 +18,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 12,
+      "level": 13,
       "skills": {},
       "skillElements": [
         "ancient",
@@ -32,7 +32,7 @@
     },
     {
       "id": "dragon-65",
-      "level": 8,
+      "level": 9,
       "skills": {
         "fire": 1
       },
@@ -45,5 +45,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T06:59:15.009Z"
+  "updatedAt": "2026-12-24T07:01:44.783Z"
 }
