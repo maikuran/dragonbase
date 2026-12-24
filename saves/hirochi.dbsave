@@ -4,17 +4,17 @@
   "format": "DBSAVE",
   "player": {
     "level": 25,
-    "xp": 662,
-    "coins": 286,
+    "xp": 1793,
+    "coins": 138,
     "gems": 13,
-    "food": 9,
+    "food": 7,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798152638863,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798154140785,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798152913026,
-    "trophies": 1175,
+    "expeditionEnergyAt": 1798154113026,
+    "trophies": 1300,
     "giftedLevels": [
       2,
       3,
@@ -242,8 +242,8 @@
     },
     {
       "id": "dragon-08",
-      "level": 11,
-      "xp": 370,
+      "level": 12,
+      "xp": 427,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -285,7 +285,7 @@
       "owned": true,
       "trinketEnhancements": {
         "hp": 5,
-        "attack": 3,
+        "attack": 4,
         "defense": 1
       },
       "elements": [
@@ -338,7 +338,7 @@
     {
       "id": "dragon-65",
       "level": 20,
-      "xp": 907,
+      "xp": 1237,
       "skills": [
         "fire"
       ],
@@ -434,6 +434,26 @@
         "date": "2026-12-25",
         "count": 2
       }
+    },
+    {
+      "id": "dragon-69",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-16",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "inventory": {
@@ -454,11 +474,6 @@
         "receivedAt": 1798060567817
       },
       {
-        "id": "dragon-16",
-        "level": 1,
-        "receivedAt": 1798060567817
-      },
-      {
         "id": "dragon-17",
         "level": 6,
         "receivedAt": 1798060567817
@@ -472,27 +487,10 @@
         "id": "dragon-22",
         "level": 1,
         "receivedAt": 1798060567817
-      },
-      {
-        "id": "dragon-69",
-        "level": 1,
-        "receivedAt": 1798153019230
       }
     ],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -530,7 +528,7 @@
     }
   },
   "island": {
-    "habitat": 6,
+    "habitat": 7,
     "training": 4,
     "market": 4,
     "academy": 6,
@@ -549,19 +547,19 @@
       }
     },
     "farm": 5,
-    "farmAt": 1798153649573,
-    "coinAt": 1798153649573,
-    "coinFraction": 0.6735716999998793,
-    "farmStored": 3.052952777777778,
+    "farmAt": 1798154301246,
+    "coinAt": 1798154256247,
+    "coinFraction": 0.44146759999988205,
+    "farmStored": 0.5872366666666652,
     "gemMine": 7,
     "tree": 1,
     "treeAt": 1798146556205,
     "mineAt": 1798150156205
   },
   "progress": {
-    "wins": 105,
-    "battles": 105,
-    "stageUnlocked": 42,
+    "wins": 111,
+    "battles": 111,
+    "stageUnlocked": 43,
     "stageCleared": [
       1,
       2,
@@ -603,7 +601,8 @@
       38,
       39,
       40,
-      41
+      41,
+      42
     ],
     "claimed": {}
   },
@@ -614,7 +613,9 @@
       "dragon-65"
     ],
     "name": "Hirochi",
-    "seasonSettled": false
+    "seasonSettled": false,
+    "trophies": 1275,
+    "updatedAt": 1798154181669
   },
   "quests": {
     "day": "Fri Dec 25 2026",
@@ -623,14 +624,15 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 5,
-        "reward": 150
+        "progress": 11,
+        "reward": 150,
+        "claimed": true
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 63,
+        "progress": 76,
         "reward": 40,
         "claimed": true
       },
@@ -638,7 +640,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 1,
+        "progress": 2,
         "reward": 35,
         "claimed": true
       },
@@ -646,8 +648,9 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 0,
-        "reward": 120
+        "progress": 5,
+        "reward": 120,
+        "claimed": true
       }
     ]
   },
