@@ -1,47 +1,51 @@
 {
   "name": "Hirochi",
-  "trophies": 375,
+  "trophies": 400,
   "team": [
     {
-      "id": "dragon-54",
+      "id": "dragon-01",
       "level": 10,
       "skills": {
-        "water": 1,
-        "dark": 1
+        "fire": 3
       },
-      "skillElements": [
-        "water",
-        "dark"
-      ]
-    },
-    {
-      "id": "dragon-65",
-      "level": 10,
-      "skills": {},
       "skillElements": [
         "fire"
       ],
       "sigil": {
-        "type": "swift",
-        "rank": "Common"
+        "type": "royal",
+        "rank": "Hyper"
       }
     },
     {
-      "id": "dragon-61",
-      "level": 15,
+      "id": "dragon-02",
+      "level": 10,
       "skills": {
-        "ancient": 3
+        "water": 3
       },
       "skillElements": [
-        "ancient",
-        "ice",
-        "light"
+        "water"
       ],
       "sigil": {
         "type": "royal",
-        "rank": "Common"
+        "rank": "Hyper"
+      }
+    },
+    {
+      "id": "dragon-54",
+      "level": 10,
+      "skills": {
+        "water": 3,
+        "dark": 3
+      },
+      "skillElements": [
+        "water",
+        "dark"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Hyper"
       }
     }
   ],
-  "updatedAt": "2026-12-23T07:23:45.990Z"
+  "updatedAt": "2026-12-24T01:10:30.489Z"
 }
