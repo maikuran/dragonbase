@@ -3,18 +3,18 @@
   "version": "1.1",
   "format": "DBSAVE",
   "player": {
-    "level": 13,
-    "xp": 311,
-    "coins": 7,
+    "level": 14,
+    "xp": 479,
+    "coins": 52,
     "gems": 3,
-    "food": 2,
+    "food": 11,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798079827502,
+    "arenaEnergyAt": 1798083427502,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798079402838,
-    "trophies": 463,
+    "expeditionEnergyAt": 1798083002838,
+    "trophies": 538,
     "giftedLevels": [
       2,
       3,
@@ -27,14 +27,15 @@
       10,
       11,
       12,
-      13
+      13,
+      14
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
       "level": 11,
-      "xp": 74,
+      "xp": 365,
       "skills": [
         "fire"
       ],
@@ -63,8 +64,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 11,
-      "xp": 439,
+      "level": 12,
+      "xp": 257,
       "skills": [
         "water"
       ],
@@ -223,8 +224,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 15,
-      "xp": 138,
+      "level": 16,
+      "xp": 34,
       "skills": [
         "ancient"
       ],
@@ -255,8 +256,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 12,
-      "xp": 497,
+      "level": 13,
+      "xp": 428,
       "skills": [
         "ancient",
         "light"
@@ -269,7 +270,7 @@
       "trinkets": [],
       "owned": true,
       "trinketEnhancements": {
-        "hp": 5,
+        "hp": 6,
         "attack": 1,
         "defense": 1
       },
@@ -523,19 +524,19 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798080270956,
-    "coinAt": 1798080245563,
-    "coinFraction": 0.5278198999994412,
-    "farmStored": 0.7231055555555546,
-    "gemMine": 5,
+    "farmAt": 1798083865706,
+    "coinAt": 1798083820678,
+    "coinFraction": 0.9595414999993888,
+    "farmStored": 10.708522222222221,
+    "gemMine": 6,
     "tree": 1,
     "treeAt": 1798075007736,
     "mineAt": 1798064207736
   },
   "progress": {
-    "wins": 42,
-    "battles": 44,
-    "stageUnlocked": 18,
+    "wins": 48,
+    "battles": 50,
+    "stageUnlocked": 21,
     "stageCleared": [
       1,
       2,
@@ -553,7 +554,10 @@
       14,
       15,
       16,
-      17
+      17,
+      18,
+      19,
+      20
     ],
     "claimed": {}
   },
@@ -583,7 +587,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 17,
+        "progress": 23,
         "reward": 150,
         "claimed": true
       },
@@ -591,7 +595,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 41,
+        "progress": 56,
         "reward": 40,
         "claimed": true
       },
@@ -607,7 +611,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 9,
+        "progress": 12,
         "reward": 120,
         "claimed": true
       }
