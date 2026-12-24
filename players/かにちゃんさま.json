@@ -1,10 +1,10 @@
 {
   "name": "かにちゃんさま",
-  "trophies": 138,
+  "trophies": 163,
   "team": [
     {
       "id": "dragon-02",
-      "level": 7,
+      "level": 8,
       "skills": {},
       "skillElements": [
         "water"
@@ -39,5 +39,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T01:26:03.465Z"
+  "updatedAt": "2026-12-24T02:53:10.436Z"
 }
