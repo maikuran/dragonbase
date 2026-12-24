@@ -1,16 +1,16 @@
 {
   "player": {
-    "level": 17,
-    "xp": 872,
-    "coins": 58,
+    "level": 18,
+    "xp": 1046,
+    "coins": 3,
     "gems": 4,
-    "food": 3,
+    "food": 6,
     "energy": 5,
     "energyAt": 1798105430978,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798105222248,
+    "arenaEnergy": 3,
+    "arenaEnergyAt": 1798108822248,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798105352953,
+    "expeditionEnergyAt": 1798108952953,
     "trophies": 713,
     "giftedLevels": [
       2,
@@ -28,7 +28,8 @@
       14,
       15,
       16,
-      17
+      17,
+      18
     ]
   },
   "events": {
@@ -62,10 +63,10 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798105440472,
-    "coinAt": 1798105395470,
-    "coinFraction": 0.9705487999996967,
-    "farmStored": 1.0202227777777633,
+    "farmAt": 1798109385520,
+    "coinAt": 1798109339750,
+    "coinFraction": 0.5322831999996525,
+    "farmStored": 0.17038277777776223,
     "gemMine": 4,
     "tree": 1,
     "mineAt": 1798088977996,
@@ -75,6 +76,14 @@
     "eggs": [],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -108,9 +117,9 @@
     }
   },
   "progress": {
-    "wins": 62,
-    "battles": 64,
-    "stageUnlocked": 31,
+    "wins": 65,
+    "battles": 67,
+    "stageUnlocked": 34,
     "stageCleared": [
       1,
       2,
@@ -141,7 +150,10 @@
       27,
       28,
       29,
-      30
+      30,
+      31,
+      32,
+      33
     ],
     "claimed": {}
   },
@@ -171,7 +183,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 56,
+        "progress": 59,
         "reward": 150,
         "claimed": true
       },
@@ -179,7 +191,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 159,
+        "progress": 178,
         "reward": 40,
         "claimed": true
       },
@@ -187,7 +199,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 9,
+        "progress": 10,
         "reward": 35,
         "claimed": true
       },
@@ -249,7 +261,7 @@
     {
       "id": "dragon-61",
       "level": 20,
-      "xp": 442,
+      "xp": 850,
       "skills": [
         "ancient",
         "light",
@@ -284,8 +296,8 @@
     },
     {
       "id": "dragon-68",
-      "level": 16,
-      "xp": 848,
+      "level": 18,
+      "xp": 259,
       "skills": [
         "earth"
       ],
@@ -557,6 +569,16 @@
         "date": "2026-12-24",
         "count": 2
       }
+    },
+    {
+      "id": "dragon-19",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
