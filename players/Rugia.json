@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-01",
-      "level": 8,
+      "level": 9,
       "skills": {},
       "skillElements": [
         "fire"
@@ -12,10 +12,11 @@
     },
     {
       "id": "dragon-61",
-      "level": 12,
+      "level": 13,
       "skills": {
         "ancient": 1,
-        "ice": 1
+        "ice": 1,
+        "light": 1
       },
       "skillElements": [
         "ancient",
@@ -29,7 +30,7 @@
     },
     {
       "id": "dragon-62",
-      "level": 11,
+      "level": 13,
       "skills": {
         "dark": 1
       },
@@ -42,5 +43,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T23:47:57.587Z"
+  "updatedAt": "2026-12-24T23:50:27.828Z"
 }
