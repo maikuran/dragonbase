@@ -14,7 +14,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 16,
+      "level": 18,
       "skills": {
         "ancient": 2,
         "ice": 1,
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T06:54:19.290Z"
+  "updatedAt": "2026-12-24T06:57:27.828Z"
 }
