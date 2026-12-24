@@ -1,10 +1,10 @@
 {
   "player": {
-    "level": 1,
-    "xp": 0,
-    "coins": 1200,
-    "gems": 50,
-    "food": 180,
+    "level": 2,
+    "xp": 44,
+    "coins": 17,
+    "gems": 10,
+    "food": 0,
     "energy": 5,
     "energyAt": 1798108721082,
     "arenaEnergy": 5,
@@ -12,11 +12,19 @@
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1798108721082,
     "trophies": 0,
-    "giftedLevels": []
+    "giftedLevels": [
+      2
+    ]
   },
   "inventory": {
-    "eggs": [],
-    "potions": 3,
+    "eggs": [
+      {
+        "id": "dragon-03",
+        "level": 1,
+        "receivedAt": 1798108996571
+      }
+    ],
+    "potions": 0,
     "trinkets": [],
     "sigilTrinkets": 5,
     "sigils": {
@@ -43,8 +51,12 @@
   },
   "events": {
     "christmas2026": {
-      "claimedDays": [],
-      "claimedIds": []
+      "claimedDays": [
+        "2026-12-24"
+      ],
+      "claimedIds": [
+        "dragon-65"
+      ]
     },
     "iruDragon2027": {
       "claimed": false
@@ -57,12 +69,13 @@
     "academy": 1,
     "temples": {},
     "farm": 1,
-    "farmAt": 1798108736311,
-    "coinAt": 1798108721082,
-    "coinFraction": 0,
-    "farmStored": 0.025381666666666663,
-    "gemMine": 0,
-    "tree": 0
+    "farmAt": 1798109012627,
+    "coinAt": 1798109012627,
+    "coinFraction": 0.22233110000000011,
+    "farmStored": 0.4859083333333333,
+    "gemMine": 1,
+    "tree": 2,
+    "mineAt": 1798108763239
   },
   "progress": {
     "wins": 0,
@@ -83,10 +96,11 @@
   },
   "arena": {
     "team": [
-      "dragon-01",
-      "dragon-02"
+      "dragon-02",
+      "dragon-61",
+      "dragon-65"
     ],
-    "name": "プレイヤー",
+    "name": "かい",
     "seasonSettled": false
   },
   "quests": {
@@ -103,7 +117,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 0,
+        "progress": 18,
         "reward": 40
       },
       {
@@ -127,8 +141,12 @@
       "id": "dragon-01",
       "level": 1,
       "xp": 0,
-      "skills": [],
-      "skillLevels": {},
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -158,6 +176,26 @@
       "elements": [
         "water"
       ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 6,
+      "xp": 272,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-65",
+      "level": 3,
+      "xp": 51,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
@@ -166,5 +204,12 @@
   ],
   "game": "Dragon Battle",
   "version": "1.1",
-  "format": "DBSAVE"
+  "format": "DBSAVE",
+  "academyJob": {
+    "dragon": "dragon-61",
+    "element": "ancient",
+    "level": 1,
+    "end": 1798109129372,
+    "cost": 112
+  }
 }
