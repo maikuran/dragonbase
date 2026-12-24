@@ -1,0 +1,45 @@
+{
+  "name": "Rugia",
+  "trophies": 25,
+  "team": [
+    {
+      "id": "dragon-01",
+      "level": 3,
+      "skills": {},
+      "skillElements": [
+        "fire"
+      ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 8,
+      "skills": {
+        "ancient": 1
+      },
+      "skillElements": [
+        "ancient",
+        "ice",
+        "light"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Hyper"
+      }
+    },
+    {
+      "id": "dragon-62",
+      "level": 6,
+      "skills": {
+        "dark": 1
+      },
+      "skillElements": [
+        "dark"
+      ],
+      "sigil": {
+        "type": "piercing",
+        "rank": "Common"
+      }
+    }
+  ],
+  "updatedAt": "2026-12-24T03:57:53.453Z"
+}
