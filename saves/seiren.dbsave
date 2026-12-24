@@ -4,10 +4,10 @@
   "format": "DBSAVE",
   "player": {
     "level": 12,
-    "xp": 639,
-    "coins": 262,
-    "gems": 18,
-    "food": 10,
+    "xp": 647,
+    "coins": 69,
+    "gems": 3,
+    "food": 11,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 5,
@@ -206,7 +206,7 @@
       "trinkets": [],
       "owned": true,
       "trinketEnhancements": {
-        "hp": 3,
+        "hp": 5,
         "attack": 2,
         "defense": 1
       },
@@ -223,7 +223,7 @@
     {
       "id": "dragon-70",
       "level": 11,
-      "xp": 370,
+      "xp": 440,
       "skills": [
         "ancient"
       ],
@@ -411,51 +411,10 @@
       }
     ],
     "potions": 0,
-    "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      }
-    ],
+    "trinkets": [],
     "sigilTrinkets": 5,
     "sigils": {
-      "Common": 0,
+      "Common": 1,
       "Normal": 0,
       "Hyper": 1,
       "Super": 0,
@@ -468,7 +427,7 @@
       "swift": 0,
       "elemental": 0,
       "berserk": 0,
-      "fortune": 0,
+      "fortune": 1,
       "recovery": 0,
       "piercing": 0,
       "resonance": 0,
@@ -496,10 +455,10 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798076017462,
-    "coinAt": 1798075987003,
-    "coinFraction": 0.018916399999518774,
-    "farmStored": 0.9078444444444457,
+    "farmAt": 1798076156557,
+    "coinAt": 1798076126554,
+    "coinFraction": 0.5128050999995164,
+    "farmStored": 0.29421944444444575,
     "gemMine": 4,
     "tree": 1,
     "treeAt": 1798075007736,
@@ -535,7 +494,7 @@
     "sfx": true,
     "bgmVolume": 35,
     "sfxVolume": 65,
-    "uiZoom": 75,
+    "uiZoom": 80,
     "savePath": "saves/Dragon_Battle_v1.1.dbsave",
     "githubPath": "saves/seiren.dbsave",
     "githubBranch": "main"
@@ -571,7 +530,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 2,
+        "progress": 3,
         "reward": 35,
         "claimed": true
       },
