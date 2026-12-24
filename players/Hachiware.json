@@ -34,7 +34,7 @@
       "id": "dragon-70",
       "level": 10,
       "skills": {
-        "ancient": 1,
+        "ancient": 2,
         "light": 2
       },
       "skillElements": [
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T06:57:27.828Z"
+  "updatedAt": "2026-12-24T08:23:34.891Z"
 }
