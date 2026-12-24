@@ -1,47 +1,52 @@
 {
   "name": "Seiren",
-  "trophies": 238,
+  "trophies": 263,
   "team": [
-    {
-      "id": "dragon-01",
-      "level": 10,
-      "skills": {
-        "fire": 2
-      },
-      "skillElements": [
-        "fire"
-      ],
-      "sigil": {
-        "type": "elemental",
-        "rank": "Hyper"
-      }
-    },
     {
       "id": "dragon-02",
       "level": 10,
       "skills": {
-        "water": 1
+        "water": 3
       },
       "skillElements": [
         "water"
       ],
       "sigil": {
         "type": "royal",
-        "rank": "Common"
+        "rank": "Hyper"
       }
     },
     {
       "id": "dragon-61",
-      "level": 12,
+      "level": 13,
       "skills": {
-        "ancient": 1
+        "ancient": 3
       },
       "skillElements": [
         "ancient",
         "ice",
         "light"
-      ]
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Hyper"
+      }
+    },
+    {
+      "id": "dragon-70",
+      "level": 9,
+      "skills": {
+        "ancient": 2
+      },
+      "skillElements": [
+        "ancient",
+        "light"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Hyper"
+      }
     }
   ],
-  "updatedAt": "2026-12-22T22:17:17.285Z"
+  "updatedAt": "2026-12-24T01:29:00.789Z"
 }
