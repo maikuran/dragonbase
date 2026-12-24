@@ -2,15 +2,15 @@
   "player": {
     "level": 8,
     "xp": 14,
-    "coins": 119,
+    "coins": 250,
     "gems": 0,
     "food": 6,
     "energy": 5,
     "energyAt": 1798084281751,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798091939995,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798092038364,
+    "arenaEnergy": 3,
+    "arenaEnergyAt": 1798095539995,
+    "expeditionEnergy": 3,
+    "expeditionEnergyAt": 1798095638364,
     "trophies": 225,
     "giftedLevels": [
       2,
@@ -146,10 +146,10 @@
       }
     },
     "farm": 2,
-    "farmAt": 1798092191207,
-    "coinAt": 1798092146336,
-    "coinFraction": 0.6612620000000033,
-    "farmStored": 1.4598205555555552,
+    "farmAt": 1798096478469,
+    "coinAt": 1798096463369,
+    "coinFraction": 0.03565859999999077,
+    "farmStored": 10.987069444444444,
     "gemMine": 2,
     "tree": 1,
     "mineAt": 1798084321681
@@ -277,10 +277,12 @@
       "level": 11,
       "xp": 320,
       "skills": [
-        "ancient"
+        "ancient",
+        "ice"
       ],
       "skillLevels": {
-        "ancient": 1
+        "ancient": 1,
+        "ice": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -368,7 +370,15 @@
       "petting": {
         "date": "2026-12-24",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ]
     },
     {
       "id": "dragon-06",
@@ -378,7 +388,15 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ]
     },
     {
       "id": "dragon-08",
@@ -388,10 +406,36 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ]
     },
     {
       "id": "dragon-11",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ]
+    },
+    {
+      "id": "dragon-14",
       "level": 1,
       "xp": 0,
       "skills": [],
@@ -409,15 +453,6 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ice",
-    "level": 1,
-    "end": 1798092294305,
-    "cost": 91
-  },
-  "breedingJob": {
-    "id": "dragon-14",
-    "end": 1798095506726
-  }
+  "academyJob": null,
+  "breedingJob": null
 }
