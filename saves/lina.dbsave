@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 11,
-    "xp": 663,
-    "coins": 193,
-    "gems": 0,
-    "food": 9,
+    "xp": 879,
+    "coins": 308,
+    "gems": 2,
+    "food": 49,
     "energy": 5,
     "energyAt": 1798084917060,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798103010889,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798103273837,
-    "trophies": 364,
+    "arenaEnergy": 3,
+    "arenaEnergyAt": 1798155111797,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798154873837,
+    "trophies": 414,
     "giftedLevels": [
       2,
       3,
@@ -26,15 +26,14 @@
     ]
   },
   "inventory": {
-    "eggs": [
+    "eggs": [],
+    "potions": 0,
+    "trinkets": [
       {
-        "id": "dragon-13",
-        "level": 1,
-        "receivedAt": 1798095531292
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "potions": 0,
-    "trinkets": [],
     "sigilTrinkets": 2,
     "sigils": {
       "Common": 1,
@@ -61,10 +60,12 @@
   "events": {
     "christmas2026": {
       "claimedDays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "claimedIds": [
-        "dragon-65"
+        "dragon-65",
+        "dragon-70"
       ]
     },
     "iruDragon2027": {
@@ -72,7 +73,7 @@
     }
   },
   "island": {
-    "habitat": 4,
+    "habitat": 5,
     "training": 2,
     "market": 1,
     "academy": 3,
@@ -82,20 +83,23 @@
       },
       "fire": {
         "level": 1
+      },
+      "light": {
+        "level": 1
       }
     },
     "farm": 3,
-    "farmAt": 1798103874367,
-    "coinAt": 1798103855185,
-    "coinFraction": 0.8390773999998911,
-    "farmStored": 1.0464566666666724,
+    "farmAt": 1798155146870,
+    "coinAt": 1798155101866,
+    "coinFraction": 0.11254469999940975,
+    "farmStored": 0.3909666666666667,
     "gemMine": 1,
     "tree": 1,
-    "mineAt": 1798084970277
+    "mineAt": 1798142570277
   },
   "progress": {
-    "wins": 35,
-    "battles": 38,
+    "wins": 37,
+    "battles": 40,
     "stageUnlocked": 15,
     "stageCleared": [
       1,
@@ -132,24 +136,25 @@
       "dragon-65"
     ],
     "name": "リーナさま",
-    "seasonSettled": false
+    "seasonSettled": false,
+    "trophies": 389,
+    "updatedAt": 1798155127397
   },
   "quests": {
-    "day": "Thu Dec 24 2026",
+    "day": "Fri Dec 25 2026",
     "items": [
       {
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 35,
-        "reward": 150,
-        "claimed": true
+        "progress": 2,
+        "reward": 150
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 100,
+        "progress": 12,
         "reward": 40,
         "claimed": true
       },
@@ -157,7 +162,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 4,
+        "progress": 1,
         "reward": 35,
         "claimed": true
       },
@@ -165,7 +170,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 16,
+        "progress": 2,
         "reward": 120,
         "claimed": true
       }
@@ -175,7 +180,7 @@
     {
       "id": "dragon-01",
       "level": 10,
-      "xp": 27,
+      "xp": 107,
       "skills": [
         "fire"
       ],
@@ -198,7 +203,7 @@
         "rank": "Common"
       },
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       }
     },
@@ -220,14 +225,14 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       }
     },
     {
       "id": "dragon-61",
       "level": 16,
-      "xp": 60,
+      "xp": 140,
       "skills": [
         "ancient"
       ],
@@ -252,14 +257,14 @@
         "rank": "Normal"
       },
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       }
     },
     {
       "id": "dragon-65",
-      "level": 10,
-      "xp": 528,
+      "level": 11,
+      "xp": 79,
       "skills": [
         "fire"
       ],
@@ -282,7 +287,7 @@
         "rank": "Common"
       },
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       }
     },
@@ -296,7 +301,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       },
       "trinketEnhancements": {
@@ -318,7 +323,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       },
       "trinketEnhancements": {
@@ -340,7 +345,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       },
       "trinketEnhancements": {
@@ -362,7 +367,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       },
       "trinketEnhancements": {
@@ -384,7 +389,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       },
       "trinketEnhancements": {
@@ -407,7 +412,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "count": 2
       },
       "trinketEnhancements": {
@@ -418,6 +423,26 @@
       "elements": [
         "wind"
       ]
+    },
+    {
+      "id": "dragon-70",
+      "level": 5,
+      "xp": 108,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-13",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
@@ -428,6 +453,12 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-70",
+    "element": "ancient",
+    "level": 1,
+    "end": 1798155271843,
+    "cost": 109
+  },
   "breedingJob": null
 }
