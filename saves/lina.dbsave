@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 9,
-    "xp": 287,
-    "coins": 91,
+    "xp": 375,
+    "coins": 97,
     "gems": 0,
     "food": 3,
     "energy": 5,
     "energyAt": 1798084917060,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798094610889,
+    "arenaEnergyAt": 1798095810889,
     "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798094873837,
-    "trophies": 226,
+    "trophies": 251,
     "giftedLevels": [
       2,
       3,
@@ -177,17 +177,17 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798095767774,
-    "coinAt": 1798095737774,
-    "coinFraction": 0.3795149999999725,
-    "farmStored": 0.5281427777777841,
+    "farmAt": 1798095960968,
+    "coinAt": 1798095915922,
+    "coinFraction": 0.36528779999997063,
+    "farmStored": 1.0647927777777841,
     "gemMine": 1,
     "tree": 1,
     "mineAt": 1798084970277
   },
   "progress": {
-    "wins": 23,
-    "battles": 25,
+    "wins": 24,
+    "battles": 26,
     "stageUnlocked": 11,
     "stageCleared": [
       1,
@@ -229,7 +229,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 23,
+        "progress": 24,
         "reward": 150,
         "claimed": true
       },
@@ -237,7 +237,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 73,
+        "progress": 75,
         "reward": 40,
         "claimed": true
       },
@@ -253,7 +253,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 10,
+        "progress": 11,
         "reward": 120,
         "claimed": true
       }
@@ -262,8 +262,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 7,
-      "xp": 332,
+      "level": 8,
+      "xp": 72,
       "skills": [
         "fire"
       ],
@@ -315,7 +315,7 @@
     {
       "id": "dragon-61",
       "level": 13,
-      "xp": 202,
+      "xp": 242,
       "skills": [
         "ancient"
       ],
@@ -346,8 +346,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 9,
-      "xp": 390,
+      "level": 10,
+      "xp": 48,
       "skills": [
         "fire"
       ],
