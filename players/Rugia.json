@@ -1,10 +1,10 @@
 {
   "name": "Rugia",
-  "trophies": 225,
+  "trophies": 250,
   "team": [
     {
       "id": "dragon-01",
-      "level": 6,
+      "level": 7,
       "skills": {},
       "skillElements": [
         "fire"
@@ -12,9 +12,10 @@
     },
     {
       "id": "dragon-61",
-      "level": 8,
+      "level": 11,
       "skills": {
-        "ancient": 1
+        "ancient": 1,
+        "ice": 1
       },
       "skillElements": [
         "ancient",
@@ -28,7 +29,7 @@
     },
     {
       "id": "dragon-62",
-      "level": 7,
+      "level": 8,
       "skills": {
         "dark": 1
       },
@@ -41,5 +42,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T06:00:27.063Z"
+  "updatedAt": "2026-12-24T07:15:15.571Z"
 }
