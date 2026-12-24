@@ -1,33 +1,61 @@
 {
   "player": {
-    "level": 1,
-    "xp": 0,
-    "coins": 1200,
-    "gems": 50,
-    "food": 180,
+    "level": 5,
+    "xp": 145,
+    "coins": 559,
+    "gems": 0,
+    "food": 80,
     "energy": 5,
     "energyAt": 1798084281751,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798084281751,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798084281751,
-    "trophies": 0,
-    "giftedLevels": []
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798084548233,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798084356382,
+    "trophies": 100,
+    "giftedLevels": [
+      2,
+      3,
+      4,
+      5
+    ]
   },
   "inventory": {
-    "eggs": [],
-    "potions": 3,
-    "trinkets": [],
-    "sigilTrinkets": 5,
+    "eggs": [
+      {
+        "id": "dragon-03",
+        "level": 1,
+        "receivedAt": 1798084345194
+      }
+    ],
+    "potions": 0,
+    "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      }
+    ],
+    "sigilTrinkets": 1,
     "sigils": {
-      "Common": 2,
-      "Normal": 0,
+      "Common": 1,
+      "Normal": 1,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
     },
     "sigilTypes": {
-      "royal": 1,
+      "royal": 0,
       "guardian": 0,
       "vitality": 0,
       "swift": 0,
@@ -35,7 +63,7 @@
       "berserk": 0,
       "fortune": 0,
       "recovery": 0,
-      "piercing": 0,
+      "piercing": 1,
       "resonance": 0,
       "fortress": 0,
       "vampire": 0
@@ -43,32 +71,42 @@
   },
   "events": {
     "christmas2026": {
-      "claimedDays": [],
-      "claimedIds": []
+      "claimedDays": [
+        "2026-12-24"
+      ],
+      "claimedIds": [
+        "dragon-62"
+      ]
     },
     "iruDragon2027": {
       "claimed": false
     }
   },
   "island": {
-    "habitat": 1,
+    "habitat": 3,
     "training": 1,
-    "market": 1,
+    "market": 2,
     "academy": 1,
     "temples": {},
-    "farm": 1,
-    "farmAt": 1798084296895,
-    "coinAt": 1798084281751,
-    "coinFraction": 0,
-    "farmStored": 0.025240000000000002,
-    "gemMine": 0,
-    "tree": 0
+    "farm": 2,
+    "farmAt": 1798084716974,
+    "coinAt": 1798084716974,
+    "coinFraction": 0.8664239000000009,
+    "farmStored": 0.8504138888888889,
+    "gemMine": 2,
+    "tree": 1,
+    "mineAt": 1798084321681
   },
   "progress": {
-    "wins": 0,
-    "battles": 0,
-    "stageUnlocked": 1,
-    "stageCleared": [],
+    "wins": 8,
+    "battles": 9,
+    "stageUnlocked": 5,
+    "stageCleared": [
+      1,
+      2,
+      3,
+      4
+    ],
     "claimed": {}
   },
   "settings": {
@@ -84,9 +122,10 @@
   "arena": {
     "team": [
       "dragon-01",
-      "dragon-02"
+      "dragon-61",
+      "dragon-62"
     ],
-    "name": "プレイヤー",
+    "name": "Rugia",
     "seasonSettled": false
   },
   "quests": {
@@ -96,15 +135,17 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 0,
-        "reward": 150
+        "progress": 8,
+        "reward": 150,
+        "claimed": true
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 0,
-        "reward": 40
+        "progress": 31,
+        "reward": 40,
+        "claimed": true
       },
       {
         "id": "farm",
@@ -117,7 +158,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 0,
+        "progress": 4,
         "reward": 120
       }
     ]
@@ -125,8 +166,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 1,
-      "xp": 0,
+      "level": 4,
+      "xp": 48,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -158,13 +199,60 @@
       "elements": [
         "water"
       ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 8,
+      "xp": 128,
+      "skills": [
+        "ancient"
+      ],
+      "skillLevels": {
+        "ancient": 1
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "sigil": {
+        "type": "royal",
+        "rank": "Hyper"
+      }
+    },
+    {
+      "id": "dragon-62",
+      "level": 6,
+      "xp": 222,
+      "skills": [
+        "dark"
+      ],
+      "skillLevels": {
+        "dark": 1
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "sigil": {
+        "type": "piercing",
+        "rank": "Common"
+      },
+      "trinketEnhancements": {
+        "hp": 1,
+        "attack": 0,
+        "defense": 0
+      }
     }
   ],
   "stageTeam": [
     "dragon-01",
-    "dragon-02"
+    "dragon-61",
+    "dragon-62"
   ],
   "game": "Dragon Battle",
   "version": "1.1",
-  "format": "DBSAVE"
+  "format": "DBSAVE",
+  "academyJob": null,
+  "breedingJob": {
+    "id": "dragon-05",
+    "end": 1798088119076
+  }
 }
