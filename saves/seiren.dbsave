@@ -3,18 +3,18 @@
   "version": "1.1",
   "format": "DBSAVE",
   "player": {
-    "level": 16,
-    "xp": 309,
-    "coins": 271,
+    "level": 17,
+    "xp": 493,
+    "coins": 82,
     "gems": 9,
-    "food": 15,
+    "food": 13,
     "energy": 5,
     "energyAt": 1797977529073,
-    "arenaEnergy": 3,
+    "arenaEnergy": 0,
     "arenaEnergyAt": 1798095976391,
-    "expeditionEnergy": 2,
-    "expeditionEnergyAt": 1798094882818,
-    "trophies": 663,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798096082818,
+    "trophies": 738,
     "giftedLevels": [
       2,
       3,
@@ -30,7 +30,8 @@
       13,
       14,
       15,
-      16
+      16,
+      17
     ]
   },
   "dragons": [
@@ -66,8 +67,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 13,
-      "xp": 334,
+      "level": 14,
+      "xp": 79,
       "skills": [
         "water"
       ],
@@ -226,8 +227,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 18,
-      "xp": 673,
+      "level": 20,
+      "xp": 60,
       "skills": [
         "ancient"
       ],
@@ -258,8 +259,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 14,
-      "xp": 438,
+      "level": 15,
+      "xp": 184,
       "skills": [
         "ancient",
         "light"
@@ -485,6 +486,42 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 5,
@@ -512,7 +549,7 @@
   },
   "island": {
     "habitat": 7,
-    "training": 2,
+    "training": 4,
     "market": 2,
     "academy": 6,
     "temples": {
@@ -530,19 +567,19 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798096022885,
-    "coinAt": 1798096007842,
-    "coinFraction": 0.34359399999920015,
-    "farmStored": 9.478463888888891,
+    "farmAt": 1798096187883,
+    "coinAt": 1798096142885,
+    "coinFraction": 0.7664497999991982,
+    "farmStored": 0.93679166666667,
     "gemMine": 6,
     "tree": 1,
     "treeAt": 1798085807736,
     "mineAt": 1798093007736
   },
   "progress": {
-    "wins": 58,
-    "battles": 60,
-    "stageUnlocked": 25,
+    "wins": 64,
+    "battles": 66,
+    "stageUnlocked": 27,
     "stageCleared": [
       1,
       2,
@@ -567,7 +604,9 @@
       21,
       22,
       23,
-      24
+      24,
+      25,
+      26
     ],
     "claimed": {}
   },
@@ -597,7 +636,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 33,
+        "progress": 39,
         "reward": 150,
         "claimed": true
       },
@@ -605,7 +644,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 86,
+        "progress": 105,
         "reward": 40,
         "claimed": true
       },
@@ -613,7 +652,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 6,
+        "progress": 7,
         "reward": 35,
         "claimed": true
       },
@@ -621,7 +660,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 17,
+        "progress": 20,
         "reward": 120,
         "claimed": true
       }
