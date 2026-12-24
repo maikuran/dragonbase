@@ -1,10 +1,10 @@
 {
   "name": "かにちゃんさま",
-  "trophies": 238,
+  "trophies": 263,
   "team": [
     {
       "id": "dragon-02",
-      "level": 8,
+      "level": 10,
       "skills": {},
       "skillElements": [
         "water"
@@ -12,7 +12,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 10,
+      "level": 13,
       "skills": {
         "ancient": 3
       },
@@ -28,7 +28,7 @@
     },
     {
       "id": "dragon-68",
-      "level": 10,
+      "level": 13,
       "skills": {},
       "skillElements": [
         "earth"
@@ -39,5 +39,5 @@
       }
     }
   ],
-  "updatedAt": "2026-12-24T02:54:24.977Z"
+  "updatedAt": "2026-12-24T04:38:59.620Z"
 }
