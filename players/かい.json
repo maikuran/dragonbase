@@ -1,0 +1,33 @@
+{
+  "name": "かい",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-02",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "water"
+      ]
+    },
+    {
+      "id": "dragon-61",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "ancient",
+        "ice",
+        "light"
+      ]
+    },
+    {
+      "id": "dragon-65",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "fire"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-24T10:43:08.575Z"
+}
