@@ -3,18 +3,18 @@
   "version": "1.1",
   "format": "DBSAVE",
   "player": {
-    "level": 18,
-    "xp": 1077,
-    "coins": 2017,
+    "level": 19,
+    "xp": 889,
+    "coins": 30,
     "gems": 11,
-    "food": 365,
+    "food": 18,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798086638863,
+    "arenaEnergy": 1,
+    "arenaEnergyAt": 1798091438863,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798086764901,
-    "trophies": 775,
+    "expeditionEnergyAt": 1798090364901,
+    "trophies": 850,
     "giftedLevels": [
       2,
       3,
@@ -32,7 +32,8 @@
       15,
       16,
       17,
-      18
+      18,
+      19
     ]
   },
   "dragons": [
@@ -261,8 +262,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 18,
-      "xp": 171,
+      "level": 19,
+      "xp": 336,
       "skills": [
         "ancient"
       ],
@@ -293,8 +294,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 15,
-      "xp": 446,
+      "level": 17,
+      "xp": 643,
       "skills": [
         "light"
       ],
@@ -324,8 +325,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 13,
-      "xp": 532,
+      "level": 14,
+      "xp": 205,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -351,7 +352,7 @@
     {
       "id": "dragon-63",
       "level": 1,
-      "xp": 0,
+      "xp": 50,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -490,6 +491,10 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 3,
@@ -519,7 +524,7 @@
     "habitat": 6,
     "training": 1,
     "market": 3,
-    "academy": 4,
+    "academy": 5,
     "temples": {
       "ice": {
         "level": 1
@@ -535,19 +540,19 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798086820448,
-    "coinAt": 1798086760449,
-    "coinFraction": 0.28949889999994527,
-    "farmStored": 11.957903333333338,
+    "farmAt": 1798091482896,
+    "coinAt": 1798091437889,
+    "coinFraction": 0.17015729999988594,
+    "farmStored": 0.4993966666666733,
     "gemMine": 5,
     "tree": 1,
     "treeAt": 1798081756205,
     "mineAt": 1798063756205
   },
   "progress": {
-    "wins": 67,
-    "battles": 67,
-    "stageUnlocked": 26,
+    "wins": 73,
+    "battles": 73,
+    "stageUnlocked": 27,
     "stageCleared": [
       1,
       2,
@@ -573,7 +578,8 @@
       22,
       23,
       24,
-      25
+      25,
+      26
     ],
     "claimed": {}
   },
@@ -593,7 +599,7 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 31,
+        "progress": 37,
         "reward": 150,
         "claimed": true
       },
@@ -601,7 +607,7 @@
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 78,
+        "progress": 104,
         "reward": 40,
         "claimed": true
       },
@@ -609,7 +615,7 @@
         "id": "farm",
         "name": "のうじょうからしょくりょうをうけとる",
         "goal": 1,
-        "progress": 4,
+        "progress": 6,
         "reward": 35,
         "claimed": true
       },
@@ -617,7 +623,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 15,
+        "progress": 18,
         "reward": 120,
         "claimed": true
       }
@@ -638,7 +644,13 @@
     "dragon-70",
     "dragon-65"
   ],
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-65",
+    "element": "fire",
+    "level": 1,
+    "end": 1798091504799,
+    "cost": 94
+  },
   "breedingJob": null,
   "events": {
     "christmas2026": {
