@@ -1,6 +1,6 @@
 {
   "name": "Oures",
-  "trophies": 788,
+  "trophies": 813,
   "team": [
     {
       "id": "dragon-01",
@@ -14,7 +14,13 @@
       "sigil": {
         "type": "elemental",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "elemental",
+          "rank": "Common"
+        }
+      ]
     },
     {
       "id": "dragon-02",
@@ -28,7 +34,13 @@
       "sigil": {
         "type": "recovery",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "recovery",
+          "rank": "Common"
+        }
+      ]
     },
     {
       "id": "dragon-61",
@@ -46,8 +58,14 @@
       "sigil": {
         "type": "royal",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Common"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-24T23:44:37.684Z"
+  "updatedAt": "2026-12-25T23:33:53.289Z"
 }
