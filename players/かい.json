@@ -1,6 +1,6 @@
 {
   "name": "かい",
-  "trophies": 63,
+  "trophies": 88,
   "team": [
     {
       "id": "dragon-02",
@@ -15,7 +15,8 @@
       "level": 11,
       "skills": {
         "ancient": 1,
-        "light": 1
+        "light": 1,
+        "ice": 1
       },
       "skillElements": [
         "ancient",
@@ -38,5 +39,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T01:49:53.734Z"
+  "updatedAt": "2026-12-25T01:50:54.169Z"
 }
