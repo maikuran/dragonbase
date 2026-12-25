@@ -1,10 +1,10 @@
 {
   "name": "リーナさま",
-  "trophies": 540,
+  "trophies": 565,
   "team": [
     {
       "id": "dragon-01",
-      "level": 11,
+      "level": 13,
       "skills": {
         "fire": 1
       },
@@ -24,10 +24,11 @@
     },
     {
       "id": "dragon-61",
-      "level": 17,
+      "level": 20,
       "skills": {
         "ancient": 1,
-        "light": 1
+        "light": 1,
+        "ice": 1
       },
       "skillElements": [
         "ancient",
@@ -42,12 +43,16 @@
         {
           "type": "royal",
           "rank": "Normal"
+        },
+        {
+          "type": "fortress",
+          "rank": "Common"
         }
       ]
     },
     {
       "id": "dragon-65",
-      "level": 12,
+      "level": 15,
       "skills": {
         "fire": 1
       },
@@ -66,5 +71,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T09:47:07.112Z"
+  "updatedAt": "2026-12-25T23:51:19.553Z"
 }
