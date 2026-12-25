@@ -4,16 +4,16 @@
   "format": "DBSAVE",
   "player": {
     "level": 27,
-    "xp": 469,
-    "coins": 79,
-    "gems": 0,
-    "food": 12,
+    "xp": 529,
+    "coins": 94,
+    "gems": 3,
+    "food": 4,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798191586842,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798191381021,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798241986842,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798241781021,
     "trophies": 1425,
     "giftedLevels": [
       2,
@@ -71,7 +71,7 @@
         "defense": 0
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -107,7 +107,7 @@
         "defense": 0
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -139,7 +139,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -178,7 +178,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -210,7 +210,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -242,7 +242,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -274,7 +274,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -287,7 +287,7 @@
     {
       "id": "dragon-08",
       "level": 16,
-      "xp": 207,
+      "xp": 707,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -306,7 +306,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -348,7 +348,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -387,7 +387,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -423,7 +423,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -455,7 +455,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -483,7 +483,7 @@
         "thunder"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -507,7 +507,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -533,7 +533,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       }
     },
@@ -557,7 +557,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       }
     }
@@ -620,7 +620,7 @@
     ],
     "sigilTrinkets": 12,
     "sigils": {
-      "Common": 1,
+      "Common": 3,
       "Normal": 0,
       "Hyper": 1,
       "Super": 0,
@@ -631,9 +631,9 @@
       "guardian": 0,
       "vitality": 0,
       "swift": 0,
-      "elemental": 0,
+      "elemental": 1,
       "berserk": 1,
-      "fortune": 0,
+      "fortune": 1,
       "recovery": 0,
       "piercing": 0,
       "resonance": 0,
@@ -664,14 +664,14 @@
       }
     },
     "farm": 5,
-    "farmAt": 1798191687449,
-    "coinAt": 1798191657441,
-    "coinFraction": 0.797964299999796,
-    "farmStored": 1.9780261111110693,
-    "gemMine": 9,
+    "farmAt": 1798242209294,
+    "coinAt": 1798242164150,
+    "coinFraction": 0.03796429999965767,
+    "farmStored": 0.07231777777777777,
+    "gemMine": 10,
     "tree": 2,
-    "treeAt": 1798189756205,
-    "mineAt": 1798178956205
+    "treeAt": 1798232956205,
+    "mineAt": 1798236556205
   },
   "progress": {
     "wins": 121,
@@ -737,52 +737,52 @@
     "updatedAt": 1798191659638
   },
   "quests": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "items": [
-      {
-        "id": "feed",
-        "name": "ドラゴンにえさをあげる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 34,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "pet",
-        "name": "ドラゴンをなでる 4かい",
-        "goal": 4,
-        "progress": 4,
-        "reward": 34,
-        "rewardType": "food",
-        "claimed": true
-      },
       {
         "id": "trinket",
         "name": "トリンケットを入手 3こ",
         "goal": 3,
-        "progress": 2,
-        "reward": 2,
+        "progress": 0,
+        "reward": 5,
+        "rewardType": "gems",
+        "claimed": false
+      },
+      {
+        "id": "arena",
+        "name": "アリーナでかつ 3かい",
+        "goal": 3,
+        "progress": 0,
+        "reward": 4,
         "rewardType": "gems",
         "claimed": false
       },
       {
         "id": "battle",
-        "name": "バトルにかつ 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 251,
+        "name": "バトルにかつ 4かい",
+        "goal": 4,
+        "progress": 0,
+        "reward": 293,
         "rewardType": "coins",
-        "claimed": true
+        "claimed": false
       },
       {
-        "id": "farm",
-        "name": "のうじょうからえさをうけとる 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 65,
+        "id": "pet",
+        "name": "ドラゴンをなでる 3かい",
+        "goal": 3,
+        "progress": 3,
+        "reward": 57,
         "rewardType": "food",
-        "claimed": true
+        "claimed": false
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 5かい",
+        "goal": 5,
+        "progress": 5,
+        "reward": 56,
+        "rewardType": "food",
+        "claimed": false
       }
     ]
   },
