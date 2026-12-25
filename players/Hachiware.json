@@ -1,6 +1,6 @@
 {
   "name": "Hachiware",
-  "trophies": 965,
+  "trophies": 990,
   "team": [
     {
       "id": "dragon-02",
@@ -10,13 +10,15 @@
       },
       "skillElements": [
         "water"
-      ]
+      ],
+      "sigil": null,
+      "sigils": []
     },
     {
       "id": "dragon-61",
       "level": 20,
       "skills": {
-        "ancient": 2,
+        "ancient": 3,
         "ice": 1,
         "light": 1
       },
@@ -28,11 +30,17 @@
       "sigil": {
         "type": "royal",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Common"
+        }
+      ]
     },
     {
       "id": "dragon-70",
-      "level": 14,
+      "level": 19,
       "skills": {
         "ancient": 2,
         "light": 2
@@ -44,8 +52,14 @@
       "sigil": {
         "type": "guardian",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "guardian",
+          "rank": "Common"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-24T23:54:53.833Z"
+  "updatedAt": "2026-12-25T09:59:09.361Z"
 }
