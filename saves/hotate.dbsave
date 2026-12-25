@@ -1,22 +1,23 @@
 {
   "player": {
-    "level": 5,
-    "xp": 242,
-    "coins": 149,
+    "level": 6,
+    "xp": 98,
+    "coins": 8,
     "gems": 1,
-    "food": 22,
+    "food": 3,
     "energy": 5,
     "energyAt": 1798108260777,
-    "arenaEnergy": 4,
+    "arenaEnergy": 0,
     "arenaEnergyAt": 1798157451589,
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1798156351536,
-    "trophies": 25,
+    "trophies": 125,
     "giftedLevels": [
       2,
       3,
       4,
-      5
+      5,
+      6
     ]
   },
   "inventory": {
@@ -25,10 +26,31 @@
         "id": "dragon-06",
         "level": 1,
         "receivedAt": 1798108556294
+      },
+      {
+        "id": "dragon-63",
+        "level": 1,
+        "receivedAt": 1798157775234
       }
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -72,10 +94,12 @@
   "events": {
     "christmas2026": {
       "claimedDays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "claimedIds": [
-        "dragon-70"
+        "dragon-70",
+        "dragon-63"
       ]
     },
     "iruDragon2027": {
@@ -84,22 +108,22 @@
   },
   "island": {
     "habitat": 2,
-    "training": 1,
-    "market": 1,
+    "training": 2,
+    "market": 2,
     "academy": 1,
     "temples": {},
     "farm": 4,
-    "farmAt": 1798157467303,
-    "coinAt": 1798157467303,
-    "coinFraction": 0.8488677999999317,
-    "farmStored": 0.12801666666666667,
-    "gemMine": 1,
+    "farmAt": 1798157796700,
+    "coinAt": 1798157796700,
+    "coinFraction": 0.5597307999999317,
+    "farmStored": 0.22600666666666663,
+    "gemMine": 2,
     "tree": 1,
     "mineAt": 1798137121860
   },
   "progress": {
-    "wins": 6,
-    "battles": 6,
+    "wins": 10,
+    "battles": 10,
     "stageUnlocked": 6,
     "stageCleared": [
       1,
@@ -115,7 +139,7 @@
     "sfx": true,
     "bgmVolume": 35,
     "sfxVolume": 65,
-    "uiZoom": 100,
+    "uiZoom": 80,
     "savePath": "saves/Dragon_Battle_v1.1.dbsave",
     "githubPath": "saves/hotate.dbsave",
     "githubBranch": "main"
@@ -128,8 +152,8 @@
     ],
     "name": "うるるんほたて",
     "seasonSettled": false,
-    "trophies": 0,
-    "updatedAt": 1798157451489
+    "trophies": 100,
+    "updatedAt": 1798157745974
   },
   "quests": {
     "day": "Fri Dec 25 2026",
@@ -138,29 +162,33 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 1,
-        "reward": 150
+        "progress": 5,
+        "reward": 150,
+        "claimed": true
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 7,
-        "reward": 40
+        "progress": 17,
+        "reward": 40,
+        "claimed": true
       },
       {
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 1,
-        "reward": 35
+        "progress": 2,
+        "reward": 35,
+        "claimed": true
       },
       {
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 1,
-        "reward": 120
+        "progress": 5,
+        "reward": 120,
+        "claimed": true
       }
     ]
   },
@@ -168,7 +196,7 @@
     {
       "id": "dragon-01",
       "level": 5,
-      "xp": 78,
+      "xp": 238,
       "skills": [
         "fire"
       ],
@@ -220,7 +248,7 @@
     {
       "id": "dragon-61",
       "level": 10,
-      "xp": 84,
+      "xp": 244,
       "skills": [
         "ancient"
       ],
@@ -251,8 +279,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 5,
-      "xp": 223,
+      "level": 8,
+      "xp": 68,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -329,5 +357,11 @@
   "game": "Dragon Battle",
   "version": "1.1",
   "format": "DBSAVE",
-  "academyJob": null
+  "academyJob": {
+    "dragon": "dragon-61",
+    "element": "light",
+    "level": 1,
+    "end": 1798157833926,
+    "cost": 93
+  }
 }
