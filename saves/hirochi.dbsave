@@ -4,17 +4,17 @@
   "format": "DBSAVE",
   "player": {
     "level": 27,
-    "xp": 529,
-    "coins": 94,
+    "xp": 601,
+    "coins": 201,
     "gems": 3,
-    "food": 4,
+    "food": 24,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798241986842,
+    "arenaEnergy": 4,
+    "arenaEnergyAt": 1798242230543,
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1798241781021,
-    "trophies": 1425,
+    "trophies": 1450,
     "giftedLevels": [
       2,
       3,
@@ -355,6 +355,10 @@
         {
           "type": "royal",
           "rank": "Hyper"
+        },
+        {
+          "type": "royal",
+          "rank": "Hyper"
         }
       ]
     },
@@ -394,6 +398,10 @@
         {
           "type": "royal",
           "rank": "Hyper"
+        },
+        {
+          "type": "elemental",
+          "rank": "Common"
         }
       ]
     },
@@ -430,6 +438,10 @@
         {
           "type": "royal",
           "rank": "Hyper"
+        },
+        {
+          "type": "berserk",
+          "rank": "Common"
         }
       ]
     },
@@ -618,21 +630,21 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 12,
+    "sigilTrinkets": 9,
     "sigils": {
-      "Common": 3,
+      "Common": 1,
       "Normal": 0,
-      "Hyper": 1,
+      "Hyper": 0,
       "Super": 0,
       "Extreme": 0
     },
     "sigilTypes": {
-      "royal": 1,
+      "royal": 0,
       "guardian": 0,
       "vitality": 0,
       "swift": 0,
-      "elemental": 1,
-      "berserk": 1,
+      "elemental": 0,
+      "berserk": 0,
       "fortune": 1,
       "recovery": 0,
       "piercing": 0,
@@ -664,18 +676,18 @@
       }
     },
     "farm": 5,
-    "farmAt": 1798242209294,
-    "coinAt": 1798242164150,
-    "coinFraction": 0.03796429999965767,
-    "farmStored": 0.07231777777777777,
+    "farmAt": 1798242299293,
+    "coinAt": 1798242284295,
+    "coinFraction": 0.33076579999965716,
+    "farmStored": 0.4223138888888889,
     "gemMine": 10,
     "tree": 2,
     "treeAt": 1798232956205,
     "mineAt": 1798236556205
   },
   "progress": {
-    "wins": 121,
-    "battles": 121,
+    "wins": 122,
+    "battles": 122,
     "stageUnlocked": 45,
     "stageCleared": [
       1,
@@ -733,8 +745,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 1400,
-    "updatedAt": 1798191659638
+    "trophies": 1425,
+    "updatedAt": 1798242230532
   },
   "quests": {
     "day": "2026-12-26",
@@ -752,7 +764,7 @@
         "id": "arena",
         "name": "アリーナでかつ 3かい",
         "goal": 3,
-        "progress": 0,
+        "progress": 1,
         "reward": 4,
         "rewardType": "gems",
         "claimed": false
@@ -761,7 +773,7 @@
         "id": "battle",
         "name": "バトルにかつ 4かい",
         "goal": 4,
-        "progress": 0,
+        "progress": 1,
         "reward": 293,
         "rewardType": "coins",
         "claimed": false
