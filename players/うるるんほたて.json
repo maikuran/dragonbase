@@ -1,6 +1,6 @@
 {
   "name": "うるるんほたて",
-  "trophies": 225,
+  "trophies": 250,
   "team": [
     {
       "id": "dragon-01",
@@ -14,11 +14,17 @@
       "sigil": {
         "type": "guardian",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "guardian",
+          "rank": "Common"
+        }
+      ]
     },
     {
       "id": "dragon-61",
-      "level": 10,
+      "level": 11,
       "skills": {
         "ancient": 1,
         "light": 1
@@ -31,12 +37,20 @@
       "sigil": {
         "type": "royal",
         "rank": "Normal"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Normal"
+        }
+      ]
     },
     {
       "id": "dragon-70",
-      "level": 10,
-      "skills": {},
+      "level": 12,
+      "skills": {
+        "ancient": 1
+      },
       "skillElements": [
         "ancient",
         "light"
@@ -44,8 +58,14 @@
       "sigil": {
         "type": "royal",
         "rank": "Normal"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Normal"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-25T01:45:45.971Z"
+  "updatedAt": "2026-12-25T23:38:12.417Z"
 }
