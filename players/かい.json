@@ -1,6 +1,6 @@
 {
   "name": "かい",
-  "trophies": 126,
+  "trophies": 114,
   "team": [
     {
       "id": "dragon-02",
@@ -8,7 +8,9 @@
       "skills": {},
       "skillElements": [
         "water"
-      ]
+      ],
+      "sigil": null,
+      "sigils": []
     },
     {
       "id": "dragon-61",
@@ -26,7 +28,13 @@
       "sigil": {
         "type": "royal",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Common"
+        }
+      ]
     },
     {
       "id": "dragon-65",
@@ -36,8 +44,10 @@
       },
       "skillElements": [
         "fire"
-      ]
+      ],
+      "sigil": null,
+      "sigils": []
     }
   ],
-  "updatedAt": "2026-12-25T01:53:33.532Z"
+  "updatedAt": "2026-12-25T23:54:15.105Z"
 }
