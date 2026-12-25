@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 5,
-    "xp": 92,
-    "coins": 21,
-    "gems": 10,
-    "food": 0,
+    "xp": 138,
+    "coins": 13,
+    "gems": 13,
+    "food": 2,
     "energy": 5,
     "energyAt": 1798108721082,
     "arenaEnergy": 5,
     "arenaEnergyAt": 1798108721082,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798109030431,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798157030431,
     "trophies": 0,
     "giftedLevels": [
       2,
@@ -20,13 +20,7 @@
     ]
   },
   "inventory": {
-    "eggs": [
-      {
-        "id": "dragon-03",
-        "level": 1,
-        "receivedAt": 1798108996571
-      }
-    ],
+    "eggs": [],
     "potions": 0,
     "trinkets": [
       {
@@ -72,10 +66,12 @@
   "events": {
     "christmas2026": {
       "claimedDays": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25"
       ],
       "claimedIds": [
-        "dragon-65"
+        "dragon-65",
+        "dragon-64"
       ]
     },
     "iruDragon2027": {
@@ -83,19 +79,19 @@
     }
   },
   "island": {
-    "habitat": 1,
+    "habitat": 3,
     "training": 1,
     "market": 1,
     "academy": 1,
     "temples": {},
     "farm": 1,
-    "farmAt": 1798109147616,
-    "coinAt": 1798109087618,
-    "coinFraction": 0.2272105000000002,
-    "farmStored": 0.71089,
+    "farmAt": 1798158009730,
+    "coinAt": 1798157979657,
+    "coinFraction": 0.7072104999999738,
+    "farmStored": 0.001385,
     "gemMine": 3,
     "tree": 2,
-    "mineAt": 1798108763239
+    "mineAt": 1798137563239
   },
   "progress": {
     "wins": 5,
@@ -130,27 +126,27 @@
     "seasonSettled": false
   },
   "quests": {
-    "day": "Thu Dec 24 2026",
+    "day": "Fri Dec 25 2026",
     "items": [
       {
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 5,
+        "progress": 0,
         "reward": 150
       },
       {
         "id": "feed",
         "name": "ドラゴンにえさを3かいあげる",
         "goal": 3,
-        "progress": 35,
+        "progress": 7,
         "reward": 40
       },
       {
         "id": "farm",
         "name": "のうじょうからえさをうけとる",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 35
       },
       {
@@ -183,7 +179,11 @@
       },
       "elements": [
         "fire"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     },
     {
       "id": "dragon-02",
@@ -201,12 +201,16 @@
       },
       "elements": [
         "water"
-      ]
+      ],
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     },
     {
       "id": "dragon-61",
-      "level": 8,
-      "xp": 23,
+      "level": 9,
+      "xp": 1,
       "skills": [
         "ancient"
       ],
@@ -215,7 +219,21 @@
       },
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient",
+        "ice",
+        "light"
+      ],
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     },
     {
       "id": "dragon-65",
@@ -225,7 +243,47 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ],
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
+    },
+    {
+      "id": "dragon-64",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
+    },
+    {
+      "id": "dragon-03",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
