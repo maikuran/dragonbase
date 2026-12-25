@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 25,
-    "xp": 1841,
-    "coins": 32,
+    "level": 27,
+    "xp": 469,
+    "coins": 79,
     "gems": 0,
-    "food": 3,
+    "food": 12,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798184140785,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798184113026,
-    "trophies": 1300,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798191586842,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798191381021,
+    "trophies": 1425,
     "giftedLevels": [
       2,
       3,
@@ -39,7 +39,9 @@
       22,
       23,
       24,
-      25
+      25,
+      26,
+      27
     ]
   },
   "dragons": [
@@ -284,8 +286,8 @@
     },
     {
       "id": "dragon-08",
-      "level": 13,
-      "xp": 168,
+      "level": 16,
+      "xp": 207,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -529,7 +531,11 @@
         "thunder"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     },
     {
       "id": "dragon-16",
@@ -549,7 +555,11 @@
         "ice"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     }
   ],
   "inventory": {
@@ -598,9 +608,17 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 9,
+    "sigilTrinkets": 12,
     "sigils": {
       "Common": 1,
       "Normal": 0,
@@ -640,22 +658,25 @@
       },
       "water": {
         "level": 1
+      },
+      "wood": {
+        "level": 1
       }
     },
     "farm": 5,
-    "farmAt": 1798191357441,
-    "coinAt": 1798191312444,
-    "coinFraction": 0.930146699999796,
-    "farmStored": 0.6946616666666244,
-    "gemMine": 8,
+    "farmAt": 1798191687449,
+    "coinAt": 1798191657441,
+    "coinFraction": 0.797964299999796,
+    "farmStored": 1.9780261111110693,
+    "gemMine": 9,
     "tree": 2,
     "treeAt": 1798189756205,
     "mineAt": 1798178956205
   },
   "progress": {
-    "wins": 111,
-    "battles": 111,
-    "stageUnlocked": 43,
+    "wins": 121,
+    "battles": 121,
+    "stageUnlocked": 45,
     "stageCleared": [
       1,
       2,
@@ -698,7 +719,9 @@
       39,
       40,
       41,
-      42
+      42,
+      43,
+      44
     ],
     "claimed": {}
   },
@@ -710,8 +733,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 1275,
-    "updatedAt": 1798154181669
+    "trophies": 1400,
+    "updatedAt": 1798191659638
   },
   "quests": {
     "day": "2026-12-25",
@@ -723,22 +746,22 @@
         "progress": 2,
         "reward": 34,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "pet",
         "name": "ドラゴンをなでる 4かい",
         "goal": 4,
-        "progress": 0,
+        "progress": 4,
         "reward": 34,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "trinket",
         "name": "トリンケットを入手 3こ",
         "goal": 3,
-        "progress": 0,
+        "progress": 2,
         "reward": 2,
         "rewardType": "gems",
         "claimed": false
@@ -747,10 +770,10 @@
         "id": "battle",
         "name": "バトルにかつ 5かい",
         "goal": 5,
-        "progress": 0,
+        "progress": 5,
         "reward": 251,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "farm",
@@ -759,7 +782,7 @@
         "progress": 1,
         "reward": 65,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
