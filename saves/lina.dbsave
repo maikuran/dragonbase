@@ -2,15 +2,15 @@
   "player": {
     "level": 15,
     "xp": 509,
-    "coins": 61,
-    "gems": 9,
+    "coins": 1910,
+    "gems": 4,
     "food": 6,
     "energy": 5,
     "energyAt": 1798084917060,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798191926639,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798192046429,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798242326639,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798242446429,
     "trophies": 540,
     "giftedLevels": [
       2,
@@ -48,9 +48,9 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 2,
+    "sigilTrinkets": 1,
     "sigils": {
-      "Common": 1,
+      "Common": 2,
       "Normal": 0,
       "Hyper": 0,
       "Super": 0,
@@ -60,7 +60,7 @@
       "royal": 0,
       "guardian": 0,
       "vitality": 0,
-      "swift": 0,
+      "swift": 1,
       "elemental": 0,
       "berserk": 0,
       "fortune": 0,
@@ -108,13 +108,13 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798192224048,
-    "coinAt": 1798192194047,
-    "coinFraction": 0.7635704999988624,
-    "farmStored": 0.983172222222232,
+    "farmAt": 1798242539088,
+    "coinAt": 1798242539088,
+    "coinFraction": 0.6134458999984975,
+    "farmStored": 192,
     "gemMine": 5,
     "tree": 1,
-    "mineAt": 1798171370277
+    "mineAt": 1798228970277
   },
   "progress": {
     "wins": 53,
@@ -167,41 +167,41 @@
     "updatedAt": 1798192020953
   },
   "quests": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "items": [
       {
-        "id": "feed",
-        "name": "ドラゴンにえさをあげる 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 65,
+        "id": "pet",
+        "name": "ドラゴンをなでる 1かい",
+        "goal": 1,
+        "progress": 0,
+        "reward": 52,
         "rewardType": "food",
-        "claimed": true
+        "claimed": false
       },
       {
         "id": "battle",
-        "name": "バトルにかつ 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 327,
+        "name": "バトルにかつ 6かい",
+        "goal": 6,
+        "progress": 0,
+        "reward": 289,
         "rewardType": "coins",
-        "claimed": true
+        "claimed": false
       },
       {
-        "id": "pet",
-        "name": "ドラゴンをなでる 4かい",
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 4かい",
         "goal": 4,
         "progress": 0,
-        "reward": 20,
+        "reward": 57,
         "rewardType": "food",
         "claimed": false
       },
       {
         "id": "farm",
-        "name": "のうじょうからえさをうけとる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 42,
+        "name": "のうじょうからえさをうけとる 1かい",
+        "goal": 1,
+        "progress": 0,
+        "reward": 73,
         "rewardType": "food",
         "claimed": false
       },
@@ -209,10 +209,10 @@
         "id": "arena",
         "name": "アリーナでかつ 1かい",
         "goal": 1,
-        "progress": 1,
+        "progress": 0,
         "reward": 3,
         "rewardType": "gems",
-        "claimed": true
+        "claimed": false
       }
     ]
   },
@@ -283,11 +283,13 @@
       "xp": 433,
       "skills": [
         "ancient",
-        "light"
+        "light",
+        "ice"
       ],
       "skillLevels": {
         "ancient": 1,
-        "light": 1
+        "light": 1,
+        "ice": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -314,6 +316,10 @@
         {
           "type": "royal",
           "rank": "Normal"
+        },
+        {
+          "type": "fortress",
+          "rank": "Common"
         }
       ]
     },
@@ -556,12 +562,6 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ice",
-    "level": 1,
-    "end": 1798192247104,
-    "cost": 103
-  },
+  "academyJob": null,
   "breedingJob": null
 }
