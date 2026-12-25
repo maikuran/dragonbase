@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 7,
-    "xp": 187,
-    "coins": 49,
+    "xp": 267,
+    "coins": 16,
     "gems": 13,
-    "food": 3,
+    "food": 23,
     "energy": 5,
     "energyAt": 1798108721082,
-    "arenaEnergy": 4,
+    "arenaEnergy": 2,
     "arenaEnergyAt": 1798158028193,
     "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798158111676,
-    "trophies": 0,
+    "trophies": 13,
     "giftedLevels": [
       2,
       3,
@@ -25,6 +25,14 @@
     "eggs": [],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -87,17 +95,17 @@
       }
     },
     "farm": 1,
-    "farmAt": 1798158219739,
-    "coinAt": 1798158174739,
-    "coinFraction": 0.8399180999999734,
-    "farmStored": 0.3514,
+    "farmAt": 1798158324724,
+    "coinAt": 1798158324724,
+    "coinFraction": 0.8670131999999726,
+    "farmStored": 0.5263749999999999,
     "gemMine": 3,
     "tree": 2,
     "mineAt": 1798137563239
   },
   "progress": {
-    "wins": 10,
-    "battles": 11,
+    "wins": 11,
+    "battles": 13,
     "stageUnlocked": 10,
     "stageCleared": [
       1,
@@ -130,8 +138,8 @@
     ],
     "name": "かい",
     "seasonSettled": false,
-    "trophies": 0,
-    "updatedAt": 1798158028138
+    "trophies": 25,
+    "updatedAt": 1798158301103
   },
   "quests": {
     "day": "Fri Dec 25 2026",
@@ -140,8 +148,9 @@
         "id": "battle",
         "name": "バトルに3かいかつ",
         "goal": 3,
-        "progress": 5,
-        "reward": 150
+        "progress": 6,
+        "reward": 150,
+        "claimed": true
       },
       {
         "id": "feed",
@@ -163,7 +172,7 @@
         "id": "arena",
         "name": "アリーナに1かいちょうせん",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 120
       }
     ]
@@ -198,7 +207,7 @@
     {
       "id": "dragon-02",
       "level": 5,
-      "xp": 49,
+      "xp": 89,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -219,8 +228,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 10,
-      "xp": 480,
+      "level": 11,
+      "xp": 61,
       "skills": [
         "ancient"
       ],
@@ -252,9 +261,13 @@
     {
       "id": "dragon-65",
       "level": 8,
-      "xp": 109,
-      "skills": [],
-      "skillLevels": {},
+      "xp": 149,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -307,7 +320,11 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     },
     {
       "id": "dragon-06",
@@ -317,7 +334,11 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "petting": {
+        "date": "2026-12-25",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
@@ -329,10 +350,10 @@
   "version": "1.1",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-65",
-    "element": "fire",
+    "dragon": "dragon-61",
+    "element": "light",
     "level": 1,
-    "end": 1798158254302,
-    "cost": 84
+    "end": 1798158417291,
+    "cost": 95
   }
 }
