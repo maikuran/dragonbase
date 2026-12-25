@@ -1,6 +1,6 @@
 {
   "name": "Hirochi",
-  "trophies": 1450,
+  "trophies": 1475,
   "team": [
     {
       "id": "dragon-61",
@@ -20,6 +20,10 @@
         "rank": "Hyper"
       },
       "sigils": [
+        {
+          "type": "royal",
+          "rank": "Hyper"
+        },
         {
           "type": "royal",
           "rank": "Hyper"
@@ -45,6 +49,10 @@
         {
           "type": "royal",
           "rank": "Hyper"
+        },
+        {
+          "type": "elemental",
+          "rank": "Common"
         }
       ]
     },
@@ -65,9 +73,13 @@
         {
           "type": "royal",
           "rank": "Hyper"
+        },
+        {
+          "type": "berserk",
+          "rank": "Common"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-25T23:43:58.416Z"
+  "updatedAt": "2026-12-25T23:45:17.418Z"
 }
