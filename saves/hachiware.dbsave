@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 21,
-    "xp": 477,
-    "coins": 36,
-    "gems": 7,
+    "xp": 813,
+    "coins": 62,
+    "gems": 11,
     "food": 1,
     "energy": 5,
     "energyAt": 1798061964199,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798192388144,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798192741702,
     "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798192626121,
-    "trophies": 965,
+    "trophies": 1053,
     "giftedLevels": [
       2,
       3,
@@ -82,10 +82,10 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798192728029,
-    "coinAt": 1798192698080,
-    "coinFraction": 0.05504159999887781,
-    "farmStored": 0.6501672222222259,
+    "farmAt": 1798192893031,
+    "coinAt": 1798192848029,
+    "coinFraction": 0.5674864999988767,
+    "farmStored": 1.4751772222222257,
     "gemMine": 7,
     "tree": 2,
     "mineAt": 1798172891593
@@ -105,6 +105,10 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -146,8 +150,8 @@
     }
   },
   "progress": {
-    "wins": 86,
-    "battles": 92,
+    "wins": 90,
+    "battles": 97,
     "stageUnlocked": 35,
     "stageCleared": [
       1,
@@ -205,8 +209,8 @@
     ],
     "name": "Hachiware",
     "seasonSettled": false,
-    "trophies": 965,
-    "updatedAt": 1798156631651
+    "trophies": 1065,
+    "updatedAt": 1798192811158
   },
   "quests": {
     "day": "2026-12-25",
@@ -218,7 +222,7 @@
         "progress": 1,
         "reward": 4,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "farm",
@@ -254,7 +258,7 @@
         "progress": 5,
         "reward": 219,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
@@ -431,8 +435,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 19,
-      "xp": 757,
+      "level": 20,
+      "xp": 27,
       "skills": [
         "ancient",
         "light"
