@@ -1,10 +1,10 @@
 {
   "name": "うるるんほたて",
-  "trophies": 250,
+  "trophies": 275,
   "team": [
     {
       "id": "dragon-01",
-      "level": 10,
+      "level": 11,
       "skills": {
         "fire": 1
       },
@@ -47,7 +47,7 @@
     },
     {
       "id": "dragon-70",
-      "level": 12,
+      "level": 14,
       "skills": {
         "ancient": 1
       },
@@ -67,5 +67,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T23:38:12.417Z"
+  "updatedAt": "2026-12-25T23:40:47.742Z"
 }
