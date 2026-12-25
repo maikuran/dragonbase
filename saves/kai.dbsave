@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 9,
-    "xp": 515,
-    "coins": 81,
+    "xp": 803,
+    "coins": 483,
     "gems": 7,
-    "food": 16,
+    "food": 96,
     "energy": 5,
     "energyAt": 1798108721082,
-    "arenaEnergy": 4,
+    "arenaEnergy": 0,
     "arenaEnergyAt": 1798242984031,
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1798242111676,
-    "trophies": 151,
+    "trophies": 251,
     "giftedLevels": [
       2,
       3,
@@ -33,6 +33,22 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -119,17 +135,17 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798243045208,
-    "coinAt": 1798243030211,
-    "coinFraction": 0.43684539999965555,
-    "farmStored": 0.12544,
+    "farmAt": 1798243105236,
+    "coinAt": 1798243105236,
+    "coinFraction": 0.5075353999996555,
+    "farmStored": 0.3255333333333333,
     "gemMine": 3,
     "tree": 3,
     "mineAt": 1798223963239
   },
   "progress": {
-    "wins": 21,
-    "battles": 24,
+    "wins": 25,
+    "battles": 28,
     "stageUnlocked": 14,
     "stageCleared": [
       1,
@@ -166,8 +182,8 @@
     ],
     "name": "かい",
     "seasonSettled": false,
-    "trophies": 126,
-    "updatedAt": 1798242984020
+    "trophies": 226,
+    "updatedAt": 1798243098947
   },
   "quests": {
     "day": "2026-12-26",
@@ -212,7 +228,7 @@
         "id": "battle",
         "name": "バトルにかつ 2かい",
         "goal": 2,
-        "progress": 1,
+        "progress": 2,
         "reward": 259,
         "rewardType": "coins",
         "claimed": false
@@ -251,7 +267,7 @@
     {
       "id": "dragon-02",
       "level": 7,
-      "xp": 92,
+      "xp": 252,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -274,8 +290,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 12,
-      "xp": 541,
+      "level": 13,
+      "xp": 42,
       "skills": [
         "ancient",
         "light",
@@ -317,7 +333,7 @@
     {
       "id": "dragon-65",
       "level": 11,
-      "xp": 234,
+      "xp": 394,
       "skills": [
         "fire"
       ],
