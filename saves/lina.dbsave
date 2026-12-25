@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 13,
-    "xp": 754,
-    "coins": 178,
-    "gems": 6,
-    "food": 10,
+    "level": 15,
+    "xp": 509,
+    "coins": 61,
+    "gems": 9,
+    "food": 6,
     "energy": 5,
     "energyAt": 1798084917060,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798191111797,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798191160318,
-    "trophies": 452,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798191926639,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798192046429,
+    "trophies": 540,
     "giftedLevels": [
       2,
       3,
@@ -24,7 +24,9 @@
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15
     ]
   },
   "inventory": {
@@ -37,22 +39,6 @@
     ],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -107,8 +93,8 @@
   },
   "island": {
     "habitat": 5,
-    "training": 2,
-    "market": 2,
+    "training": 3,
+    "market": 3,
     "academy": 3,
     "temples": {
       "ice": {
@@ -121,19 +107,19 @@
         "level": 1
       }
     },
-    "farm": 4,
-    "farmAt": 1798191909046,
-    "coinAt": 1798191863854,
-    "coinFraction": 0.9585226999988663,
-    "farmStored": 0.8371633333333425,
+    "farm": 6,
+    "farmAt": 1798192224048,
+    "coinAt": 1798192194047,
+    "coinFraction": 0.7635704999988624,
+    "farmStored": 0.983172222222232,
     "gemMine": 5,
     "tree": 1,
     "mineAt": 1798171370277
   },
   "progress": {
-    "wins": 44,
-    "battles": 48,
-    "stageUnlocked": 19,
+    "wins": 53,
+    "battles": 58,
+    "stageUnlocked": 22,
     "stageCleared": [
       1,
       2,
@@ -152,7 +138,10 @@
       15,
       16,
       17,
-      18
+      18,
+      19,
+      20,
+      21
     ],
     "claimed": {}
   },
@@ -174,8 +163,8 @@
     ],
     "name": "リーナさま",
     "seasonSettled": false,
-    "trophies": 452,
-    "updatedAt": 1798155424475
+    "trophies": 515,
+    "updatedAt": 1798192020953
   },
   "quests": {
     "day": "2026-12-25",
@@ -187,16 +176,16 @@
         "progress": 3,
         "reward": 65,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "battle",
         "name": "バトルにかつ 2かい",
         "goal": 2,
-        "progress": 0,
+        "progress": 2,
         "reward": 327,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "pet",
@@ -211,7 +200,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる 2かい",
         "goal": 2,
-        "progress": 1,
+        "progress": 2,
         "reward": 42,
         "rewardType": "food",
         "claimed": false
@@ -220,18 +209,18 @@
         "id": "arena",
         "name": "アリーナでかつ 1かい",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 3,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 11,
-      "xp": 107,
+      "level": 12,
+      "xp": 174,
       "skills": [
         "fire"
       ],
@@ -290,8 +279,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 17,
-      "xp": 382,
+      "level": 19,
+      "xp": 433,
       "skills": [
         "ancient",
         "light"
@@ -304,7 +293,7 @@
       "trinkets": [],
       "owned": true,
       "trinketEnhancements": {
-        "hp": 5,
+        "hp": 7,
         "attack": 1,
         "defense": 0
       },
@@ -330,8 +319,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 12,
-      "xp": 15,
+      "level": 13,
+      "xp": 16,
       "skills": [
         "fire"
       ],
@@ -567,6 +556,12 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-61",
+    "element": "ice",
+    "level": 1,
+    "end": 1798192247104,
+    "cost": 103
+  },
   "breedingJob": null
 }
