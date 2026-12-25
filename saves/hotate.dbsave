@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 10,
-    "xp": 94,
-    "coins": 79,
+    "level": 12,
+    "xp": 274,
+    "coins": 5,
     "gems": 10,
-    "food": 5,
+    "food": 87,
     "energy": 5,
     "energyAt": 1798108260777,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798193451589,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798193809090,
-    "trophies": 225,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798241856734,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798241916231,
+    "trophies": 350,
     "giftedLevels": [
       2,
       3,
@@ -21,7 +21,9 @@
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ]
   },
   "inventory": {
@@ -39,58 +41,6 @@
     ],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -179,19 +129,19 @@
         "level": 1
       }
     },
-    "farm": 4,
-    "farmAt": 1798241848530,
-    "coinAt": 1798241848530,
-    "coinFraction": 0.29143309999959666,
-    "farmStored": 0.10517,
+    "farm": 6,
+    "farmAt": 1798242118529,
+    "coinAt": 1798242118529,
+    "coinFraction": 0.1924009999995957,
+    "farmStored": 1.1384977777777774,
     "gemMine": 3,
     "tree": 1,
     "mineAt": 1798223521860
   },
   "progress": {
-    "wins": 23,
-    "battles": 23,
-    "stageUnlocked": 15,
+    "wins": 33,
+    "battles": 33,
+    "stageUnlocked": 19,
     "stageCleared": [
       1,
       2,
@@ -206,7 +156,11 @@
       11,
       12,
       13,
-      14
+      14,
+      15,
+      16,
+      17,
+      18
     ],
     "claimed": {}
   },
@@ -215,7 +169,7 @@
     "sfx": true,
     "bgmVolume": 35,
     "sfxVolume": 65,
-    "uiZoom": 80,
+    "uiZoom": 65,
     "savePath": "saves/Dragon_Battle_v1.1.dbsave",
     "githubPath": "saves/hotate.dbsave",
     "githubBranch": "main"
@@ -228,8 +182,8 @@
     ],
     "name": "うるるんほたて",
     "seasonSettled": false,
-    "trophies": 200,
-    "updatedAt": 1798163134217
+    "trophies": 325,
+    "updatedAt": 1798242101184
   },
   "quests": {
     "day": "2026-12-26",
@@ -256,7 +210,7 @@
         "id": "arena",
         "name": "アリーナでかつ 3かい",
         "goal": 3,
-        "progress": 0,
+        "progress": 3,
         "reward": 9,
         "rewardType": "gems",
         "claimed": false
@@ -265,7 +219,7 @@
         "id": "battle",
         "name": "バトルにかつ 5かい",
         "goal": 5,
-        "progress": 0,
+        "progress": 5,
         "reward": 207,
         "rewardType": "coins",
         "claimed": false
@@ -284,8 +238,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 10,
-      "xp": 369,
+      "level": 11,
+      "xp": 492,
       "skills": [
         "fire"
       ],
@@ -344,8 +298,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 10,
-      "xp": 528,
+      "level": 12,
+      "xp": 58,
       "skills": [
         "ancient",
         "light"
@@ -384,8 +338,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 11,
-      "xp": 579,
+      "level": 14,
+      "xp": 498,
       "skills": [
         "ancient"
       ],
@@ -396,7 +350,7 @@
       "trinkets": [],
       "owned": true,
       "trinketEnhancements": {
-        "hp": 0,
+        "hp": 4,
         "attack": 0,
         "defense": 0
       },
