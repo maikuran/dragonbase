@@ -4,15 +4,17 @@
   "team": [
     {
       "id": "dragon-01",
-      "level": 9,
+      "level": 10,
       "skills": {},
       "skillElements": [
         "fire"
-      ]
+      ],
+      "sigil": null,
+      "sigils": []
     },
     {
       "id": "dragon-61",
-      "level": 13,
+      "level": 14,
       "skills": {
         "ancient": 1,
         "ice": 1,
@@ -26,7 +28,13 @@
       "sigil": {
         "type": "royal",
         "rank": "Hyper"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Hyper"
+        }
+      ]
     },
     {
       "id": "dragon-62",
@@ -40,8 +48,14 @@
       "sigil": {
         "type": "piercing",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "piercing",
+          "rank": "Common"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-24T23:50:27.828Z"
+  "updatedAt": "2026-12-25T09:53:47.427Z"
 }
