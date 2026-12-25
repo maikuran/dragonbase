@@ -1,6 +1,6 @@
 {
   "name": "リーナさま",
-  "trophies": 452,
+  "trophies": 477,
   "team": [
     {
       "id": "dragon-01",
@@ -14,7 +14,13 @@
       "sigil": {
         "type": "berserk",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "berserk",
+          "rank": "Common"
+        }
+      ]
     },
     {
       "id": "dragon-61",
@@ -31,7 +37,13 @@
       "sigil": {
         "type": "royal",
         "rank": "Normal"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Normal"
+        }
+      ]
     },
     {
       "id": "dragon-65",
@@ -45,8 +57,14 @@
       "sigil": {
         "type": "berserk",
         "rank": "Common"
-      }
+      },
+      "sigils": [
+        {
+          "type": "berserk",
+          "rank": "Common"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-24T23:37:00.649Z"
+  "updatedAt": "2026-12-25T09:45:38.015Z"
 }
