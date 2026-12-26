@@ -1,6 +1,6 @@
 {
   "name": "Rugia",
-  "trophies": 513,
+  "trophies": 538,
   "team": [
     {
       "id": "dragon-01",
@@ -14,7 +14,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 15,
+      "level": 16,
       "skills": {
         "ancient": 1,
         "ice": 1,
@@ -33,6 +33,10 @@
         {
           "type": "royal",
           "rank": "Hyper"
+        },
+        {
+          "type": "vampire",
+          "rank": "Common"
         }
       ]
     },
@@ -57,5 +61,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-25T09:55:17.605Z"
+  "updatedAt": "2026-12-26T00:09:00.372Z"
 }
