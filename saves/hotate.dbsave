@@ -1,16 +1,16 @@
 {
   "player": {
-    "level": 12,
-    "xp": 274,
-    "coins": 5,
-    "gems": 10,
-    "food": 87,
+    "level": 13,
+    "xp": 1288,
+    "coins": 45,
+    "gems": 7,
+    "food": 12,
     "energy": 5,
     "energyAt": 1798108260777,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798241856734,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798253856734,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798241916231,
+    "expeditionEnergyAt": 1798254172324,
     "trophies": 350,
     "giftedLevels": [
       2,
@@ -23,22 +23,12 @@
       9,
       10,
       11,
-      12
+      12,
+      13
     ]
   },
   "inventory": {
-    "eggs": [
-      {
-        "id": "dragon-06",
-        "level": 1,
-        "receivedAt": 1798108556294
-      },
-      {
-        "id": "dragon-63",
-        "level": 1,
-        "receivedAt": 1798157775234
-      }
-    ],
+    "eggs": [],
     "potions": 0,
     "trinkets": [
       {
@@ -68,9 +58,29 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 2,
+    "sigilTrinkets": 5,
     "sigils": {
       "Common": 1,
       "Normal": 0,
@@ -114,7 +124,7 @@
     }
   },
   "island": {
-    "habitat": 2,
+    "habitat": 4,
     "training": 2,
     "market": 2,
     "academy": 2,
@@ -130,18 +140,18 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798242118529,
-    "coinAt": 1798242118529,
-    "coinFraction": 0.1924009999995957,
-    "farmStored": 1.1384977777777774,
-    "gemMine": 3,
+    "farmAt": 1798254288795,
+    "coinAt": 1798254242377,
+    "coinFraction": 0.9361767999996062,
+    "farmStored": 0.22856888888890184,
+    "gemMine": 4,
     "tree": 1,
-    "mineAt": 1798223521860
+    "mineAt": 1798252321860
   },
   "progress": {
-    "wins": 33,
-    "battles": 33,
-    "stageUnlocked": 19,
+    "wins": 38,
+    "battles": 38,
+    "stageUnlocked": 22,
     "stageCleared": [
       1,
       2,
@@ -160,7 +170,10 @@
       15,
       16,
       17,
-      18
+      18,
+      19,
+      20,
+      21
     ],
     "claimed": {}
   },
@@ -182,8 +195,8 @@
     ],
     "name": "うるるんほたて",
     "seasonSettled": false,
-    "trophies": 325,
-    "updatedAt": 1798242101184
+    "trophies": 350,
+    "updatedAt": 1798254143067
   },
   "quests": {
     "day": "2026-12-26",
@@ -195,7 +208,7 @@
         "progress": 3,
         "reward": 34,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "farm",
@@ -204,7 +217,7 @@
         "progress": 1,
         "reward": 37,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
@@ -213,7 +226,7 @@
         "progress": 3,
         "reward": 9,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "battle",
@@ -222,7 +235,7 @@
         "progress": 5,
         "reward": 207,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "feed",
@@ -231,15 +244,15 @@
         "progress": 3,
         "reward": 66,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 11,
-      "xp": 492,
+      "level": 12,
+      "xp": 402,
       "skills": [
         "fire"
       ],
@@ -298,8 +311,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 12,
-      "xp": 58,
+      "level": 15,
+      "xp": 131,
       "skills": [
         "ancient",
         "light"
@@ -333,13 +346,17 @@
         {
           "type": "royal",
           "rank": "Normal"
+        },
+        {
+          "type": "recovery",
+          "rank": "Hyper"
         }
       ]
     },
     {
       "id": "dragon-70",
-      "level": 14,
-      "xp": 498,
+      "level": 15,
+      "xp": 206,
       "skills": [
         "ancient"
       ],
@@ -369,6 +386,10 @@
       "sigils": [
         {
           "type": "royal",
+          "rank": "Normal"
+        },
+        {
+          "type": "piercing",
           "rank": "Normal"
         }
       ]
@@ -410,6 +431,46 @@
         "date": "2026-12-26",
         "count": 2
       },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-06",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-63",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
       "trinketEnhancements": {
         "hp": 0,
         "attack": 0,
