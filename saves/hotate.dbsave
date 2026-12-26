@@ -1,10 +1,10 @@
 {
   "player": {
     "level": 14,
-    "xp": 402,
-    "coins": 464,
+    "xp": 410,
+    "coins": 8,
     "gems": 7,
-    "food": 12,
+    "food": 97,
     "energy": 5,
     "energyAt": 1798108260777,
     "arenaEnergy": 5,
@@ -130,7 +130,7 @@
   },
   "island": {
     "habitat": 4,
-    "training": 2,
+    "training": 3,
     "market": 2,
     "academy": 2,
     "temples": {
@@ -145,10 +145,10 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798267208379,
-    "coinAt": 1798267208379,
-    "coinFraction": 0.06461359999954652,
-    "farmStored": 57.64894222222223,
+    "farmAt": 1798273578683,
+    "coinAt": 1798273563622,
+    "coinFraction": 0.1613409999995099,
+    "farmStored": 0.9614044444444466,
     "gemMine": 4,
     "tree": 1,
     "mineAt": 1798252321860
@@ -256,8 +256,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 12,
-      "xp": 602,
+      "level": 13,
+      "xp": 13,
       "skills": [
         "fire"
       ],
