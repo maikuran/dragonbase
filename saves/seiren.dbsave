@@ -4,16 +4,16 @@
   "format": "DBSAVE",
   "player": {
     "level": 26,
-    "xp": 1519,
-    "coins": 23,
+    "xp": 1549,
+    "coins": 67,
     "gems": 8,
-    "food": 14,
+    "food": 0,
     "energy": 5,
     "energyAt": 1797977529073,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798274431503,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798274487591,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798285231503,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798285287591,
     "trophies": 1363,
     "giftedLevels": [
       2,
@@ -186,8 +186,8 @@
     },
     {
       "id": "dragon-05",
-      "level": 16,
-      "xp": 922,
+      "level": 17,
+      "xp": 245,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -286,11 +286,13 @@
       "xp": 1237,
       "skills": [
         "ancient",
-        "light"
+        "light",
+        "ice"
       ],
       "skillLevels": {
         "ancient": 3,
-        "light": 1
+        "light": 1,
+        "ice": 2
       },
       "masteries": {},
       "trinkets": [],
@@ -699,13 +701,13 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798274574111,
-    "coinAt": 1798274559117,
-    "coinFraction": 0.36281299999695804,
-    "farmStored": 1.0151183333332998,
+    "farmAt": 1798285595127,
+    "coinAt": 1798285595127,
+    "coinFraction": 0.8718006999969985,
+    "farmStored": 56.120198333333306,
     "gemMine": 12,
     "tree": 2,
-    "treeAt": 1798269407736,
+    "treeAt": 1798280207736,
     "mineAt": 1798265807736
   },
   "progress": {
@@ -843,13 +845,7 @@
     "dragon-61",
     "dragon-70"
   ],
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ice",
-    "level": 2,
-    "end": 1798274985745,
-    "cost": 429
-  },
+  "academyJob": null,
   "breedingJob": null,
   "events": {
     "christmas2026": {
