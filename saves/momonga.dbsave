@@ -1,29 +1,42 @@
 {
   "player": {
-    "level": 6,
-    "xp": 19,
-    "coins": 198,
-    "gems": 7,
-    "food": 4,
+    "level": 7,
+    "xp": 578,
+    "coins": 84,
+    "gems": 12,
+    "food": 3,
     "energy": 5,
     "energyAt": 1798259582355,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798289042116,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798289188015,
-    "trophies": 125,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798324029633,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798324155229,
+    "trophies": 213,
     "giftedLevels": [
       2,
       3,
       4,
       5,
-      6
+      6,
+      7
     ]
   },
   "inventory": {
     "eggs": [],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -108,25 +121,28 @@
     "market": 2,
     "academy": 2,
     "temples": {},
-    "farm": 1,
-    "farmAt": 1798323965439,
-    "coinAt": 1798323950398,
-    "coinFraction": 0.2950228999998217,
-    "farmStored": 0.016011666666666667,
-    "gemMine": 1,
+    "farm": 3,
+    "farmAt": 1798324408732,
+    "coinAt": 1798324393706,
+    "coinFraction": 0.09799929999981938,
+    "farmStored": 0.8640466666666667,
+    "gemMine": 2,
     "tree": 0,
     "mineAt": 1798317382751
   },
   "progress": {
-    "wins": 10,
-    "battles": 10,
-    "stageUnlocked": 6,
+    "wins": 17,
+    "battles": 20,
+    "stageUnlocked": 9,
     "stageCleared": [
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7,
+      8
     ],
     "claimed": {}
   },
@@ -147,8 +163,8 @@
     ],
     "name": "きんにくがせいぎ",
     "seasonSettled": false,
-    "trophies": 100,
-    "updatedAt": 1798261551071
+    "trophies": 188,
+    "updatedAt": 1798324089889
   },
   "quests": {
     "day": "2026-12-27",
@@ -160,7 +176,7 @@
         "progress": 1,
         "reward": 46,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "feed",
@@ -169,25 +185,25 @@
         "progress": 4,
         "reward": 50,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
         "name": "アリーナでかつ 1かい",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 5,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "stage",
         "name": "ステージをクリア 1かい",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 373,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "pet",
@@ -196,7 +212,7 @@
         "progress": 3,
         "reward": 25,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
@@ -204,7 +220,7 @@
     {
       "id": "dragon-01",
       "level": 10,
-      "xp": 349,
+      "xp": 528,
       "skills": [
         "fire"
       ],
@@ -243,10 +259,14 @@
     },
     {
       "id": "dragon-02",
-      "level": 7,
-      "xp": 308,
-      "skills": [],
-      "skillLevels": {},
+      "level": 8,
+      "xp": 301,
+      "skills": [
+        "water"
+      ],
+      "skillLevels": {
+        "water": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -327,8 +347,8 @@
     },
     {
       "id": "dragon-06",
-      "level": 1,
-      "xp": 0,
+      "level": 9,
+      "xp": 246,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -337,7 +357,17 @@
       "petting": {
         "date": "2026-12-27",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-08",
@@ -347,7 +377,37 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-11",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "stageTeam": [
