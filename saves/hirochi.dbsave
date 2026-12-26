@@ -4,17 +4,17 @@
   "format": "DBSAVE",
   "player": {
     "level": 33,
-    "xp": 1075,
-    "coins": 371,
+    "xp": 1159,
+    "coins": 141,
     "gems": 9,
-    "food": 173,
+    "food": 140,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798284325925,
-    "expeditionEnergy": 1,
-    "expeditionEnergyAt": 1798284393788,
-    "trophies": 1925,
+    "arenaEnergyAt": 1798285525925,
+    "expeditionEnergy": 2,
+    "expeditionEnergyAt": 1798285593788,
+    "trophies": 1950,
     "giftedLevels": [
       2,
       3,
@@ -378,7 +378,7 @@
       ],
       "skillLevels": {
         "light": 2,
-        "ancient": 1
+        "ancient": 2
       },
       "masteries": {},
       "trinkets": [],
@@ -679,18 +679,18 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798284633891,
-    "coinAt": 1798284633891,
-    "coinFraction": 0.3526844999999268,
-    "farmStored": 0.45205222222222957,
+    "farmAt": 1798286207028,
+    "coinAt": 1798286207028,
+    "coinFraction": 0.4603154999999548,
+    "farmStored": 0.44377222222222973,
     "gemMine": 12,
     "tree": 2,
     "treeAt": 1798276156205,
     "mineAt": 1798265356205
   },
   "progress": {
-    "wins": 159,
-    "battles": 160,
+    "wins": 160,
+    "battles": 161,
     "stageUnlocked": 62,
     "stageCleared": [
       1,
@@ -765,8 +765,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 1900,
-    "updatedAt": 1798284374092
+    "trophies": 1925,
+    "updatedAt": 1798284642281
   },
   "quests": {
     "day": "2026-12-26",
@@ -834,11 +834,11 @@
     "dragon-65"
   ],
   "academyJob": {
-    "dragon": "dragon-70",
-    "element": "ancient",
+    "dragon": "dragon-65",
+    "element": "fire",
     "level": 2,
-    "end": 1798285199475,
-    "cost": 585
+    "end": 1798286762399,
+    "cost": 429
   },
   "breedingJob": null,
   "events": {
