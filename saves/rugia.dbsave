@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 15,
-    "xp": 463,
-    "coins": 91,
-    "gems": 4,
-    "food": 12,
+    "level": 17,
+    "xp": 466,
+    "coins": 61,
+    "gems": 11,
+    "food": 3,
     "energy": 5,
     "energyAt": 1798084281751,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798243737647,
+    "arenaEnergyAt": 1798255733922,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798243798588,
-    "trophies": 638,
+    "expeditionEnergyAt": 1798255809325,
+    "trophies": 763,
     "giftedLevels": [
       2,
       3,
@@ -26,7 +26,9 @@
       12,
       13,
       14,
-      15
+      15,
+      16,
+      17
     ]
   },
   "inventory": {
@@ -39,6 +41,14 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -285,7 +295,7 @@
   },
   "island": {
     "habitat": 7,
-    "training": 1,
+    "training": 6,
     "market": 4,
     "academy": 2,
     "temples": {
@@ -303,18 +313,18 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798243849597,
-    "coinAt": 1798243804596,
-    "coinFraction": 0.7814898999986193,
-    "farmStored": 0.5706755555555555,
+    "farmAt": 1798255885483,
+    "coinAt": 1798255855497,
+    "coinFraction": 0.14996849999859485,
+    "farmStored": 0.7501055555555622,
     "gemMine": 5,
     "tree": 1,
     "mineAt": 1798228321681
   },
   "progress": {
-    "wins": 53,
-    "battles": 55,
-    "stageUnlocked": 26,
+    "wins": 63,
+    "battles": 65,
+    "stageUnlocked": 31,
     "stageCleared": [
       1,
       2,
@@ -340,7 +350,12 @@
       22,
       23,
       24,
-      25
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
     ],
     "claimed": {}
   },
@@ -362,8 +377,8 @@
     ],
     "name": "Rugia",
     "seasonSettled": false,
-    "trophies": 613,
-    "updatedAt": 1798243766146
+    "trophies": 713,
+    "updatedAt": 1798255776668
   },
   "quests": {
     "day": "2026-12-26",
@@ -372,7 +387,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる 2かい",
         "goal": 2,
-        "progress": 1,
+        "progress": 2,
         "reward": 48,
         "rewardType": "food",
         "claimed": false
@@ -393,7 +408,7 @@
         "progress": 3,
         "reward": 7,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "battle",
@@ -402,7 +417,7 @@
         "progress": 6,
         "reward": 198,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "pet",
@@ -418,8 +433,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 12,
-      "xp": 155,
+      "level": 13,
+      "xp": 316,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -466,8 +481,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 19,
-      "xp": 249,
+      "level": 20,
+      "xp": 9,
       "skills": [
         "ancient",
         "ice",
@@ -512,8 +527,8 @@
     },
     {
       "id": "dragon-62",
-      "level": 14,
-      "xp": 650,
+      "level": 17,
+      "xp": 573,
       "skills": [
         "dark"
       ],
@@ -819,7 +834,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "stageTeam": [
