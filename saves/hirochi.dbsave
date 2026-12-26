@@ -5,7 +5,7 @@
   "player": {
     "level": 33,
     "xp": 1519,
-    "coins": 8000,
+    "coins": 1750,
     "gems": 6,
     "food": 403,
     "energy": 5,
@@ -587,7 +587,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-13",
@@ -597,7 +607,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "inventory": {
@@ -668,7 +688,7 @@
     "academy": 6,
     "temples": {
       "ice": {
-        "level": 1
+        "level": 2
       },
       "light": {
         "level": 1
@@ -693,10 +713,10 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798319038073,
-    "coinAt": 1798319023073,
-    "coinFraction": 0.09678250000039856,
-    "farmStored": 1.359527777777797,
+    "farmAt": 1798319130399,
+    "coinAt": 1798319115389,
+    "coinFraction": 0.5404393000003997,
+    "farmStored": 1.769865555555575,
     "gemMine": 12,
     "tree": 2,
     "treeAt": 1798308556205,
@@ -847,7 +867,13 @@
     "dragon-70",
     "dragon-65"
   ],
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-61",
+    "element": "ancient",
+    "level": 5,
+    "end": 1798340734465,
+    "cost": 3656
+  },
   "breedingJob": null,
   "events": {
     "christmas2026": {
