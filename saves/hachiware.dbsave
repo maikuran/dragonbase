@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 23,
-    "xp": 247,
-    "coins": 102,
-    "gems": 8,
-    "food": 17,
+    "level": 24,
+    "xp": 2055,
+    "coins": 6,
+    "gems": 1,
+    "food": 3,
     "energy": 5,
     "energyAt": 1798061964199,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798244152475,
+    "arenaEnergyAt": 1798275022262,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798244344754,
-    "trophies": 1178,
+    "expeditionEnergyAt": 1798275110301,
+    "trophies": 1303,
     "giftedLevels": [
       2,
       3,
@@ -34,7 +34,8 @@
       20,
       21,
       22,
-      23
+      23,
+      24
     ]
   },
   "events": {
@@ -63,7 +64,7 @@
   },
   "island": {
     "habitat": 6,
-    "training": 3,
+    "training": 4,
     "market": 4,
     "academy": 3,
     "temples": {
@@ -95,14 +96,14 @@
         "level": 1
       }
     },
-    "farm": 7,
-    "farmAt": 1798244455136,
-    "coinAt": 1798244440141,
-    "coinFraction": 0.8713817999985918,
-    "farmStored": 2.2710850000000002,
-    "gemMine": 8,
+    "farm": 8,
+    "farmAt": 1798275263839,
+    "coinAt": 1798275233838,
+    "coinFraction": 0.22118819999839978,
+    "farmStored": 0.3229333333333065,
+    "gemMine": 9,
     "tree": 2,
-    "mineAt": 1798230491593
+    "mineAt": 1798259291593
   },
   "inventory": {
     "eggs": [
@@ -150,12 +151,36 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 7,
     "sigils": {
-      "Common": 1,
-      "Normal": 0,
+      "Common": 2,
+      "Normal": 1,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
@@ -165,20 +190,20 @@
       "guardian": 0,
       "vitality": 0,
       "swift": 0,
-      "elemental": 0,
+      "elemental": 1,
       "berserk": 0,
       "fortune": 0,
       "recovery": 0,
       "piercing": 0,
       "resonance": 0,
-      "fortress": 0,
+      "fortress": 1,
       "vampire": 0
     }
   },
   "progress": {
-    "wins": 100,
-    "battles": 107,
-    "stageUnlocked": 39,
+    "wins": 110,
+    "battles": 117,
+    "stageUnlocked": 44,
     "stageCleared": [
       1,
       2,
@@ -217,7 +242,12 @@
       35,
       36,
       37,
-      38
+      38,
+      39,
+      40,
+      41,
+      42,
+      43
     ],
     "claimed": {}
   },
@@ -239,8 +269,8 @@
     ],
     "name": "Hachiware",
     "seasonSettled": false,
-    "trophies": 1178,
-    "updatedAt": 1798244429611
+    "trophies": 1303,
+    "updatedAt": 1798275082798
   },
   "quests": {
     "day": "2026-12-26",
@@ -295,8 +325,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 15,
-      "xp": 302,
+      "level": 19,
+      "xp": 121,
       "skills": [
         "fire"
       ],
@@ -324,7 +354,7 @@
     {
       "id": "dragon-02",
       "level": 14,
-      "xp": 316,
+      "xp": 516,
       "skills": [
         "water"
       ],
@@ -482,7 +512,7 @@
     {
       "id": "dragon-70",
       "level": 20,
-      "xp": 961,
+      "xp": 1237,
       "skills": [
         "ancient",
         "light"
