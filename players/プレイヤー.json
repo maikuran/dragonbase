@@ -1,0 +1,27 @@
+{
+  "name": "プレイヤー",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-01",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "fire"
+      ],
+      "sigil": null,
+      "sigils": []
+    },
+    {
+      "id": "dragon-02",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "water"
+      ],
+      "sigil": null,
+      "sigils": []
+    }
+  ],
+  "updatedAt": "2026-12-26T04:35:12.312Z"
+}
