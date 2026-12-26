@@ -1,6 +1,6 @@
 {
   "name": "Hachiware",
-  "trophies": 1128,
+  "trophies": 1153,
   "team": [
     {
       "id": "dragon-02",
@@ -11,8 +11,20 @@
       "skillElements": [
         "water"
       ],
-      "sigil": null,
-      "sigils": []
+      "sigil": {
+        "type": "vitality",
+        "rank": "Hyper"
+      },
+      "sigils": [
+        {
+          "type": "vitality",
+          "rank": "Hyper"
+        },
+        {
+          "type": "fortune",
+          "rank": "Common"
+        }
+      ]
     },
     {
       "id": "dragon-61",
@@ -69,5 +81,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T00:16:55.960Z"
+  "updatedAt": "2026-12-26T00:18:38.631Z"
 }
