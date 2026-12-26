@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 21,
-    "xp": 873,
-    "coins": 212,
-    "gems": 10,
-    "food": 17,
+    "xp": 1089,
+    "coins": 515,
+    "gems": 3,
+    "food": 128,
     "energy": 5,
     "energyAt": 1798061964199,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798243141702,
+    "arenaEnergy": 2,
+    "arenaEnergyAt": 1798244152475,
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1798243026121,
-    "trophies": 1053,
+    "trophies": 1128,
     "giftedLevels": [
       2,
       3,
@@ -82,10 +82,10 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798244120803,
-    "coinAt": 1798244106066,
-    "coinFraction": 0.029977299998593665,
-    "farmStored": 0.5994200000000001,
+    "farmAt": 1798244210804,
+    "coinAt": 1798244180810,
+    "coinFraction": 0.7896004999985933,
+    "farmStored": 1.049425,
     "gemMine": 8,
     "tree": 2,
     "mineAt": 1798230491593
@@ -124,24 +124,32 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 9,
     "sigils": {
-      "Common": 1,
+      "Common": 2,
       "Normal": 0,
-      "Hyper": 0,
+      "Hyper": 1,
       "Super": 0,
       "Extreme": 0
     },
     "sigilTypes": {
       "royal": 0,
       "guardian": 0,
-      "vitality": 0,
+      "vitality": 1,
       "swift": 0,
       "elemental": 0,
       "berserk": 0,
-      "fortune": 0,
+      "fortune": 1,
       "recovery": 0,
       "piercing": 0,
       "resonance": 0,
@@ -150,8 +158,8 @@
     }
   },
   "progress": {
-    "wins": 90,
-    "battles": 97,
+    "wins": 93,
+    "battles": 100,
     "stageUnlocked": 35,
     "stageCleared": [
       1,
@@ -209,8 +217,8 @@
     ],
     "name": "Hachiware",
     "seasonSettled": false,
-    "trophies": 1065,
-    "updatedAt": 1798192811158
+    "trophies": 1078,
+    "updatedAt": 1798244160436
   },
   "quests": {
     "day": "2026-12-26",
@@ -219,7 +227,7 @@
         "id": "trinket",
         "name": "トリンケットを入手 3こ",
         "goal": 3,
-        "progress": 0,
+        "progress": 2,
         "reward": 5,
         "rewardType": "gems",
         "claimed": false
@@ -231,7 +239,7 @@
         "progress": 5,
         "reward": 31,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "pet",
@@ -240,13 +248,13 @@
         "progress": 4,
         "reward": 20,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "battle",
         "name": "バトルにかつ 6かい",
         "goal": 6,
-        "progress": 0,
+        "progress": 3,
         "reward": 294,
         "rewardType": "coins",
         "claimed": false
@@ -255,10 +263,10 @@
         "id": "arena",
         "name": "アリーナでかつ 2かい",
         "goal": 2,
-        "progress": 0,
+        "progress": 2,
         "reward": 8,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
@@ -440,7 +448,7 @@
     {
       "id": "dragon-70",
       "level": 20,
-      "xp": 27,
+      "xp": 147,
       "skills": [
         "ancient",
         "light"
