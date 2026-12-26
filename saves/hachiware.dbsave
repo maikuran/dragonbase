@@ -1,8 +1,8 @@
 {
   "player": {
     "level": 23,
-    "xp": 235,
-    "coins": 105,
+    "xp": 247,
+    "coins": 102,
     "gems": 8,
     "food": 17,
     "energy": 5,
@@ -96,10 +96,10 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798244410135,
-    "coinAt": 1798244365277,
-    "coinFraction": 0.06829059999859233,
-    "farmStored": 2.04608,
+    "farmAt": 1798244455136,
+    "coinAt": 1798244440141,
+    "coinFraction": 0.8713817999985918,
+    "farmStored": 2.2710850000000002,
     "gemMine": 8,
     "tree": 2,
     "mineAt": 1798230491593
@@ -239,8 +239,8 @@
     ],
     "name": "Hachiware",
     "seasonSettled": false,
-    "trophies": 1153,
-    "updatedAt": 1798244323844
+    "trophies": 1178,
+    "updatedAt": 1798244429611
   },
   "quests": {
     "day": "2026-12-26",
@@ -279,7 +279,7 @@
         "progress": 6,
         "reward": 294,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
@@ -324,7 +324,7 @@
     {
       "id": "dragon-02",
       "level": 14,
-      "xp": 211,
+      "xp": 316,
       "skills": [
         "water"
       ],
