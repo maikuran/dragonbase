@@ -2,7 +2,7 @@
   "player": {
     "level": 7,
     "xp": 578,
-    "coins": 84,
+    "coins": 93,
     "gems": 12,
     "food": 3,
     "energy": 5,
@@ -122,10 +122,10 @@
     "academy": 2,
     "temples": {},
     "farm": 3,
-    "farmAt": 1798324408732,
-    "coinAt": 1798324393706,
-    "coinFraction": 0.09799929999981938,
-    "farmStored": 0.8640466666666667,
+    "farmAt": 1798324513730,
+    "coinAt": 1798324453731,
+    "coinFraction": 0.5446017999998192,
+    "farmStored": 1.1557077777777778,
     "gemMine": 2,
     "tree": 0,
     "mineAt": 1798317382751
@@ -159,12 +159,13 @@
   "arena": {
     "team": [
       "dragon-01",
-      "dragon-02"
+      "dragon-02",
+      "dragon-06"
     ],
     "name": "きんにくがせいぎ",
     "seasonSettled": false,
-    "trophies": 188,
-    "updatedAt": 1798324089889
+    "trophies": 213,
+    "updatedAt": 1798324146902
   },
   "quests": {
     "day": "2026-12-27",
@@ -387,7 +388,11 @@
         "ice"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
     },
     {
       "id": "dragon-11",
@@ -407,7 +412,11 @@
         "wind"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
