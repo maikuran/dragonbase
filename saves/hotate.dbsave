@@ -2,15 +2,15 @@
   "player": {
     "level": 18,
     "xp": 350,
-    "coins": 88,
-    "gems": 11,
+    "coins": 1488,
+    "gems": 0,
     "food": 0,
     "energy": 5,
     "energyAt": 1798108260777,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798286623419,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798286694660,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798319023419,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798319094660,
     "trophies": 725,
     "giftedLevels": [
       2,
@@ -49,7 +49,7 @@
     ],
     "sigilTrinkets": 5,
     "sigils": {
-      "Common": 1,
+      "Common": 3,
       "Normal": 0,
       "Hyper": 0,
       "Super": 0,
@@ -62,9 +62,9 @@
       "swift": 0,
       "elemental": 0,
       "berserk": 0,
-      "fortune": 0,
+      "fortune": 1,
       "recovery": 0,
-      "piercing": 0,
+      "piercing": 1,
       "resonance": 0,
       "fortress": 0,
       "vampire": 0
@@ -107,13 +107,13 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798286794077,
-    "coinAt": 1798286779078,
-    "coinFraction": 0.991741599999374,
-    "farmStored": 0.8864544444444575,
+    "farmAt": 1798319868864,
+    "coinAt": 1798319868864,
+    "coinFraction": 0.689689399998997,
+    "farmStored": 166.26038944444446,
     "gemMine": 4,
     "tree": 1,
-    "mineAt": 1798281121860
+    "mineAt": 1798309921860
   },
   "progress": {
     "wins": 63,
@@ -172,56 +172,56 @@
     ],
     "name": "うるるんほたて",
     "seasonSettled": false,
-    "trophies": 700,
-    "updatedAt": 1798286665409
+    "trophies": 725,
+    "updatedAt": 1798286681976
   },
   "quests": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "items": [
       {
-        "id": "pet",
-        "name": "ドラゴンをなでる 3かい",
+        "id": "trinket",
+        "name": "トリンケットを入手 3こ",
         "goal": 3,
-        "progress": 3,
-        "reward": 34,
-        "rewardType": "food",
-        "claimed": true
+        "progress": 0,
+        "reward": 3,
+        "rewardType": "gems",
+        "claimed": false
+      },
+      {
+        "id": "arena",
+        "name": "アリーナでかつ 2かい",
+        "goal": 2,
+        "progress": 0,
+        "reward": 9,
+        "rewardType": "gems",
+        "claimed": false
+      },
+      {
+        "id": "battle",
+        "name": "バトルにかつ 3かい",
+        "goal": 3,
+        "progress": 0,
+        "reward": 353,
+        "rewardType": "coins",
+        "claimed": false
       },
       {
         "id": "farm",
         "name": "のうじょうからえさをうけとる 1かい",
         "goal": 1,
-        "progress": 1,
-        "reward": 37,
+        "progress": 0,
+        "reward": 64,
         "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "arena",
-        "name": "アリーナでかつ 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 9,
-        "rewardType": "gems",
-        "claimed": true
-      },
-      {
-        "id": "battle",
-        "name": "バトルにかつ 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 207,
-        "rewardType": "coins",
-        "claimed": true
+        "claimed": false
       },
       {
         "id": "feed",
-        "name": "ドラゴンにえさをあげる 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 66,
+        "name": "ドラゴンにえさをあげる 5かい",
+        "goal": 5,
+        "progress": 0,
+        "reward": 67,
         "rewardType": "food",
-        "claimed": true
+        "claimed": false
       }
     ]
   },
@@ -545,7 +545,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "stageTeam": [
