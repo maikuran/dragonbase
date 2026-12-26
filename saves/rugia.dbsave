@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 17,
-    "xp": 466,
-    "coins": 61,
-    "gems": 11,
-    "food": 3,
+    "xp": 478,
+    "coins": 1081,
+    "gems": 16,
+    "food": 11,
     "energy": 5,
     "energyAt": 1798084281751,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798255733922,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798255809325,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798262933922,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798263009325,
     "trophies": 763,
     "giftedLevels": [
       2,
@@ -313,13 +313,13 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798255885483,
-    "coinAt": 1798255855497,
-    "coinFraction": 0.14996849999859485,
-    "farmStored": 0.7501055555555622,
+    "farmAt": 1798274641121,
+    "coinAt": 1798274641121,
+    "coinFraction": 0.20935169999847858,
+    "farmStored": 94.52829555555556,
     "gemMine": 5,
     "tree": 1,
-    "mineAt": 1798228321681
+    "mineAt": 1798257121681
   },
   "progress": {
     "wins": 63,
@@ -377,56 +377,56 @@
     ],
     "name": "Rugia",
     "seasonSettled": false,
-    "trophies": 713,
-    "updatedAt": 1798255776668
+    "trophies": 738,
+    "updatedAt": 1798255792852
   },
   "quests": {
     "day": "2026-12-26",
     "items": [
       {
-        "id": "farm",
-        "name": "のうじょうからえさをうけとる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 48,
-        "rewardType": "food",
+        "id": "battle",
+        "name": "バトルにかつ 3かい",
+        "goal": 3,
+        "progress": 0,
+        "reward": 345,
+        "rewardType": "coins",
         "claimed": false
       },
       {
         "id": "feed",
-        "name": "ドラゴンにえさをあげる 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 41,
+        "name": "ドラゴンにえさをあげる 4かい",
+        "goal": 4,
+        "progress": 0,
+        "reward": 44,
         "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "trinket",
-        "name": "トリンケットを入手 3こ",
-        "goal": 3,
-        "progress": 3,
-        "reward": 7,
-        "rewardType": "gems",
-        "claimed": true
-      },
-      {
-        "id": "battle",
-        "name": "バトルにかつ 6かい",
-        "goal": 6,
-        "progress": 6,
-        "reward": 198,
-        "rewardType": "coins",
-        "claimed": true
+        "claimed": false
       },
       {
         "id": "pet",
-        "name": "ドラゴンをなでる 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 40,
+        "name": "ドラゴンをなでる 2かい",
+        "goal": 2,
+        "progress": 0,
+        "reward": 65,
         "rewardType": "food",
-        "claimed": true
+        "claimed": false
+      },
+      {
+        "id": "trinket",
+        "name": "トリンケットを入手 1こ",
+        "goal": 1,
+        "progress": 0,
+        "reward": 7,
+        "rewardType": "gems",
+        "claimed": false
+      },
+      {
+        "id": "stage",
+        "name": "ステージをクリア 3かい",
+        "goal": 3,
+        "progress": 0,
+        "reward": 233,
+        "rewardType": "coins",
+        "claimed": false
       }
     ]
   },
@@ -528,7 +528,7 @@
     {
       "id": "dragon-62",
       "level": 17,
-      "xp": 573,
+      "xp": 673,
       "skills": [
         "dark"
       ],
