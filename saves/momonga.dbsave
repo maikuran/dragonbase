@@ -1,10 +1,10 @@
 {
   "player": {
-    "level": 1,
-    "xp": 0,
-    "coins": 1200,
-    "gems": 50,
-    "food": 180,
+    "level": 2,
+    "xp": 36,
+    "coins": 86,
+    "gems": 5,
+    "food": 62,
     "energy": 5,
     "energyAt": 1798259582355,
     "arenaEnergy": 5,
@@ -12,31 +12,33 @@
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1798259582355,
     "trophies": 0,
-    "giftedLevels": []
+    "giftedLevels": [
+      2
+    ]
   },
   "inventory": {
     "eggs": [],
-    "potions": 3,
+    "potions": 0,
     "trinkets": [],
-    "sigilTrinkets": 5,
+    "sigilTrinkets": 1,
     "sigils": {
-      "Common": 2,
+      "Common": 4,
       "Normal": 0,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
     },
     "sigilTypes": {
-      "royal": 1,
+      "royal": 0,
       "guardian": 0,
       "vitality": 0,
       "swift": 0,
       "elemental": 0,
-      "berserk": 0,
+      "berserk": 1,
       "fortune": 0,
       "recovery": 0,
-      "piercing": 0,
-      "resonance": 0,
+      "piercing": 1,
+      "resonance": 1,
       "fortress": 0,
       "vampire": 0
     }
@@ -59,15 +61,16 @@
     "habitat": 1,
     "training": 1,
     "market": 1,
-    "academy": 1,
+    "academy": 2,
     "temples": {},
     "farm": 1,
-    "farmAt": 1798259702434,
-    "coinAt": 1798259642439,
-    "coinFraction": 0.37252080000000004,
-    "farmStored": 0.20013166666666662,
-    "gemMine": 0,
-    "tree": 0
+    "farmAt": 1798260249064,
+    "coinAt": 1798260249064,
+    "coinFraction": 0.08711850000000032,
+    "farmStored": 1.1111816666666665,
+    "gemMine": 1,
+    "tree": 0,
+    "mineAt": 1798259782751
   },
   "progress": {
     "wins": 0,
@@ -79,9 +82,9 @@
   "settings": {
     "bgm": true,
     "sfx": true,
-    "bgmVolume": 35,
+    "bgmVolume": 100,
     "sfxVolume": 65,
-    "uiZoom": 100,
+    "uiZoom": 75,
     "savePath": "saves/Dragon_Battle_v1.2.dbsave",
     "githubPath": "saves/momonga.dbsave",
     "githubBranch": "main"
@@ -91,8 +94,10 @@
       "dragon-01",
       "dragon-02"
     ],
-    "name": "プレイヤー",
-    "seasonSettled": false
+    "name": "きんにくがせいぎ",
+    "seasonSettled": false,
+    "trophies": 0,
+    "updatedAt": 1798260007126
   },
   "quests": {
     "day": "2026-12-26",
@@ -137,20 +142,24 @@
         "id": "pet",
         "name": "ドラゴンをなでる 4かい",
         "goal": 4,
-        "progress": 0,
+        "progress": 4,
         "reward": 62,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 1,
-      "xp": 0,
-      "skills": [],
-      "skillLevels": {},
+      "level": 6,
+      "xp": 272,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -162,13 +171,29 @@
       "elements": [
         "fire"
       ],
-      "sigils": [],
-      "sigil": null
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Common"
+        },
+        {
+          "type": "resonance",
+          "rank": "Common"
+        }
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Common"
+      },
+      "petting": {
+        "date": "2026-12-26",
+        "count": 2
+      }
     },
     {
       "id": "dragon-02",
-      "level": 1,
-      "xp": 0,
+      "level": 2,
+      "xp": 80,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -182,8 +207,38 @@
       "elements": [
         "water"
       ],
-      "sigils": [],
-      "sigil": null
+      "sigils": [
+        {
+          "type": "resonance",
+          "rank": "Common"
+        },
+        {
+          "type": "resonance",
+          "rank": "Common"
+        }
+      ],
+      "sigil": {
+        "type": "resonance",
+        "rank": "Common"
+      },
+      "petting": {
+        "date": "2026-12-26",
+        "count": 2
+      }
+    },
+    {
+      "id": "dragon-03",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "petting": {
+        "date": "2026-12-26",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
@@ -192,5 +247,6 @@
   ],
   "game": "Dragon Battle",
   "version": "1.2",
-  "format": "DBSAVE"
+  "format": "DBSAVE",
+  "academyJob": null
 }
