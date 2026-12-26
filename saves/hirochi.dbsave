@@ -5,15 +5,15 @@
   "player": {
     "level": 30,
     "xp": 1579,
-    "coins": 24,
-    "gems": 12,
-    "food": 11,
+    "coins": 839,
+    "gems": 9,
+    "food": 23,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798253142692,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798253192231,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798266342692,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798265192231,
     "trophies": 1675,
     "giftedLevels": [
       2,
@@ -444,7 +444,7 @@
         },
         {
           "type": "berserk",
-          "rank": "Common"
+          "rank": "Hyper"
         }
       ]
     },
@@ -665,9 +665,9 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 9,
+    "sigilTrinkets": 7,
     "sigils": {
-      "Common": 1,
+      "Common": 3,
       "Normal": 0,
       "Hyper": 0,
       "Super": 0,
@@ -678,13 +678,13 @@
       "guardian": 0,
       "vitality": 0,
       "swift": 0,
-      "elemental": 0,
+      "elemental": 1,
       "berserk": 0,
       "fortune": 1,
       "recovery": 0,
       "piercing": 0,
       "resonance": 0,
-      "fortress": 0,
+      "fortress": 1,
       "vampire": 0
     }
   },
@@ -720,14 +720,14 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798253337548,
-    "coinAt": 1798253277551,
-    "coinFraction": 0.8848826999996549,
-    "farmStored": 1.3571944444444466,
+    "farmAt": 1798266418013,
+    "coinAt": 1798266372761,
+    "coinFraction": 0.4069446999998263,
+    "farmStored": 59.49259444444444,
     "gemMine": 12,
     "tree": 2,
-    "treeAt": 1798243756205,
-    "mineAt": 1798236556205
+    "treeAt": 1798265356205,
+    "mineAt": 1798265356205
   },
   "progress": {
     "wins": 141,
