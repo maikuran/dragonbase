@@ -4,13 +4,27 @@
   "team": [
     {
       "id": "dragon-01",
-      "level": 15,
-      "skills": {},
+      "level": 18,
+      "skills": {
+        "fire": 1
+      },
       "skillElements": [
         "fire"
       ],
-      "sigil": null,
-      "sigils": []
+      "sigil": {
+        "type": "fortune",
+        "rank": "Normal"
+      },
+      "sigils": [
+        {
+          "type": "fortune",
+          "rank": "Normal"
+        },
+        {
+          "type": "piercing",
+          "rank": "Normal"
+        }
+      ]
     },
     {
       "id": "dragon-61",
@@ -65,5 +79,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T11:33:27.957Z"
+  "updatedAt": "2026-12-26T11:38:01.896Z"
 }
