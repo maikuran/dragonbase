@@ -5,14 +5,14 @@
   "player": {
     "level": 33,
     "xp": 1665,
-    "coins": 54,
+    "coins": 60,
     "gems": 6,
-    "food": 403,
+    "food": 13,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
     "arenaEnergyAt": 1798318933068,
-    "expeditionEnergy": 3,
+    "expeditionEnergy": 4,
     "expeditionEnergyAt": 1798318995884,
     "trophies": 2075,
     "giftedLevels": [
@@ -325,7 +325,7 @@
     {
       "id": "dragon-61",
       "level": 21,
-      "xp": 1094,
+      "xp": 1244,
       "skills": [
         "ancient",
         "light",
@@ -713,10 +713,10 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798319190399,
-    "coinAt": 1798319175399,
-    "coinFraction": 0.7351383000003997,
-    "farmStored": 2.0365322222222417,
+    "farmAt": 1798319281283,
+    "coinAt": 1798319251272,
+    "coinFraction": 0.025072700000400516,
+    "farmStored": 2.4404611111111305,
     "gemMine": 12,
     "tree": 2,
     "treeAt": 1798308556205,
@@ -724,7 +724,7 @@
   },
   "progress": {
     "wins": 165,
-    "battles": 168,
+    "battles": 167,
     "stageUnlocked": 62,
     "stageCleared": [
       1,
