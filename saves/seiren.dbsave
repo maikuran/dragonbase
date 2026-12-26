@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 24,
-    "xp": 1704,
-    "coins": 1138,
+    "level": 26,
+    "xp": 1519,
+    "coins": 23,
     "gems": 8,
-    "food": 0,
+    "food": 14,
     "energy": 5,
     "energyAt": 1797977529073,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798273130966,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798273199294,
-    "trophies": 1238,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798274431503,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798274487591,
+    "trophies": 1363,
     "giftedLevels": [
       2,
       3,
@@ -38,7 +38,9 @@
       21,
       22,
       23,
-      24
+      24,
+      25,
+      26
     ]
   },
   "dragons": [
@@ -81,7 +83,7 @@
     {
       "id": "dragon-02",
       "level": 20,
-      "xp": 1078,
+      "xp": 1237,
       "skills": [
         "water"
       ],
@@ -184,8 +186,8 @@
     },
     {
       "id": "dragon-05",
-      "level": 12,
-      "xp": 487,
+      "level": 16,
+      "xp": 922,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -632,9 +634,29 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 2,
+    "sigilTrinkets": 6,
     "sigils": {
       "Common": 5,
       "Normal": 0,
@@ -660,7 +682,7 @@
   "island": {
     "habitat": 7,
     "training": 7,
-    "market": 3,
+    "market": 4,
     "academy": 6,
     "temples": {
       "ice": {
@@ -676,20 +698,20 @@
         "level": 1
       }
     },
-    "farm": 6,
-    "farmAt": 1798274364111,
-    "coinAt": 1798274364111,
-    "coinFraction": 0.026963699996960244,
-    "farmStored": 0.07345499999996656,
+    "farm": 7,
+    "farmAt": 1798274574111,
+    "coinAt": 1798274559117,
+    "coinFraction": 0.36281299999695804,
+    "farmStored": 1.0151183333332998,
     "gemMine": 12,
     "tree": 2,
     "treeAt": 1798269407736,
     "mineAt": 1798265807736
   },
   "progress": {
-    "wins": 104,
-    "battles": 106,
-    "stageUnlocked": 47,
+    "wins": 114,
+    "battles": 116,
+    "stageUnlocked": 52,
     "stageCleared": [
       1,
       2,
@@ -736,7 +758,12 @@
       43,
       44,
       45,
-      46
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
     ],
     "claimed": {}
   },
@@ -758,8 +785,8 @@
     ],
     "name": "Seiren",
     "seasonSettled": false,
-    "trophies": 1213,
-    "updatedAt": 1798255189029
+    "trophies": 1338,
+    "updatedAt": 1798274478174
   },
   "quests": {
     "day": "2026-12-26",
@@ -771,7 +798,7 @@
         "progress": 2,
         "reward": 43,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
@@ -816,7 +843,13 @@
     "dragon-61",
     "dragon-70"
   ],
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-61",
+    "element": "ice",
+    "level": 2,
+    "end": 1798274985745,
+    "cost": 429
+  },
   "breedingJob": null,
   "events": {
     "christmas2026": {
