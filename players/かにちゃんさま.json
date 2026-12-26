@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-02",
-      "level": 18,
+      "level": 20,
       "skills": {
         "water": 1
       },
@@ -67,5 +67,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T06:32:54.174Z"
+  "updatedAt": "2026-12-26T06:35:02.315Z"
 }
