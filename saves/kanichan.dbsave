@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 26,
-    "xp": 722,
-    "coins": 2701,
-    "gems": 14,
-    "food": 536,
+    "xp": 950,
+    "coins": 22,
+    "gems": 36,
+    "food": 180,
     "energy": 5,
     "energyAt": 1798105430978,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798286282758,
-    "expeditionEnergy": 1,
-    "expeditionEnergyAt": 1798286401505,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798318682758,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798318801505,
     "trophies": 1338,
     "giftedLevels": [
       2,
@@ -83,15 +83,15 @@
         "level": 1
       }
     },
-    "farm": 5,
-    "farmAt": 1798286559931,
-    "coinAt": 1798286544931,
-    "coinFraction": 0.9619351999972263,
-    "farmStored": 0.7624855555555606,
+    "farm": 7,
+    "farmAt": 1798319498558,
+    "coinAt": 1798319453462,
+    "coinFraction": 0.7780148999968333,
+    "farmStored": 0.4389527777778117,
     "gemMine": 11,
     "tree": 1,
-    "mineAt": 1798261777996,
-    "treeAt": 1798283381401
+    "mineAt": 1798319377996,
+    "treeAt": 1798315781401
   },
   "inventory": {
     "eggs": [],
@@ -246,56 +246,56 @@
     ],
     "name": "かにちゃんさま",
     "seasonSettled": false,
-    "trophies": 1313,
-    "updatedAt": 1798286357698
+    "trophies": 1338,
+    "updatedAt": 1798286586822
   },
   "quests": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "items": [
-      {
-        "id": "stage",
-        "name": "ステージをクリア 4かい",
-        "goal": 4,
-        "progress": 4,
-        "reward": 183,
-        "rewardType": "coins",
-        "claimed": true
-      },
-      {
-        "id": "feed",
-        "name": "ドラゴンにえさをあげる 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 41,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "battle",
-        "name": "バトルにかつ 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 208,
-        "rewardType": "coins",
-        "claimed": true
-      },
       {
         "id": "farm",
         "name": "のうじょうからえさをうけとる 1かい",
         "goal": 1,
         "progress": 1,
-        "reward": 41,
+        "reward": 26,
         "rewardType": "food",
-        "claimed": true
+        "claimed": false
       },
       {
         "id": "pet",
-        "name": "ドラゴンをなでる 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 43,
+        "name": "ドラゴンをなでる 4かい",
+        "goal": 4,
+        "progress": 4,
+        "reward": 40,
         "rewardType": "food",
-        "claimed": true
+        "claimed": false
+      },
+      {
+        "id": "stage",
+        "name": "ステージをクリア 1かい",
+        "goal": 1,
+        "progress": 0,
+        "reward": 489,
+        "rewardType": "coins",
+        "claimed": false
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 2かい",
+        "goal": 2,
+        "progress": 0,
+        "reward": 42,
+        "rewardType": "food",
+        "claimed": false
+      },
+      {
+        "id": "battle",
+        "name": "バトルにかつ 3かい",
+        "goal": 3,
+        "progress": 0,
+        "reward": 233,
+        "rewardType": "coins",
+        "claimed": false
       }
     ]
   },
@@ -318,7 +318,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -346,7 +346,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -384,7 +384,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [
@@ -406,7 +406,7 @@
         "earth"
       ],
       "skillLevels": {
-        "earth": 1
+        "earth": 2
       },
       "masteries": {},
       "trinkets": [],
@@ -424,7 +424,7 @@
         "earth"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [
@@ -448,7 +448,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -476,7 +476,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -500,7 +500,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -524,7 +524,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -540,15 +540,15 @@
     },
     {
       "id": "dragon-08",
-      "level": 7,
-      "xp": 278,
+      "level": 11,
+      "xp": 430,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -572,7 +572,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -604,7 +604,7 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -628,7 +628,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -644,7 +644,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -676,7 +676,7 @@
         "ice"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -700,7 +700,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -724,7 +724,7 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -750,7 +750,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       }
     },
@@ -774,7 +774,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       }
     },
@@ -796,7 +796,11 @@
         "thunder"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
     },
     {
       "id": "dragon-25",
@@ -806,7 +810,21 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ],
+      "sigils": [],
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
@@ -818,10 +836,10 @@
   "version": "1.2",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-68",
-    "element": "earth",
-    "level": 2,
-    "end": 1798286869504,
-    "cost": 421
+    "dragon": "dragon-61",
+    "element": "ancient",
+    "level": 4,
+    "end": 1798330301589,
+    "cost": 2340
   }
 }
