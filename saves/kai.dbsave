@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 19,
-    "xp": 1380,
-    "coins": 18,
+    "level": 20,
+    "xp": 1853,
+    "coins": 13,
     "gems": 14,
-    "food": 15,
+    "food": 1,
     "energy": 5,
     "energyAt": 1798108721082,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798320557300,
+    "arenaEnergyAt": 1798324157300,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798320482122,
-    "trophies": 677,
+    "expeditionEnergyAt": 1798324082122,
+    "trophies": 752,
     "giftedLevels": [
       2,
       3,
@@ -30,7 +30,8 @@
       16,
       17,
       18,
-      19
+      19,
+      20
     ]
   },
   "inventory": {
@@ -84,9 +85,17 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 7,
+    "sigilTrinkets": 8,
     "sigils": {
       "Common": 1,
       "Normal": 0,
@@ -130,7 +139,7 @@
     }
   },
   "island": {
-    "habitat": 6,
+    "habitat": 7,
     "training": 3,
     "market": 3,
     "academy": 6,
@@ -146,18 +155,18 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798320668154,
-    "coinAt": 1798320668154,
-    "coinFraction": 0.8316983999987131,
-    "farmStored": 0.3341199999999999,
+    "farmAt": 1798324291465,
+    "coinAt": 1798324291465,
+    "coinFraction": 0.7829769999986791,
+    "farmStored": 0.43772444444444475,
     "gemMine": 6,
     "tree": 3,
     "mineAt": 1798310363239
   },
   "progress": {
-    "wins": 68,
-    "battles": 73,
-    "stageUnlocked": 38,
+    "wins": 74,
+    "battles": 79,
+    "stageUnlocked": 41,
     "stageCleared": [
       1,
       2,
@@ -195,7 +204,10 @@
       34,
       35,
       36,
-      37
+      37,
+      38,
+      39,
+      40
     ],
     "claimed": {}
   },
@@ -212,13 +224,12 @@
   "arena": {
     "team": [
       "dragon-02",
-      "dragon-61",
-      "dragon-65"
+      "dragon-61"
     ],
     "name": "かい",
     "seasonSettled": false,
-    "trophies": 652,
-    "updatedAt": 1798320624183
+    "trophies": 752,
+    "updatedAt": 1798324279901
   },
   "quests": {
     "day": "2026-12-27",
@@ -263,10 +274,10 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる 2かい",
         "goal": 2,
-        "progress": 1,
+        "progress": 2,
         "reward": 38,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
@@ -293,7 +304,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -301,8 +312,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 14,
-      "xp": 606,
+      "level": 17,
+      "xp": 315,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -317,7 +328,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [],
@@ -326,14 +337,14 @@
     {
       "id": "dragon-61",
       "level": 20,
-      "xp": 933,
+      "xp": 1237,
       "skills": [
         "ancient",
         "light",
         "ice"
       ],
       "skillLevels": {
-        "ancient": 1,
+        "ancient": 3,
         "light": 1,
         "ice": 2
       },
@@ -351,7 +362,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigil": {
@@ -368,7 +379,7 @@
     {
       "id": "dragon-65",
       "level": 20,
-      "xp": 218,
+      "xp": 729,
       "skills": [
         "fire"
       ],
@@ -387,7 +398,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "sigils": [
@@ -415,7 +426,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -439,7 +450,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -463,7 +474,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -487,7 +498,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -521,7 +532,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       }
     },
@@ -545,7 +556,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       }
     },
@@ -559,7 +570,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-26",
+        "date": "2026-12-27",
         "count": 2
       },
       "trinketEnhancements": {
@@ -581,7 +592,21 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
     },
     {
       "id": "dragon-16",
@@ -591,7 +616,35 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ],
+      "sigils": [],
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
+    },
+    {
+      "id": "dragon-17",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
@@ -602,11 +655,5 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ancient",
-    "level": 3,
-    "end": 1798324148282,
-    "cost": 1316
-  }
+  "academyJob": null
 }
