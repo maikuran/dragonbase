@@ -1,6 +1,6 @@
 {
   "name": "Rugia",
-  "trophies": 813,
+  "trophies": 838,
   "team": [
     {
       "id": "dragon-01",
@@ -42,7 +42,7 @@
     },
     {
       "id": "dragon-62",
-      "level": 17,
+      "level": 18,
       "skills": {
         "dark": 1
       },
@@ -61,5 +61,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T08:45:20.461Z"
+  "updatedAt": "2026-12-26T08:45:40.208Z"
 }
