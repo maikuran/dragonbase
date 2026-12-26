@@ -4,10 +4,10 @@
   "format": "DBSAVE",
   "player": {
     "level": 29,
-    "xp": 2035,
-    "coins": 4076,
+    "xp": 2301,
+    "coins": 1187,
     "gems": 17,
-    "food": 778,
+    "food": 28,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 0,
@@ -285,8 +285,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 22,
-      "xp": 905,
+      "level": 23,
+      "xp": 69,
       "skills": [
         "ancient",
         "light",
@@ -301,8 +301,8 @@
       "trinkets": [],
       "owned": true,
       "trinketEnhancements": {
-        "hp": 7,
-        "attack": 2,
+        "hp": 11,
+        "attack": 3,
         "defense": 1
       },
       "elements": [
@@ -331,8 +331,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 21,
-      "xp": 1041,
+      "level": 23,
+      "xp": 34,
       "skills": [
         "ancient",
         "light"
@@ -623,106 +623,6 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
       }
     ],
     "sigilTrinkets": 7,
@@ -768,10 +668,10 @@
       }
     },
     "farm": 8,
-    "farmAt": 1798320915841,
-    "coinAt": 1798320885840,
-    "coinFraction": 0.46478579999689096,
-    "farmStored": 1.166044444444458,
+    "farmAt": 1798321076564,
+    "coinAt": 1798321076564,
+    "coinFraction": 0.7545804999968886,
+    "farmStored": 2.0589500000000136,
     "gemMine": 12,
     "tree": 2,
     "treeAt": 1798312607736,
