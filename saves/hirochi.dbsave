@@ -3,17 +3,17 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 30,
-    "xp": 2045,
-    "coins": 46,
+    "level": 31,
+    "xp": 2549,
+    "coins": 3905,
     "gems": 9,
-    "food": 2,
+    "food": 780,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
     "arenaEnergyAt": 1798266452117,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798265192231,
+    "expeditionEnergy": 1,
+    "expeditionEnergyAt": 1798266504248,
     "trophies": 1800,
     "giftedLevels": [
       2,
@@ -44,7 +44,8 @@
       27,
       28,
       29,
-      30
+      30,
+      31
     ]
   },
   "dragons": [
@@ -667,6 +668,30 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 7,
@@ -724,19 +749,19 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798266493011,
-    "coinAt": 1798266493011,
-    "coinFraction": 0.8924961999998278,
-    "farmStored": 0.8259188888888869,
+    "farmAt": 1798266568000,
+    "coinAt": 1798266568000,
+    "coinFraction": 0.5643108999998283,
+    "farmStored": 1.1592033333333314,
     "gemMine": 12,
     "tree": 2,
     "treeAt": 1798265356205,
     "mineAt": 1798265356205
   },
   "progress": {
-    "wins": 146,
-    "battles": 146,
-    "stageUnlocked": 54,
+    "wins": 150,
+    "battles": 150,
+    "stageUnlocked": 58,
     "stageCleared": [
       1,
       2,
@@ -790,7 +815,11 @@
       50,
       51,
       52,
-      53
+      53,
+      54,
+      55,
+      56,
+      57
     ],
     "claimed": {}
   },
