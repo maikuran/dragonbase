@@ -3,17 +3,17 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 21,
-    "xp": 301,
-    "coins": 698,
-    "gems": 5,
-    "food": 13,
+    "level": 22,
+    "xp": 1776,
+    "coins": 99,
+    "gems": 11,
+    "food": 6,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 0,
     "arenaEnergyAt": 1798243430544,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798192683270,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798243507814,
     "trophies": 1113,
     "giftedLevels": [
       2,
@@ -35,7 +35,8 @@
       18,
       19,
       20,
-      21
+      21,
+      22
     ]
   },
   "dragons": [
@@ -77,8 +78,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 18,
-      "xp": 177,
+      "level": 20,
+      "xp": 18,
       "skills": [
         "water"
       ],
@@ -245,8 +246,8 @@
     },
     {
       "id": "dragon-08",
-      "level": 1,
-      "xp": 0,
+      "level": 7,
+      "xp": 228,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -322,7 +323,7 @@
     {
       "id": "dragon-70",
       "level": 20,
-      "xp": 363,
+      "xp": 1148,
       "skills": [
         "ancient",
         "light"
@@ -653,20 +654,20 @@
         "level": 1
       }
     },
-    "farm": 4,
-    "farmAt": 1798243490342,
-    "coinAt": 1798243490342,
-    "coinFraction": 0.33072779999708324,
-    "farmStored": 0.4656566666666666,
-    "gemMine": 11,
+    "farm": 5,
+    "farmAt": 1798243595337,
+    "coinAt": 1798243565340,
+    "coinFraction": 0.553115199997082,
+    "farmStored": 0.823971111111111,
+    "gemMine": 12,
     "tree": 2,
     "treeAt": 1798237007736,
     "mineAt": 1798237007736
   },
   "progress": {
-    "wins": 89,
-    "battles": 91,
-    "stageUnlocked": 37,
+    "wins": 94,
+    "battles": 96,
+    "stageUnlocked": 42,
     "stageCleared": [
       1,
       2,
@@ -703,7 +704,12 @@
       33,
       34,
       35,
-      36
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
     ],
     "claimed": {}
   },
@@ -747,7 +753,7 @@
         "progress": 1,
         "reward": 4,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "trinket",
@@ -756,16 +762,16 @@
         "progress": 1,
         "reward": 2,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "stage",
         "name": "ステージをクリア 4かい",
         "goal": 4,
-        "progress": 0,
+        "progress": 4,
         "reward": 237,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "feed",
@@ -774,7 +780,7 @@
         "progress": 3,
         "reward": 23,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
