@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 17,
-    "xp": 807,
-    "coins": 9796,
+    "level": 19,
+    "xp": 407,
+    "coins": 13125,
     "gems": 12,
     "food": 8,
     "energy": 0,
     "energyAt": 1797981647285,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798256001828,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798256153067,
-    "trophies": 913,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798257248050,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798257572267,
+    "trophies": 1001,
     "giftedLevels": [
       2,
       3,
@@ -28,7 +28,9 @@
       14,
       15,
       16,
-      17
+      17,
+      18,
+      19
     ]
   },
   "events": {
@@ -70,9 +72,9 @@
       }
     },
     "farm": 3,
-    "farmAt": 1798257195275,
-    "coinAt": 1798257165250,
-    "coinFraction": 0.37826309999888963,
+    "farmAt": 1798257720275,
+    "coinAt": 1798257690274,
+    "coinFraction": 0.48927329999888514,
     "farmStored": 120,
     "gemMine": 5,
     "tree": 1,
@@ -88,6 +90,62 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -201,9 +259,9 @@
     }
   },
   "progress": {
-    "wins": 77,
-    "battles": 78,
-    "stageUnlocked": 28,
+    "wins": 86,
+    "battles": 88,
+    "stageUnlocked": 32,
     "stageCleared": [
       1,
       2,
@@ -231,7 +289,11 @@
       24,
       25,
       26,
-      27
+      27,
+      28,
+      29,
+      30,
+      31
     ],
     "claimed": {}
   },
@@ -253,8 +315,8 @@
     ],
     "name": "Oures",
     "seasonSettled": false,
-    "trophies": 888,
-    "updatedAt": 1798241726055
+    "trophies": 976,
+    "updatedAt": 1798257537770
   },
   "quests": {
     "day": "2026-12-26",
@@ -263,7 +325,7 @@
         "id": "pet",
         "name": "ドラゴンをなでる 1かい",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 48,
         "rewardType": "food",
         "claimed": false
@@ -309,8 +371,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 17,
-      "xp": 145,
+      "level": 19,
+      "xp": 589,
       "skills": [
         "fire"
       ],
@@ -345,8 +407,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 15,
-      "xp": 117,
+      "level": 16,
+      "xp": 50,
       "skills": [
         "water"
       ],
@@ -369,7 +431,7 @@
         "rank": "Common"
       },
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
@@ -552,7 +614,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-24",
+        "date": "2026-12-26",
         "count": 2
       },
       "trinketEnhancements": {
@@ -620,8 +682,8 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-24",
-        "count": 2
+        "date": "2026-12-26",
+        "count": 1
       },
       "trinketEnhancements": {
         "hp": 0,
