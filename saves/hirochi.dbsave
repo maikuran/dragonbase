@@ -4,10 +4,10 @@
   "format": "DBSAVE",
   "player": {
     "level": 33,
-    "xp": 1743,
-    "coins": 65,
-    "gems": 6,
-    "food": 13,
+    "xp": 1761,
+    "coins": 379,
+    "gems": 12,
+    "food": 4,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
@@ -325,7 +325,7 @@
     {
       "id": "dragon-61",
       "level": 22,
-      "xp": 428,
+      "xp": 578,
       "skills": [
         "ancient",
         "light",
@@ -713,13 +713,13 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798319340393,
-    "coinAt": 1798319325347,
-    "coinFraction": 0.21650350000039964,
-    "farmStored": 2.703172222222242,
+    "farmAt": 1798319854913,
+    "coinAt": 1798319839843,
+    "coinFraction": 0.23122350000040015,
+    "farmStored": 4.9899277777777975,
     "gemMine": 12,
     "tree": 2,
-    "treeAt": 1798308556205,
+    "treeAt": 1798319356205,
     "mineAt": 1798294156205
   },
   "progress": {
@@ -812,7 +812,7 @@
         "progress": 3,
         "reward": 23,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
@@ -821,7 +821,7 @@
         "progress": 1,
         "reward": 6,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "battle",
@@ -830,7 +830,7 @@
         "progress": 4,
         "reward": 278,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "stage",
@@ -848,7 +848,7 @@
         "progress": 5,
         "reward": 52,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
