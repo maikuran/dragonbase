@@ -1,6 +1,6 @@
 {
   "name": "かい",
-  "trophies": 702,
+  "trophies": 727,
   "team": [
     {
       "id": "dragon-02",
@@ -35,31 +35,7 @@
           "rank": "Common"
         }
       ]
-    },
-    {
-      "id": "dragon-65",
-      "level": 20,
-      "skills": {
-        "fire": 2
-      },
-      "skillElements": [
-        "fire"
-      ],
-      "sigil": {
-        "type": "recovery",
-        "rank": "Common"
-      },
-      "sigils": [
-        {
-          "type": "recovery",
-          "rank": "Common"
-        },
-        {
-          "type": "elemental",
-          "rank": "Common"
-        }
-      ]
     }
   ],
-  "updatedAt": "2026-12-26T22:28:49.346Z"
+  "updatedAt": "2026-12-26T22:29:00.781Z"
 }
