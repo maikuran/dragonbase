@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 28,
-    "xp": 2311,
-    "coins": 249,
-    "gems": 7,
-    "food": 17,
+    "level": 30,
+    "xp": 1579,
+    "coins": 24,
+    "gems": 12,
+    "food": 11,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798242230543,
+    "arenaEnergyAt": 1798253142692,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798242359968,
-    "trophies": 1550,
+    "expeditionEnergyAt": 1798253192231,
+    "trophies": 1675,
     "giftedLevels": [
       2,
       3,
@@ -42,7 +42,9 @@
       25,
       26,
       27,
-      28
+      28,
+      29,
+      30
     ]
   },
   "dragons": [
@@ -287,8 +289,8 @@
     },
     {
       "id": "dragon-08",
-      "level": 19,
-      "xp": 276,
+      "level": 20,
+      "xp": 16,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -552,8 +554,8 @@
     },
     {
       "id": "dragon-16",
-      "level": 1,
-      "xp": 0,
+      "level": 12,
+      "xp": 72,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -633,6 +635,34 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 9,
@@ -684,22 +714,25 @@
       },
       "earth": {
         "level": 1
+      },
+      "thunder": {
+        "level": 1
       }
     },
-    "farm": 5,
-    "farmAt": 1798242449296,
-    "coinAt": 1798242419292,
-    "coinFraction": 0.5310836999996571,
-    "farmStored": 1.005658888888889,
-    "gemMine": 11,
+    "farm": 6,
+    "farmAt": 1798253337548,
+    "coinAt": 1798253277551,
+    "coinFraction": 0.8848826999996549,
+    "farmStored": 1.3571944444444466,
+    "gemMine": 12,
     "tree": 2,
-    "treeAt": 1798232956205,
+    "treeAt": 1798243756205,
     "mineAt": 1798236556205
   },
   "progress": {
-    "wins": 131,
-    "battles": 131,
-    "stageUnlocked": 50,
+    "wins": 141,
+    "battles": 141,
+    "stageUnlocked": 54,
     "stageCleared": [
       1,
       2,
@@ -749,7 +782,11 @@
       46,
       47,
       48,
-      49
+      49,
+      50,
+      51,
+      52,
+      53
     ],
     "claimed": {}
   },
@@ -761,8 +798,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 1525,
-    "updatedAt": 1798242338801
+    "trophies": 1675,
+    "updatedAt": 1798253187240
   },
   "quests": {
     "day": "2026-12-26",
@@ -771,10 +808,10 @@
         "id": "trinket",
         "name": "トリンケットを入手 3こ",
         "goal": 3,
-        "progress": 1,
+        "progress": 3,
         "reward": 5,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
