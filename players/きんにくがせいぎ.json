@@ -5,7 +5,9 @@
     {
       "id": "dragon-01",
       "level": 6,
-      "skills": {},
+      "skills": {
+        "fire": 1
+      },
       "skillElements": [
         "fire"
       ],
@@ -47,5 +49,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T04:38:56.156Z"
+  "updatedAt": "2026-12-26T05:03:13.089Z"
 }
