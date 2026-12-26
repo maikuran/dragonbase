@@ -1,10 +1,10 @@
 {
   "name": "かい",
-  "trophies": 552,
+  "trophies": 577,
   "team": [
     {
       "id": "dragon-02",
-      "level": 10,
+      "level": 13,
       "skills": {},
       "skillElements": [
         "water"
@@ -38,7 +38,7 @@
     },
     {
       "id": "dragon-65",
-      "level": 18,
+      "level": 20,
       "skills": {
         "fire": 2
       },
@@ -61,5 +61,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T11:55:24.013Z"
+  "updatedAt": "2026-12-26T21:29:20.761Z"
 }
