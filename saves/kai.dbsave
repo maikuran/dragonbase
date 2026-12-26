@@ -2,15 +2,15 @@
   "player": {
     "level": 15,
     "xp": 1120,
-    "coins": 19,
-    "gems": 12,
+    "coins": 428,
+    "gems": 18,
     "food": 12,
     "energy": 5,
     "energyAt": 1798108721082,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798274008156,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798274147221,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798284808156,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798284947221,
     "trophies": 464,
     "giftedLevels": [
       2,
@@ -109,13 +109,13 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798274251148,
-    "coinAt": 1798274206144,
-    "coinFraction": 0.4075709999993262,
-    "farmStored": 2.036315555555558,
+    "farmAt": 1798285837784,
+    "coinAt": 1798285837784,
+    "coinFraction": 0.8412989999992533,
+    "farmStored": 53.532475555555564,
     "gemMine": 6,
     "tree": 3,
-    "mineAt": 1798252763239
+    "mineAt": 1798281563239
   },
   "progress": {
     "wins": 49,
