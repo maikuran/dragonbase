@@ -1,6 +1,6 @@
 {
   "name": "かにちゃんさま",
-  "trophies": 1338,
+  "trophies": 1363,
   "team": [
     {
       "id": "dragon-02",
@@ -46,7 +46,7 @@
       "id": "dragon-68",
       "level": 20,
       "skills": {
-        "earth": 1
+        "earth": 2
       },
       "skillElements": [
         "earth"
@@ -67,5 +67,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T12:03:09.168Z"
+  "updatedAt": "2026-12-26T21:12:41.975Z"
 }
