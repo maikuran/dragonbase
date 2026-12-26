@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 28,
-    "xp": 1306,
-    "coins": 57,
-    "gems": 8,
-    "food": 10,
+    "level": 29,
+    "xp": 2035,
+    "coins": 4076,
+    "gems": 17,
+    "food": 778,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798285606542,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798285679819,
-    "trophies": 1488,
+    "arenaEnergyAt": 1798320891428,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798320885335,
+    "trophies": 1738,
     "giftedLevels": [
       2,
       3,
@@ -42,7 +42,8 @@
       25,
       26,
       27,
-      28
+      28,
+      29
     ]
   },
   "dragons": [
@@ -284,8 +285,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 21,
-      "xp": 524,
+      "level": 22,
+      "xp": 905,
       "skills": [
         "ancient",
         "light",
@@ -330,8 +331,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 20,
-      "xp": 1237,
+      "level": 21,
+      "xp": 1041,
       "skills": [
         "ancient",
         "light"
@@ -694,9 +695,37 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 6,
+    "sigilTrinkets": 7,
     "sigils": {
       "Common": 5,
       "Normal": 0,
@@ -738,20 +767,20 @@
         "level": 1
       }
     },
-    "farm": 7,
-    "farmAt": 1798285820127,
-    "coinAt": 1798285775131,
-    "coinFraction": 0.4080350999969973,
-    "farmStored": 57.2451983333333,
+    "farm": 8,
+    "farmAt": 1798320915841,
+    "coinAt": 1798320885840,
+    "coinFraction": 0.46478579999689096,
+    "farmStored": 1.166044444444458,
     "gemMine": 12,
     "tree": 2,
-    "treeAt": 1798280207736,
-    "mineAt": 1798265807736
+    "treeAt": 1798312607736,
+    "mineAt": 1798294607736
   },
   "progress": {
-    "wins": 124,
-    "battles": 126,
-    "stageUnlocked": 57,
+    "wins": 137,
+    "battles": 140,
+    "stageUnlocked": 60,
     "stageCleared": [
       1,
       2,
@@ -808,7 +837,10 @@
       53,
       54,
       55,
-      56
+      56,
+      57,
+      58,
+      59
     ],
     "claimed": {}
   },
@@ -830,55 +862,55 @@
     ],
     "name": "Seiren",
     "seasonSettled": false,
-    "trophies": 1488,
-    "updatedAt": 1798285672524
+    "trophies": 1713,
+    "updatedAt": 1798320916861
   },
   "quests": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "items": [
       {
-        "id": "farm",
-        "name": "のうじょうからえさをうけとる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 43,
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 3かい",
+        "goal": 3,
+        "progress": 3,
+        "reward": 58,
         "rewardType": "food",
         "claimed": true
       },
       {
-        "id": "arena",
-        "name": "アリーナでかつ 1かい",
-        "goal": 1,
+        "id": "farm",
+        "name": "のうじょうからえさをうけとる 2かい",
+        "goal": 2,
         "progress": 1,
-        "reward": 4,
-        "rewardType": "gems",
-        "claimed": true
+        "reward": 36,
+        "rewardType": "food",
+        "claimed": false
       },
       {
         "id": "trinket",
         "name": "トリンケットを入手 1こ",
         "goal": 1,
         "progress": 1,
-        "reward": 2,
+        "reward": 7,
         "rewardType": "gems",
         "claimed": true
       },
       {
-        "id": "stage",
-        "name": "ステージをクリア 4かい",
-        "goal": 4,
-        "progress": 4,
-        "reward": 237,
+        "id": "battle",
+        "name": "バトルにかつ 6かい",
+        "goal": 6,
+        "progress": 6,
+        "reward": 147,
         "rewardType": "coins",
-        "claimed": true
+        "claimed": false
       },
       {
-        "id": "feed",
-        "name": "ドラゴンにえさをあげる 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 23,
-        "rewardType": "food",
+        "id": "arena",
+        "name": "アリーナでかつ 1かい",
+        "goal": 1,
+        "progress": 1,
+        "reward": 5,
+        "rewardType": "gems",
         "claimed": true
       }
     ]
