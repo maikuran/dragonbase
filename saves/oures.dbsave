@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 19,
-    "xp": 443,
-    "coins": 32,
+    "xp": 1105,
+    "coins": 717,
     "gems": 12,
-    "food": 8,
+    "food": 21,
     "energy": 0,
     "energyAt": 1797981647285,
-    "arenaEnergy": 1,
+    "arenaEnergy": 0,
     "arenaEnergyAt": 1798258448050,
-    "expeditionEnergy": 1,
+    "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798258772267,
-    "trophies": 1001,
+    "trophies": 1026,
     "giftedLevels": [
       2,
       3,
@@ -72,10 +72,10 @@
       }
     },
     "farm": 11,
-    "farmAt": 1798259370612,
-    "coinAt": 1798259325587,
-    "coinFraction": 0.8265444999988762,
-    "farmStored": 0.14848055555555556,
+    "farmAt": 1798259460585,
+    "coinAt": 1798259400586,
+    "coinFraction": 0.006502099998876076,
+    "farmStored": 0.7982855555555556,
     "gemMine": 5,
     "tree": 1,
     "mineAt": 1798241912488
@@ -233,18 +233,22 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 3,
+    "sigilTrinkets": 2,
     "sigils": {
       "Common": 3,
-      "Normal": 2,
+      "Normal": 1,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
     },
     "sigilTypes": {
-      "royal": 1,
+      "royal": 0,
       "guardian": 0,
       "vitality": 1,
       "swift": 0,
@@ -259,9 +263,9 @@
     }
   },
   "progress": {
-    "wins": 86,
-    "battles": 88,
-    "stageUnlocked": 32,
+    "wins": 88,
+    "battles": 90,
+    "stageUnlocked": 33,
     "stageCleared": [
       1,
       2,
@@ -293,7 +297,8 @@
       28,
       29,
       30,
-      31
+      31,
+      32
     ],
     "claimed": {}
   },
@@ -315,8 +320,8 @@
     ],
     "name": "Oures",
     "seasonSettled": false,
-    "trophies": 976,
-    "updatedAt": 1798257537770
+    "trophies": 1001,
+    "updatedAt": 1798259380285
   },
   "quests": {
     "day": "2026-12-26",
@@ -371,8 +376,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 19,
-      "xp": 889,
+      "level": 20,
+      "xp": 155,
       "skills": [
         "fire"
       ],
@@ -408,7 +413,7 @@
     {
       "id": "dragon-02",
       "level": 16,
-      "xp": 50,
+      "xp": 226,
       "skills": [
         "water"
       ],
@@ -528,6 +533,10 @@
         {
           "type": "royal",
           "rank": "Common"
+        },
+        {
+          "type": "royal",
+          "rank": "Normal"
         }
       ]
     },
