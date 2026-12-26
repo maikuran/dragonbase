@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-01",
-      "level": 11,
+      "level": 12,
       "skills": {
         "fire": 1
       },
@@ -24,7 +24,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 12,
+      "level": 15,
       "skills": {
         "ancient": 1,
         "light": 1
@@ -42,12 +42,16 @@
         {
           "type": "royal",
           "rank": "Normal"
+        },
+        {
+          "type": "recovery",
+          "rank": "Hyper"
         }
       ]
     },
     {
       "id": "dragon-70",
-      "level": 14,
+      "level": 15,
       "skills": {
         "ancient": 1
       },
@@ -63,9 +67,13 @@
         {
           "type": "royal",
           "rank": "Normal"
+        },
+        {
+          "type": "piercing",
+          "rank": "Normal"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-26T02:58:23.163Z"
+  "updatedAt": "2026-12-26T03:05:14.117Z"
 }
