@@ -1,10 +1,10 @@
 {
   "player": {
     "level": 21,
-    "xp": 323,
-    "coins": 4561,
+    "xp": 349,
+    "coins": 24,
     "gems": 8,
-    "food": 10,
+    "food": 6,
     "energy": 5,
     "energyAt": 1798084281751,
     "arenaEnergy": 0,
@@ -36,13 +36,7 @@
     ]
   },
   "inventory": {
-    "eggs": [
-      {
-        "id": "dragon-26",
-        "level": 1,
-        "receivedAt": 1798284888220
-      }
-    ],
+    "eggs": [],
     "potions": 0,
     "trinkets": [
       {
@@ -56,272 +50,12 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 1,
+    "sigilTrinkets": 0,
     "sigils": {
       "Common": 2,
-      "Normal": 2,
+      "Normal": 0,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
@@ -333,9 +67,9 @@
       "swift": 0,
       "elemental": 0,
       "berserk": 0,
-      "fortune": 1,
+      "fortune": 0,
       "recovery": 0,
-      "piercing": 2,
+      "piercing": 1,
       "resonance": 0,
       "fortress": 0,
       "vampire": 0
@@ -362,7 +96,7 @@
     }
   },
   "island": {
-    "habitat": 8,
+    "habitat": 9,
     "training": 6,
     "market": 4,
     "academy": 3,
@@ -380,11 +114,11 @@
         "level": 1
       }
     },
-    "farm": 8,
-    "farmAt": 1798284894772,
-    "coinAt": 1798284834781,
-    "coinFraction": 0.5083810999983349,
-    "farmStored": 56.34257000000001,
+    "farm": 9,
+    "farmAt": 1798285074763,
+    "coinAt": 1798285044765,
+    "coinFraction": 0.7989064999983313,
+    "farmStored": 1.4341866666666783,
     "gemMine": 5,
     "tree": 1,
     "mineAt": 1798257121681
@@ -504,7 +238,7 @@
         "progress": 3,
         "reward": 233,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
@@ -512,7 +246,7 @@
     {
       "id": "dragon-01",
       "level": 18,
-      "xp": 498,
+      "xp": 718,
       "skills": [
         "fire"
       ],
@@ -534,8 +268,20 @@
         "date": "2026-12-26",
         "count": 2
       },
-      "sigils": [],
-      "sigil": null
+      "sigils": [
+        {
+          "type": "fortune",
+          "rank": "Normal"
+        },
+        {
+          "type": "piercing",
+          "rank": "Normal"
+        }
+      ],
+      "sigil": {
+        "type": "fortune",
+        "rank": "Normal"
+      }
     },
     {
       "id": "dragon-02",
@@ -583,9 +329,9 @@
         "rank": "Hyper"
       },
       "trinketEnhancements": {
-        "hp": 0,
-        "attack": 0,
-        "defense": 0
+        "hp": 11,
+        "attack": 1,
+        "defense": 1
       },
       "elements": [
         "ancient",
@@ -968,7 +714,25 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "petting": {
+        "date": "2026-12-26",
+        "count": 2
+      }
+    },
+    {
+      "id": "dragon-26",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "petting": {
+        "date": "2026-12-26",
+        "count": 2
+      }
     }
   ],
   "stageTeam": [
