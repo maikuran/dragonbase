@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 19,
-    "xp": 404,
-    "coins": 21,
+    "level": 21,
+    "xp": 323,
+    "coins": 4561,
     "gems": 8,
-    "food": 0,
+    "food": 10,
     "energy": 5,
     "energyAt": 1798084281751,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798274709705,
+    "arenaEnergyAt": 1798284711914,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798274834518,
-    "trophies": 851,
+    "expeditionEnergyAt": 1798284830008,
+    "trophies": 976,
     "giftedLevels": [
       2,
       3,
@@ -30,13 +30,57 @@
       16,
       17,
       18,
-      19
+      19,
+      20,
+      21
     ]
   },
   "inventory": {
-    "eggs": [],
+    "eggs": [
+      {
+        "id": "dragon-26",
+        "level": 1,
+        "receivedAt": 1798284888220
+      }
+    ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -337,18 +381,18 @@
       }
     },
     "farm": 8,
-    "farmAt": 1798274926227,
-    "coinAt": 1798274911227,
-    "coinFraction": 0.9271048999984748,
-    "farmStored": 0.9617644444444591,
+    "farmAt": 1798284894772,
+    "coinAt": 1798284834781,
+    "coinFraction": 0.5083810999983349,
+    "farmStored": 56.34257000000001,
     "gemMine": 5,
     "tree": 1,
     "mineAt": 1798257121681
   },
   "progress": {
-    "wins": 72,
-    "battles": 75,
-    "stageUnlocked": 36,
+    "wins": 82,
+    "battles": 85,
+    "stageUnlocked": 41,
     "stageCleared": [
       1,
       2,
@@ -384,7 +428,12 @@
       32,
       33,
       34,
-      35
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
     ],
     "claimed": {}
   },
@@ -406,8 +455,8 @@
     ],
     "name": "Rugia",
     "seasonSettled": false,
-    "trophies": 851,
-    "updatedAt": 1798274822952
+    "trophies": 951,
+    "updatedAt": 1798284786909
   },
   "quests": {
     "day": "2026-12-26",
@@ -437,7 +486,7 @@
         "progress": 2,
         "reward": 65,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "trinket",
@@ -462,10 +511,14 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 15,
-      "xp": 190,
-      "skills": [],
-      "skillLevels": {},
+      "level": 18,
+      "xp": 498,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -511,7 +564,7 @@
     {
       "id": "dragon-61",
       "level": 20,
-      "xp": 864,
+      "xp": 1237,
       "skills": [
         "ancient",
         "ice",
@@ -557,7 +610,7 @@
     {
       "id": "dragon-62",
       "level": 20,
-      "xp": 24,
+      "xp": 994,
       "skills": [
         "dark"
       ],
@@ -895,7 +948,27 @@
       "petting": {
         "date": "2026-12-26",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "thunder"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-25",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
