@@ -1,6 +1,6 @@
 {
   "name": "Seiren",
-  "trophies": 1738,
+  "trophies": 1763,
   "team": [
     {
       "id": "dragon-02",
@@ -28,7 +28,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 22,
+      "level": 23,
       "skills": {
         "ancient": 3,
         "light": 1,
@@ -56,7 +56,7 @@
     },
     {
       "id": "dragon-70",
-      "level": 21,
+      "level": 23,
       "skills": {
         "ancient": 2,
         "light": 2
@@ -81,5 +81,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T21:35:19.314Z"
+  "updatedAt": "2026-12-26T21:38:30.164Z"
 }
