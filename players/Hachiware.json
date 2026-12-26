@@ -11,8 +11,20 @@
       "skillElements": [
         "fire"
       ],
-      "sigil": null,
-      "sigils": []
+      "sigil": {
+        "type": "fortress",
+        "rank": "Normal"
+      },
+      "sigils": [
+        {
+          "type": "fortress",
+          "rank": "Normal"
+        },
+        {
+          "type": "fortress",
+          "rank": "Normal"
+        }
+      ]
     },
     {
       "id": "dragon-61",
@@ -69,5 +81,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T21:25:13.721Z"
+  "updatedAt": "2026-12-26T21:27:49.906Z"
 }
