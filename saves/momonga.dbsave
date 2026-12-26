@@ -1,10 +1,10 @@
 {
   "player": {
     "level": 7,
-    "xp": 578,
-    "coins": 99,
+    "xp": 620,
+    "coins": 6,
     "gems": 12,
-    "food": 100,
+    "food": 10,
     "energy": 5,
     "energyAt": 1798259582355,
     "arenaEnergy": 0,
@@ -122,10 +122,10 @@
     "academy": 2,
     "temples": {},
     "farm": 3,
-    "farmAt": 1798324513730,
-    "coinAt": 1798324453731,
-    "coinFraction": 0.5446017999998192,
-    "farmStored": 1.1557077777777778,
+    "farmAt": 1798324613773,
+    "coinAt": 1798324598741,
+    "coinFraction": 0.03934279999981882,
+    "farmStored": 1.433605,
     "gemMine": 2,
     "tree": 0,
     "mineAt": 1798317382751
@@ -165,7 +165,7 @@
     "name": "きんにくがせいぎ",
     "seasonSettled": false,
     "trophies": 213,
-    "updatedAt": 1798324146902
+    "updatedAt": 1798324443424
   },
   "quests": {
     "day": "2026-12-27",
@@ -348,8 +348,8 @@
     },
     {
       "id": "dragon-06",
-      "level": 9,
-      "xp": 246,
+      "level": 10,
+      "xp": 129,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -426,5 +426,11 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": null
+  "academyJob": {
+    "dragon": "dragon-06",
+    "element": "dark",
+    "level": 1,
+    "end": 1798324727831,
+    "cost": 97
+  }
 }
