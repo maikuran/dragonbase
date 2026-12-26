@@ -4,17 +4,17 @@
   "format": "DBSAVE",
   "player": {
     "level": 33,
-    "xp": 1833,
-    "coins": 556,
-    "gems": 12,
-    "food": 24,
+    "xp": 2193,
+    "coins": 1523,
+    "gems": 4,
+    "food": 162,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798320133068,
+    "arenaEnergyAt": 1798327514738,
     "expeditionEnergy": 4,
-    "expeditionEnergyAt": 1798320195884,
-    "trophies": 2100,
+    "expeditionEnergyAt": 1798327630370,
+    "trophies": 2225,
     "giftedLevels": [
       2,
       3,
@@ -325,7 +325,7 @@
     {
       "id": "dragon-61",
       "level": 22,
-      "xp": 618,
+      "xp": 818,
       "skills": [
         "ancient",
         "light",
@@ -664,6 +664,26 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 26,
@@ -721,18 +741,18 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798320973685,
-    "coinAt": 1798320943516,
-    "coinFraction": 0.4883335000003939,
-    "farmStored": 9.962247777777796,
+    "farmAt": 1798327646192,
+    "coinAt": 1798327616195,
+    "coinFraction": 0.5758635000004455,
+    "farmStored": 1.617834444444464,
     "gemMine": 12,
-    "tree": 2,
+    "tree": 3,
     "treeAt": 1798319356205,
-    "mineAt": 1798294156205
+    "mineAt": 1798322956205
   },
   "progress": {
-    "wins": 166,
-    "battles": 169,
+    "wins": 171,
+    "battles": 175,
     "stageUnlocked": 62,
     "stageCleared": [
       1,
@@ -807,8 +827,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 2075,
-    "updatedAt": 1798320965438
+    "trophies": 2200,
+    "updatedAt": 1798327605131
   },
   "quests": {
     "day": "2026-12-27",
