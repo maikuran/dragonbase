@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-02",
-      "level": 10,
+      "level": 17,
       "skills": {},
       "skillElements": [
         "water"
@@ -33,6 +33,10 @@
         {
           "type": "royal",
           "rank": "Normal"
+        },
+        {
+          "type": "recovery",
+          "rank": "Hyper"
         }
       ]
     },
@@ -53,9 +57,13 @@
         {
           "type": "fortress",
           "rank": "Common"
+        },
+        {
+          "type": "swift",
+          "rank": "Common"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-25T23:33:20.609Z"
+  "updatedAt": "2026-12-26T03:34:15.591Z"
 }
