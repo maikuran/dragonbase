@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 21,
-    "xp": 813,
-    "coins": 62,
-    "gems": 11,
-    "food": 1,
+    "xp": 873,
+    "coins": 212,
+    "gems": 10,
+    "food": 17,
     "energy": 5,
     "energyAt": 1798061964199,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798192741702,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798192626121,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798243141702,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798243026121,
     "trophies": 1053,
     "giftedLevels": [
       2,
@@ -82,13 +82,13 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798192893031,
-    "coinAt": 1798192848029,
-    "coinFraction": 0.5674864999988767,
-    "farmStored": 1.4751772222222257,
-    "gemMine": 7,
+    "farmAt": 1798244120803,
+    "coinAt": 1798244106066,
+    "coinFraction": 0.029977299998593665,
+    "farmStored": 0.5994200000000001,
+    "gemMine": 8,
     "tree": 2,
-    "mineAt": 1798172891593
+    "mineAt": 1798230491593
   },
   "inventory": {
     "eggs": [
@@ -126,7 +126,7 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 11,
+    "sigilTrinkets": 9,
     "sigils": {
       "Common": 1,
       "Normal": 0,
@@ -213,60 +213,60 @@
     "updatedAt": 1798192811158
   },
   "quests": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "items": [
       {
         "id": "trinket",
-        "name": "トリンケットを入手 1こ",
-        "goal": 1,
-        "progress": 1,
-        "reward": 4,
+        "name": "トリンケットを入手 3こ",
+        "goal": 3,
+        "progress": 0,
+        "reward": 5,
         "rewardType": "gems",
-        "claimed": true
-      },
-      {
-        "id": "farm",
-        "name": "のうじょうからえさをうけとる 2かい",
-        "goal": 2,
-        "progress": 1,
-        "reward": 78,
-        "rewardType": "food",
         "claimed": false
       },
       {
         "id": "feed",
-        "name": "ドラゴンにえさをあげる 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 27,
+        "name": "ドラゴンにえさをあげる 5かい",
+        "goal": 5,
+        "progress": 5,
+        "reward": 31,
         "rewardType": "food",
-        "claimed": true
+        "claimed": false
       },
       {
         "id": "pet",
-        "name": "ドラゴンをなでる 1かい",
-        "goal": 1,
-        "progress": 0,
-        "reward": 24,
+        "name": "ドラゴンをなでる 4かい",
+        "goal": 4,
+        "progress": 4,
+        "reward": 20,
         "rewardType": "food",
         "claimed": false
       },
       {
         "id": "battle",
-        "name": "バトルにかつ 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 219,
+        "name": "バトルにかつ 6かい",
+        "goal": 6,
+        "progress": 0,
+        "reward": 294,
         "rewardType": "coins",
-        "claimed": true
+        "claimed": false
+      },
+      {
+        "id": "arena",
+        "name": "アリーナでかつ 2かい",
+        "goal": 2,
+        "progress": 0,
+        "reward": 8,
+        "rewardType": "gems",
+        "claimed": false
       }
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 13,
-      "xp": 589,
+      "level": 14,
+      "xp": 363,
       "skills": [
         "fire"
       ],
@@ -285,7 +285,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -313,7 +313,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -351,12 +351,16 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [
         {
           "type": "royal",
+          "rank": "Common"
+        },
+        {
+          "type": "guardian",
           "rank": "Common"
         }
       ]
@@ -379,7 +383,7 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -403,7 +407,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -427,7 +431,7 @@
         "dark"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -458,7 +462,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigil": {
@@ -468,6 +472,10 @@
       "sigils": [
         {
           "type": "guardian",
+          "rank": "Common"
+        },
+        {
+          "type": "fortress",
           "rank": "Common"
         }
       ]
@@ -490,7 +498,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -506,7 +514,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "trinketEnhancements": {
@@ -531,7 +539,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "trinketEnhancements": {
@@ -555,7 +563,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "trinketEnhancements": {
@@ -579,7 +587,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "trinketEnhancements": {
@@ -613,7 +621,7 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
@@ -637,7 +645,7 @@
         "dark"
       ],
       "petting": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "count": 2
       },
       "sigils": [],
