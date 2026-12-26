@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-01",
-      "level": 19,
+      "level": 20,
       "skills": {
         "fire": 2
       },
@@ -63,9 +63,13 @@
         {
           "type": "royal",
           "rank": "Common"
+        },
+        {
+          "type": "royal",
+          "rank": "Normal"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-26T04:29:59.125Z"
+  "updatedAt": "2026-12-26T04:31:16.959Z"
 }
