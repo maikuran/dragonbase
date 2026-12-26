@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-01",
-      "level": 13,
+      "level": 15,
       "skills": {},
       "skillElements": [
         "fire"
@@ -42,7 +42,7 @@
     },
     {
       "id": "dragon-62",
-      "level": 18,
+      "level": 20,
       "skills": {
         "dark": 1
       },
@@ -57,9 +57,13 @@
         {
           "type": "piercing",
           "rank": "Common"
+        },
+        {
+          "type": "royal",
+          "rank": "Hyper"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-26T08:47:04.093Z"
+  "updatedAt": "2026-12-26T08:48:56.989Z"
 }
