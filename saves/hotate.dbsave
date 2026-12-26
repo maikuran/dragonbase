@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 14,
-    "xp": 348,
-    "coins": 647,
+    "xp": 402,
+    "coins": 464,
     "gems": 7,
-    "food": 112,
+    "food": 12,
     "energy": 5,
     "energyAt": 1798108260777,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798254307337,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798254172324,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798260307337,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798260172324,
     "trophies": 475,
     "giftedLevels": [
       2,
@@ -145,10 +145,10 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798254348805,
-    "coinAt": 1798254303805,
-    "coinFraction": 0.6991603999996059,
-    "farmStored": 0.49528000000001293,
+    "farmAt": 1798267208379,
+    "coinAt": 1798267208379,
+    "coinFraction": 0.06461359999954652,
+    "farmStored": 57.64894222222223,
     "gemMine": 4,
     "tree": 1,
     "mineAt": 1798252321860
@@ -200,8 +200,8 @@
     ],
     "name": "うるるんほたて",
     "seasonSettled": false,
-    "trophies": 450,
-    "updatedAt": 1798254347184
+    "trophies": 475,
+    "updatedAt": 1798254357603
   },
   "quests": {
     "day": "2026-12-26",
@@ -317,7 +317,7 @@
     {
       "id": "dragon-61",
       "level": 15,
-      "xp": 331,
+      "xp": 791,
       "skills": [
         "ancient",
         "light"
@@ -465,7 +465,11 @@
         "dark"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-26",
+        "count": 2
+      }
     },
     {
       "id": "dragon-63",
@@ -485,7 +489,11 @@
         "light"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-26",
+        "count": 1
+      }
     },
     {
       "id": "dragon-08",
@@ -495,7 +503,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "stageTeam": [
