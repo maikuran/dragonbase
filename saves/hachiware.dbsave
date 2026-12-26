@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 24,
-    "xp": 2055,
-    "coins": 6,
+    "level": 26,
+    "xp": 919,
+    "coins": 7,
     "gems": 1,
-    "food": 3,
+    "food": 4,
     "energy": 5,
     "energyAt": 1798061964199,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798275022262,
+    "arenaEnergyAt": 1798285208797,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798275110301,
-    "trophies": 1303,
+    "expeditionEnergyAt": 1798285315175,
+    "trophies": 1428,
     "giftedLevels": [
       2,
       3,
@@ -35,7 +35,9 @@
       21,
       22,
       23,
-      24
+      24,
+      25,
+      26
     ]
   },
   "events": {
@@ -63,7 +65,7 @@
     }
   },
   "island": {
-    "habitat": 6,
+    "habitat": 7,
     "training": 4,
     "market": 4,
     "academy": 3,
@@ -96,30 +98,75 @@
         "level": 1
       }
     },
-    "farm": 8,
-    "farmAt": 1798275263839,
-    "coinAt": 1798275233838,
-    "coinFraction": 0.22118819999839978,
-    "farmStored": 0.3229333333333065,
+    "farm": 9,
+    "farmAt": 1798285510355,
+    "coinAt": 1798285510355,
+    "coinFraction": 0.8233025999983594,
+    "farmStored": 0.2603144444444265,
     "gemMine": 9,
     "tree": 2,
     "mineAt": 1798259291593
   },
   "inventory": {
-    "eggs": [
+    "eggs": [],
+    "potions": 1,
+    "trinkets": [
       {
-        "id": "dragon-16",
-        "level": 1,
-        "receivedAt": 1798095334846
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       },
       {
-        "id": "dragon-63",
-        "level": 1,
-        "receivedAt": 1798156259065
-      }
-    ],
-    "potions": 0,
-    "trinkets": [
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -201,9 +248,9 @@
     }
   },
   "progress": {
-    "wins": 110,
-    "battles": 117,
-    "stageUnlocked": 44,
+    "wins": 119,
+    "battles": 127,
+    "stageUnlocked": 48,
     "stageCleared": [
       1,
       2,
@@ -247,7 +294,11 @@
       40,
       41,
       42,
-      43
+      43,
+      44,
+      45,
+      46,
+      47
     ],
     "claimed": {}
   },
@@ -263,14 +314,14 @@
   },
   "arena": {
     "team": [
-      "dragon-02",
+      "dragon-01",
       "dragon-61",
       "dragon-70"
     ],
     "name": "Hachiware",
     "seasonSettled": false,
-    "trophies": 1303,
-    "updatedAt": 1798275082798
+    "trophies": 1403,
+    "updatedAt": 1798285280467
   },
   "quests": {
     "day": "2026-12-26",
@@ -325,8 +376,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 19,
-      "xp": 121,
+      "level": 20,
+      "xp": 17,
       "skills": [
         "fire"
       ],
@@ -651,8 +702,8 @@
     },
     {
       "id": "dragon-08",
-      "level": 1,
-      "xp": 0,
+      "level": 12,
+      "xp": 137,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -722,6 +773,26 @@
       },
       "sigils": [],
       "sigil": null
+    },
+    {
+      "id": "dragon-16",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-63",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
