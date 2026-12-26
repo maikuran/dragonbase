@@ -3,28 +3,16 @@
   "trophies": 1303,
   "team": [
     {
-      "id": "dragon-02",
-      "level": 14,
+      "id": "dragon-01",
+      "level": 19,
       "skills": {
-        "water": 1
+        "fire": 1
       },
       "skillElements": [
-        "water"
+        "fire"
       ],
-      "sigil": {
-        "type": "vitality",
-        "rank": "Hyper"
-      },
-      "sigils": [
-        {
-          "type": "vitality",
-          "rank": "Hyper"
-        },
-        {
-          "type": "fortune",
-          "rank": "Common"
-        }
-      ]
+      "sigil": null,
+      "sigils": []
     },
     {
       "id": "dragon-61",
@@ -81,5 +69,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-26T08:51:19.527Z"
+  "updatedAt": "2026-12-26T08:54:56.003Z"
 }
