@@ -2,9 +2,9 @@
   "player": {
     "level": 7,
     "xp": 578,
-    "coins": 93,
+    "coins": 99,
     "gems": 12,
-    "food": 3,
+    "food": 100,
     "energy": 5,
     "energyAt": 1798259582355,
     "arenaEnergy": 0,
