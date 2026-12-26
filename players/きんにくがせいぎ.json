@@ -52,7 +52,7 @@
     },
     {
       "id": "dragon-06",
-      "level": 9,
+      "level": 10,
       "skills": {},
       "skillElements": [
         "dark"
@@ -61,5 +61,5 @@
       "sigils": []
     }
   ],
-  "updatedAt": "2026-12-26T22:34:07.723Z"
+  "updatedAt": "2026-12-26T22:36:55.302Z"
 }
