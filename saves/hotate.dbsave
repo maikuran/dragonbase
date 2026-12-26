@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 13,
-    "xp": 1288,
-    "coins": 45,
+    "level": 14,
+    "xp": 348,
+    "coins": 647,
     "gems": 7,
-    "food": 12,
+    "food": 112,
     "energy": 5,
     "energyAt": 1798108260777,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798253856734,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798254307337,
     "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798254172324,
-    "trophies": 350,
+    "trophies": 475,
     "giftedLevels": [
       2,
       3,
@@ -24,13 +24,18 @@
       10,
       11,
       12,
-      13
+      13,
+      14
     ]
   },
   "inventory": {
     "eggs": [],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -140,17 +145,17 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798254288795,
-    "coinAt": 1798254242377,
-    "coinFraction": 0.9361767999996062,
-    "farmStored": 0.22856888888890184,
+    "farmAt": 1798254348805,
+    "coinAt": 1798254303805,
+    "coinFraction": 0.6991603999996059,
+    "farmStored": 0.49528000000001293,
     "gemMine": 4,
     "tree": 1,
     "mineAt": 1798252321860
   },
   "progress": {
-    "wins": 38,
-    "battles": 38,
+    "wins": 43,
+    "battles": 43,
     "stageUnlocked": 22,
     "stageCleared": [
       1,
@@ -195,8 +200,8 @@
     ],
     "name": "うるるんほたて",
     "seasonSettled": false,
-    "trophies": 350,
-    "updatedAt": 1798254143067
+    "trophies": 450,
+    "updatedAt": 1798254347184
   },
   "quests": {
     "day": "2026-12-26",
@@ -252,7 +257,7 @@
     {
       "id": "dragon-01",
       "level": 12,
-      "xp": 402,
+      "xp": 602,
       "skills": [
         "fire"
       ],
@@ -312,7 +317,7 @@
     {
       "id": "dragon-61",
       "level": 15,
-      "xp": 131,
+      "xp": 331,
       "skills": [
         "ancient",
         "light"
@@ -356,7 +361,7 @@
     {
       "id": "dragon-70",
       "level": 15,
-      "xp": 206,
+      "xp": 406,
       "skills": [
         "ancient"
       ],
@@ -481,6 +486,16 @@
       ],
       "sigils": [],
       "sigil": null
+    },
+    {
+      "id": "dragon-08",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
