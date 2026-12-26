@@ -1,10 +1,10 @@
 {
   "player": {
     "level": 17,
-    "xp": 478,
-    "coins": 1081,
-    "gems": 16,
-    "food": 11,
+    "xp": 516,
+    "coins": 7,
+    "gems": 1,
+    "food": 5,
     "energy": 5,
     "energyAt": 1798084281751,
     "arenaEnergy": 5,
@@ -250,16 +250,16 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 0,
+    "sigilTrinkets": 2,
     "sigils": {
-      "Common": 1,
+      "Common": 2,
       "Normal": 2,
-      "Hyper": 0,
+      "Hyper": 1,
       "Super": 0,
       "Extreme": 0
     },
     "sigilTypes": {
-      "royal": 0,
+      "royal": 1,
       "guardian": 0,
       "vitality": 0,
       "swift": 0,
@@ -267,7 +267,7 @@
       "berserk": 0,
       "fortune": 1,
       "recovery": 0,
-      "piercing": 1,
+      "piercing": 2,
       "resonance": 0,
       "fortress": 0,
       "vampire": 0
@@ -297,7 +297,7 @@
     "habitat": 7,
     "training": 6,
     "market": 4,
-    "academy": 2,
+    "academy": 3,
     "temples": {
       "ice": {
         "level": 1
@@ -313,10 +313,10 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798274641121,
-    "coinAt": 1798274641121,
-    "coinFraction": 0.20935169999847858,
-    "farmStored": 94.52829555555556,
+    "farmAt": 1798274701233,
+    "coinAt": 1798274701233,
+    "coinFraction": 0.4734332999984776,
+    "farmStored": 0.8288555555555701,
     "gemMine": 5,
     "tree": 1,
     "mineAt": 1798257121681
@@ -396,7 +396,7 @@
         "id": "feed",
         "name": "ドラゴンにえさをあげる 4かい",
         "goal": 4,
-        "progress": 0,
+        "progress": 4,
         "reward": 44,
         "rewardType": "food",
         "claimed": false
@@ -434,7 +434,7 @@
     {
       "id": "dragon-01",
       "level": 13,
-      "xp": 316,
+      "xp": 386,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -528,7 +528,7 @@
     {
       "id": "dragon-62",
       "level": 17,
-      "xp": 673,
+      "xp": 923,
       "skills": [
         "dark"
       ],
