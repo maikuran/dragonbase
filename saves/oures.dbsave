@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 19,
-    "xp": 407,
-    "coins": 13125,
+    "xp": 443,
+    "coins": 32,
     "gems": 12,
     "food": 8,
     "energy": 0,
     "energyAt": 1797981647285,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798257248050,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798257572267,
+    "arenaEnergy": 1,
+    "arenaEnergyAt": 1798258448050,
+    "expeditionEnergy": 1,
+    "expeditionEnergyAt": 1798258772267,
     "trophies": 1001,
     "giftedLevels": [
       2,
@@ -57,7 +57,7 @@
   },
   "island": {
     "habitat": 5,
-    "training": 3,
+    "training": 4,
     "market": 2,
     "academy": 3,
     "temples": {
@@ -71,11 +71,11 @@
         "level": 1
       }
     },
-    "farm": 3,
-    "farmAt": 1798257720275,
-    "coinAt": 1798257690274,
-    "coinFraction": 0.48927329999888514,
-    "farmStored": 120,
+    "farm": 11,
+    "farmAt": 1798259370612,
+    "coinAt": 1798259325587,
+    "coinFraction": 0.8265444999988762,
+    "farmStored": 0.14848055555555556,
     "gemMine": 5,
     "tree": 1,
     "mineAt": 1798241912488
@@ -334,7 +334,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる 2かい",
         "goal": 2,
-        "progress": 0,
+        "progress": 1,
         "reward": 51,
         "rewardType": "food",
         "claimed": false
@@ -372,7 +372,7 @@
     {
       "id": "dragon-01",
       "level": 19,
-      "xp": 589,
+      "xp": 889,
       "skills": [
         "fire"
       ],
