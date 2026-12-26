@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 16,
-    "xp": 356,
-    "coins": 3,
-    "gems": 7,
-    "food": 7,
+    "xp": 374,
+    "coins": 495,
+    "gems": 11,
+    "food": 12,
     "energy": 5,
     "energyAt": 1798108260777,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798273597378,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798273812574,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798285597378,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798285812574,
     "trophies": 600,
     "giftedLevels": [
       2,
@@ -159,13 +159,13 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798273867135,
-    "coinAt": 1798273852140,
-    "coinFraction": 0.597927399999509,
-    "farmStored": 2.251744444444447,
+    "farmAt": 1798286614077,
+    "coinAt": 1798286599016,
+    "coinFraction": 0.627340999999376,
+    "farmStored": 0.9864544444444578,
     "gemMine": 4,
     "tree": 1,
-    "mineAt": 1798252321860
+    "mineAt": 1798281121860
   },
   "progress": {
     "wins": 53,
@@ -220,7 +220,7 @@
     "name": "うるるんほたて",
     "seasonSettled": false,
     "trophies": 600,
-    "updatedAt": 1798273799735
+    "updatedAt": 1798273890605
   },
   "quests": {
     "day": "2026-12-26",
@@ -336,7 +336,7 @@
     {
       "id": "dragon-61",
       "level": 18,
-      "xp": 649,
+      "xp": 799,
       "skills": [
         "ancient",
         "light"
@@ -548,7 +548,17 @@
       "petting": {
         "date": "2026-12-26",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-13",
@@ -562,7 +572,17 @@
       "petting": {
         "date": "2026-12-26",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "stageTeam": [
