@@ -14,7 +14,17 @@
       "sigil": {
         "type": "royal",
         "rank": "Hyper"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Hyper"
+        },
+        {
+          "type": "fortress",
+          "rank": "Common"
+        }
+      ]
     },
     {
       "id": "dragon-61",
@@ -31,7 +41,17 @@
       "sigil": {
         "type": "royal",
         "rank": "Hyper"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Hyper"
+        },
+        {
+          "type": "royal",
+          "rank": "Hyper"
+        }
+      ]
     },
     {
       "id": "dragon-70",
@@ -47,8 +67,18 @@
       "sigil": {
         "type": "royal",
         "rank": "Hyper"
-      }
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Hyper"
+        },
+        {
+          "type": "berserk",
+          "rank": "Hyper"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-24T23:44:28.178Z"
+  "updatedAt": "2026-12-26T00:03:44.961Z"
 }
