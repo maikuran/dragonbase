@@ -4,17 +4,17 @@
   "format": "DBSAVE",
   "player": {
     "level": 33,
-    "xp": 1761,
-    "coins": 379,
+    "xp": 1833,
+    "coins": 556,
     "gems": 12,
-    "food": 4,
+    "food": 24,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798318933068,
-    "expeditionEnergy": 3,
-    "expeditionEnergyAt": 1798318995884,
-    "trophies": 2075,
+    "arenaEnergyAt": 1798320133068,
+    "expeditionEnergy": 4,
+    "expeditionEnergyAt": 1798320195884,
+    "trophies": 2100,
     "giftedLevels": [
       2,
       3,
@@ -325,7 +325,7 @@
     {
       "id": "dragon-61",
       "level": 22,
-      "xp": 578,
+      "xp": 618,
       "skills": [
         "ancient",
         "light",
@@ -656,6 +656,14 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
     "sigilTrinkets": 26,
@@ -713,18 +721,18 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798319854913,
-    "coinAt": 1798319839843,
-    "coinFraction": 0.23122350000040015,
-    "farmStored": 4.9899277777777975,
+    "farmAt": 1798320973685,
+    "coinAt": 1798320943516,
+    "coinFraction": 0.4883335000003939,
+    "farmStored": 9.962247777777796,
     "gemMine": 12,
     "tree": 2,
     "treeAt": 1798319356205,
     "mineAt": 1798294156205
   },
   "progress": {
-    "wins": 165,
-    "battles": 168,
+    "wins": 166,
+    "battles": 169,
     "stageUnlocked": 62,
     "stageCleared": [
       1,
@@ -799,8 +807,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 2050,
-    "updatedAt": 1798318976496
+    "trophies": 2075,
+    "updatedAt": 1798320965438
   },
   "quests": {
     "day": "2026-12-27",
