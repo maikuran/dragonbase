@@ -1,16 +1,16 @@
 {
   "player": {
     "level": 17,
-    "xp": 261,
-    "coins": 55,
-    "gems": 4,
-    "food": 8,
+    "xp": 357,
+    "coins": 123,
+    "gems": 13,
+    "food": 18,
     "energy": 5,
     "energyAt": 1798084917060,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798242662966,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798242546967,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798266662966,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798266546967,
     "trophies": 665,
     "giftedLevels": [
       2,
@@ -87,7 +87,7 @@
     "habitat": 6,
     "training": 4,
     "market": 3,
-    "academy": 3,
+    "academy": 4,
     "temples": {
       "ice": {
         "level": 1
@@ -100,13 +100,13 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798242753421,
-    "coinAt": 1798242753421,
-    "coinFraction": 0.4275859999984952,
-    "farmStored": 0.5161022222222221,
+    "farmAt": 1798266947134,
+    "coinAt": 1798266932070,
+    "coinFraction": 0.3456571999981861,
+    "farmStored": 0.043715555555560656,
     "gemMine": 6,
     "tree": 1,
-    "mineAt": 1798228970277
+    "mineAt": 1798257770277
   },
   "progress": {
     "wins": 63,
@@ -173,7 +173,7 @@
         "progress": 1,
         "reward": 52,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "battle",
@@ -182,7 +182,7 @@
         "progress": 6,
         "reward": 289,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "feed",
@@ -191,7 +191,7 @@
         "progress": 4,
         "reward": 57,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "farm",
@@ -200,7 +200,7 @@
         "progress": 1,
         "reward": 73,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
@@ -209,7 +209,7 @@
         "progress": 1,
         "reward": 3,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
@@ -284,7 +284,7 @@
         "ice"
       ],
       "skillLevels": {
-        "ancient": 1,
+        "ancient": 3,
         "light": 1,
         "ice": 1
       },
@@ -322,8 +322,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 16,
-      "xp": 140,
+      "level": 17,
+      "xp": 8,
       "skills": [
         "fire"
       ],
@@ -566,7 +566,17 @@
       "petting": {
         "date": "2026-12-26",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-16",
@@ -576,7 +586,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "stageTeam": [
@@ -587,12 +607,6 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ancient",
-    "level": 3,
-    "end": 1798246233110,
-    "cost": 1316
-  },
+  "academyJob": null,
   "breedingJob": null
 }
