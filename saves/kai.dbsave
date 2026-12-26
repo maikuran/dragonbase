@@ -1,16 +1,16 @@
 {
   "player": {
-    "level": 9,
-    "xp": 803,
-    "coins": 483,
+    "level": 11,
+    "xp": 705,
+    "coins": 15,
     "gems": 7,
-    "food": 96,
+    "food": 14,
     "energy": 5,
     "energyAt": 1798108721082,
     "arenaEnergy": 0,
     "arenaEnergyAt": 1798242984031,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798242111676,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798243135405,
     "trophies": 251,
     "giftedLevels": [
       2,
@@ -20,7 +20,9 @@
       6,
       7,
       8,
-      9
+      9,
+      10,
+      11
     ]
   },
   "inventory": {
@@ -33,6 +35,38 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -135,18 +169,18 @@
       }
     },
     "farm": 4,
-    "farmAt": 1798243105236,
-    "coinAt": 1798243105236,
-    "coinFraction": 0.5075353999996555,
-    "farmStored": 0.3255333333333333,
-    "gemMine": 3,
+    "farmAt": 1798243205125,
+    "coinAt": 1798243180210,
+    "coinFraction": 0.606807399999655,
+    "farmStored": 0.6584966666666665,
+    "gemMine": 5,
     "tree": 3,
     "mineAt": 1798223963239
   },
   "progress": {
-    "wins": 25,
-    "battles": 28,
-    "stageUnlocked": 14,
+    "wins": 30,
+    "battles": 33,
+    "stageUnlocked": 18,
     "stageCleared": [
       1,
       2,
@@ -160,7 +194,11 @@
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15,
+      16,
+      17
     ],
     "claimed": {}
   },
@@ -169,7 +207,7 @@
     "sfx": true,
     "bgmVolume": 35,
     "sfxVolume": 65,
-    "uiZoom": 85,
+    "uiZoom": 70,
     "savePath": "saves/Dragon_Battle_v1.1.dbsave",
     "githubPath": "saves/kai.dbsave",
     "githubBranch": "main"
@@ -219,7 +257,7 @@
         "id": "stage",
         "name": "ステージをクリア 1かい",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 429,
         "rewardType": "coins",
         "claimed": false
@@ -266,8 +304,8 @@
     },
     {
       "id": "dragon-02",
-      "level": 7,
-      "xp": 252,
+      "level": 8,
+      "xp": 330,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -290,8 +328,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 13,
-      "xp": 42,
+      "level": 15,
+      "xp": 119,
       "skills": [
         "ancient",
         "light",
@@ -332,8 +370,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 11,
-      "xp": 394,
+      "level": 12,
+      "xp": 229,
       "skills": [
         "fire"
       ],
