@@ -4,15 +4,15 @@
   "format": "DBSAVE",
   "player": {
     "level": 33,
-    "xp": 1519,
-    "coins": 1750,
+    "xp": 1665,
+    "coins": 54,
     "gems": 6,
-    "food": 403,
+    "food": 13,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
     "arenaEnergyAt": 1798318933068,
-    "expeditionEnergy": 4,
+    "expeditionEnergy": 3,
     "expeditionEnergyAt": 1798318995884,
     "trophies": 2075,
     "giftedLevels": [
@@ -324,8 +324,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 20,
-      "xp": 1237,
+      "level": 21,
+      "xp": 1094,
       "skills": [
         "ancient",
         "light",
@@ -713,10 +713,10 @@
       }
     },
     "farm": 6,
-    "farmAt": 1798319130399,
-    "coinAt": 1798319115389,
-    "coinFraction": 0.5404393000003997,
-    "farmStored": 1.769865555555575,
+    "farmAt": 1798319190399,
+    "coinAt": 1798319175399,
+    "coinFraction": 0.7351383000003997,
+    "farmStored": 2.0365322222222417,
     "gemMine": 12,
     "tree": 2,
     "treeAt": 1798308556205,
@@ -724,7 +724,7 @@
   },
   "progress": {
     "wins": 165,
-    "battles": 167,
+    "battles": 168,
     "stageUnlocked": 62,
     "stageCleared": [
       1,
@@ -845,7 +845,7 @@
         "id": "feed",
         "name": "ドラゴンにえさをあげる 5かい",
         "goal": 5,
-        "progress": 0,
+        "progress": 5,
         "reward": 52,
         "rewardType": "food",
         "claimed": false
