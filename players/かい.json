@@ -35,7 +35,31 @@
           "rank": "Common"
         }
       ]
+    },
+    {
+      "id": "dragon-65",
+      "level": 20,
+      "skills": {
+        "fire": 2
+      },
+      "skillElements": [
+        "fire"
+      ],
+      "sigil": {
+        "type": "recovery",
+        "rank": "Common"
+      },
+      "sigils": [
+        {
+          "type": "recovery",
+          "rank": "Common"
+        },
+        {
+          "type": "elemental",
+          "rank": "Common"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-26T22:31:41.942Z"
+  "updatedAt": "2026-12-27T03:04:39.744Z"
 }
