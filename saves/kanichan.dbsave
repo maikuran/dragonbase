@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 27,
-    "xp": 1411,
-    "coins": 92,
-    "gems": 2,
-    "food": 6,
+    "level": 29,
+    "xp": 103,
+    "coins": 633,
+    "gems": 11,
+    "food": 4,
     "energy": 5,
     "energyAt": 1798105430978,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798365856766,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798364796039,
-    "trophies": 1963,
+    "arenaEnergyAt": 1798411356892,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798411446544,
+    "trophies": 2088,
     "giftedLevels": [
       2,
       3,
@@ -38,7 +38,9 @@
       24,
       25,
       26,
-      27
+      27,
+      28,
+      29
     ]
   },
   "events": {
@@ -88,14 +90,14 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798365899745,
-    "coinAt": 1798365899745,
-    "coinFraction": 0.679336499996138,
-    "farmStored": 0.44488777777780064,
-    "gemMine": 11,
-    "tree": 1,
-    "mineAt": 1798348177996,
-    "treeAt": 1798358981401
+    "farmAt": 1798411591865,
+    "coinAt": 1798411546862,
+    "coinFraction": 0.7968655999958223,
+    "farmStored": 1.386785,
+    "gemMine": 12,
+    "tree": 2,
+    "mineAt": 1798405777996,
+    "treeAt": 1798402181401
   },
   "inventory": {
     "eggs": [
@@ -107,102 +109,6 @@
     ],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -268,9 +174,9 @@
     }
   },
   "progress": {
-    "wins": 136,
-    "battles": 141,
-    "stageUnlocked": 53,
+    "wins": 145,
+    "battles": 151,
+    "stageUnlocked": 57,
     "stageCleared": [
       1,
       2,
@@ -323,7 +229,11 @@
       49,
       50,
       51,
-      52
+      52,
+      53,
+      54,
+      55,
+      56
     ],
     "claimed": {}
   },
@@ -345,55 +255,55 @@
     ],
     "name": "かにちゃんさま",
     "seasonSettled": false,
-    "trophies": 1938,
-    "updatedAt": 1798365874655
+    "trophies": 2063,
+    "updatedAt": 1798411409809
   },
   "quests": {
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "items": [
+      {
+        "id": "arena",
+        "name": "アリーナでかつ 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 7,
+        "rewardType": "gems",
+        "claimed": true
+      },
+      {
+        "id": "battle",
+        "name": "バトルにかつ 6かい",
+        "goal": 6,
+        "progress": 6,
+        "reward": 357,
+        "rewardType": "coins",
+        "claimed": false
+      },
+      {
+        "id": "pet",
+        "name": "ドラゴンをなでる 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 62,
+        "rewardType": "food",
+        "claimed": true
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 5かい",
+        "goal": 5,
+        "progress": 5,
+        "reward": 65,
+        "rewardType": "food",
+        "claimed": true
+      },
       {
         "id": "farm",
         "name": "のうじょうからえさをうけとる 1かい",
         "goal": 1,
         "progress": 1,
-        "reward": 26,
+        "reward": 57,
         "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "pet",
-        "name": "ドラゴンをなでる 4かい",
-        "goal": 4,
-        "progress": 4,
-        "reward": 40,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "stage",
-        "name": "ステージをクリア 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 489,
-        "rewardType": "coins",
-        "claimed": true
-      },
-      {
-        "id": "feed",
-        "name": "ドラゴンにえさをあげる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 42,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "battle",
-        "name": "バトルにかつ 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 233,
-        "rewardType": "coins",
         "claimed": true
       }
     ]
@@ -417,7 +327,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [],
@@ -445,7 +355,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [
@@ -474,7 +384,7 @@
       ],
       "skillLevels": {
         "ancient": 4,
-        "light": 3,
+        "light": 4,
         "ice": 1
       },
       "masteries": {},
@@ -485,8 +395,8 @@
         "rank": "Normal"
       },
       "trinketEnhancements": {
-        "hp": 8,
-        "attack": 3,
+        "hp": 13,
+        "attack": 4,
         "defense": 1
       },
       "elements": [
@@ -495,7 +405,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [
@@ -535,7 +445,7 @@
         "earth"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [
@@ -559,7 +469,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "trinketEnhancements": {
@@ -587,7 +497,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "trinketEnhancements": {
@@ -611,7 +521,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "trinketEnhancements": {
@@ -635,7 +545,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "trinketEnhancements": {
@@ -651,15 +561,15 @@
     },
     {
       "id": "dragon-08",
-      "level": 16,
-      "xp": 372,
+      "level": 19,
+      "xp": 541,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "trinketEnhancements": {
@@ -683,7 +593,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "trinketEnhancements": {
@@ -715,7 +625,7 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [],
@@ -739,7 +649,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [],
@@ -755,7 +665,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "trinketEnhancements": {
@@ -787,7 +697,7 @@
         "ice"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [],
@@ -811,7 +721,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [],
@@ -835,7 +745,7 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       },
       "sigils": [],
@@ -885,7 +795,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       }
     },
@@ -909,7 +819,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       }
     },
@@ -933,7 +843,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-27",
+        "date": "2026-12-28",
         "count": 2
       }
     }
@@ -948,9 +858,9 @@
   "format": "DBSAVE",
   "academyJob": {
     "dragon": "dragon-61",
-    "element": "light",
-    "level": 4,
-    "end": 1798369583699,
-    "cost": 1794
+    "element": "ancient",
+    "level": 5,
+    "end": 1798433041339,
+    "cost": 3656
   }
 }
