@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 27,
-    "xp": 1009,
-    "coins": 9,
+    "xp": 1411,
+    "coins": 92,
     "gems": 2,
-    "food": 7,
+    "food": 6,
     "energy": 5,
     "energyAt": 1798105430978,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798358722426,
-    "expeditionEnergy": 4,
-    "expeditionEnergyAt": 1798358796039,
-    "trophies": 1838,
+    "arenaEnergyAt": 1798365856766,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798364796039,
+    "trophies": 1963,
     "giftedLevels": [
       2,
       3,
@@ -82,17 +82,20 @@
       },
       "water": {
         "level": 1
+      },
+      "light": {
+        "level": 1
       }
     },
     "farm": 7,
-    "farmAt": 1798358923455,
-    "coinAt": 1798358923455,
-    "coinFraction": 0.9200684999961988,
-    "farmStored": 1.5634377777777946,
+    "farmAt": 1798365899745,
+    "coinAt": 1798365899745,
+    "coinFraction": 0.679336499996138,
+    "farmStored": 0.44488777777780064,
     "gemMine": 11,
     "tree": 1,
     "mineAt": 1798348177996,
-    "treeAt": 1798348181401
+    "treeAt": 1798358981401
   },
   "inventory": {
     "eggs": [
@@ -104,6 +107,10 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -261,8 +268,8 @@
     }
   },
   "progress": {
-    "wins": 131,
-    "battles": 136,
+    "wins": 136,
+    "battles": 141,
     "stageUnlocked": 53,
     "stageCleared": [
       1,
@@ -338,8 +345,8 @@
     ],
     "name": "かにちゃんさま",
     "seasonSettled": false,
-    "trophies": 1813,
-    "updatedAt": 1798358761195
+    "trophies": 1938,
+    "updatedAt": 1798365874655
   },
   "quests": {
     "day": "2026-12-27",
@@ -645,7 +652,7 @@
     {
       "id": "dragon-08",
       "level": 16,
-      "xp": 22,
+      "xp": 372,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
