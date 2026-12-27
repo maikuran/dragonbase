@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 27,
-    "xp": 559,
-    "coins": 1277,
-    "gems": 17,
-    "food": 11,
+    "xp": 1009,
+    "coins": 9,
+    "gems": 2,
+    "food": 7,
     "energy": 5,
     "energyAt": 1798105430978,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798357267019,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798357364246,
-    "trophies": 1713,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798358722426,
+    "expeditionEnergy": 4,
+    "expeditionEnergyAt": 1798358796039,
+    "trophies": 1838,
     "giftedLevels": [
       2,
       3,
@@ -85,10 +85,10 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798358683452,
-    "coinAt": 1798358668398,
-    "coinFraction": 0.2761301999962029,
-    "farmStored": 196.3634227777778,
+    "farmAt": 1798358923455,
+    "coinAt": 1798358923455,
+    "coinFraction": 0.9200684999961988,
+    "farmStored": 1.5634377777777946,
     "gemMine": 11,
     "tree": 1,
     "mineAt": 1798348177996,
@@ -195,12 +195,52 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 4,
+    "sigilTrinkets": 2,
     "sigils": {
-      "Common": 4,
-      "Normal": 1,
+      "Common": 5,
+      "Normal": 0,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
@@ -209,10 +249,10 @@
       "royal": 0,
       "guardian": 1,
       "vitality": 0,
-      "swift": 0,
+      "swift": 2,
       "elemental": 0,
       "berserk": 0,
-      "fortune": 2,
+      "fortune": 0,
       "recovery": 0,
       "piercing": 1,
       "resonance": 0,
@@ -221,8 +261,8 @@
     }
   },
   "progress": {
-    "wins": 126,
-    "battles": 130,
+    "wins": 131,
+    "battles": 136,
     "stageUnlocked": 53,
     "stageCleared": [
       1,
@@ -298,8 +338,8 @@
     ],
     "name": "かにちゃんさま",
     "seasonSettled": false,
-    "trophies": 1688,
-    "updatedAt": 1798340555291
+    "trophies": 1813,
+    "updatedAt": 1798358761195
   },
   "quests": {
     "day": "2026-12-27",
@@ -329,7 +369,7 @@
         "progress": 1,
         "reward": 489,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "feed",
@@ -401,8 +441,20 @@
         "date": "2026-12-27",
         "count": 2
       },
-      "sigils": [],
-      "sigil": null
+      "sigils": [
+        {
+          "type": "fortune",
+          "rank": "Common"
+        },
+        {
+          "type": "fortress",
+          "rank": "Common"
+        }
+      ],
+      "sigil": {
+        "type": "fortune",
+        "rank": "Common"
+      }
     },
     {
       "id": "dragon-61",
@@ -464,8 +516,8 @@
       "trinkets": [],
       "owned": true,
       "sigil": {
-        "type": "fortress",
-        "rank": "Common"
+        "type": "royal",
+        "rank": "Normal"
       },
       "trinketEnhancements": {
         "hp": 7,
@@ -481,12 +533,12 @@
       },
       "sigils": [
         {
-          "type": "fortress",
-          "rank": "Common"
+          "type": "royal",
+          "rank": "Normal"
         },
         {
-          "type": "swift",
-          "rank": "Common"
+          "type": "fortune",
+          "rank": "Normal"
         }
       ]
     },
@@ -592,8 +644,8 @@
     },
     {
       "id": "dragon-08",
-      "level": 15,
-      "xp": 137,
+      "level": 16,
+      "xp": 22,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -887,5 +939,11 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": null
+  "academyJob": {
+    "dragon": "dragon-61",
+    "element": "light",
+    "level": 4,
+    "end": 1798369583699,
+    "cost": 1794
+  }
 }
