@@ -4,16 +4,16 @@
   "format": "DBSAVE",
   "player": {
     "level": 33,
-    "xp": 2193,
-    "coins": 1523,
+    "xp": 2217,
+    "coins": 898,
     "gems": 4,
-    "food": 162,
+    "food": 227,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798327514738,
-    "expeditionEnergy": 4,
-    "expeditionEnergyAt": 1798327630370,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798339514738,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798339630370,
     "trophies": 2225,
     "giftedLevels": [
       2,
@@ -54,7 +54,7 @@
     {
       "id": "dragon-01",
       "level": 11,
-      "xp": 199,
+      "xp": 409,
       "skills": [
         "fire"
       ],
@@ -617,7 +617,11 @@
         "light"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
     }
   ],
   "inventory": {
@@ -738,16 +742,19 @@
       },
       "thunder": {
         "level": 1
+      },
+      "dark": {
+        "level": 1
       }
     },
     "farm": 6,
-    "farmAt": 1798327646192,
-    "coinAt": 1798327616195,
-    "coinFraction": 0.5758635000004455,
-    "farmStored": 1.617834444444464,
+    "farmAt": 1798340079298,
+    "coinAt": 1798340059462,
+    "coinFraction": 0.6045535000004065,
+    "farmStored": 0.8760833333333551,
     "gemMine": 12,
     "tree": 3,
-    "treeAt": 1798319356205,
+    "treeAt": 1798330156205,
     "mineAt": 1798322956205
   },
   "progress": {
