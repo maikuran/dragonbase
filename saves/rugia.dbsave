@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 21,
-    "xp": 349,
-    "coins": 2810,
+    "xp": 709,
+    "coins": 3314,
     "gems": 3,
-    "food": 6,
+    "food": 106,
     "energy": 5,
     "energyAt": 1798084281751,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798341111914,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798341668508,
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1798341230008,
-    "trophies": 976,
+    "trophies": 1101,
     "giftedLevels": [
       2,
       3,
@@ -39,6 +39,18 @@
     "eggs": [],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -115,17 +127,17 @@
       }
     },
     "farm": 9,
-    "farmAt": 1798341651494,
-    "coinAt": 1798341606335,
-    "coinFraction": 0.752952899997581,
+    "farmAt": 1798341711495,
+    "coinAt": 1798341666533,
+    "coinFraction": 0.6297040999975803,
     "farmStored": 264,
     "gemMine": 5,
     "tree": 1,
     "mineAt": 1798314721681
   },
   "progress": {
-    "wins": 82,
-    "battles": 85,
+    "wins": 87,
+    "battles": 90,
     "stageUnlocked": 41,
     "stageCleared": [
       1,
@@ -189,8 +201,8 @@
     ],
     "name": "Rugia",
     "seasonSettled": false,
-    "trophies": 951,
-    "updatedAt": 1798284786909
+    "trophies": 1076,
+    "updatedAt": 1798341697287
   },
   "quests": {
     "day": "2026-12-27",
@@ -208,7 +220,7 @@
         "id": "arena",
         "name": "アリーナでかつ 2かい",
         "goal": 2,
-        "progress": 0,
+        "progress": 2,
         "reward": 8,
         "rewardType": "gems",
         "claimed": false
@@ -235,7 +247,7 @@
         "id": "battle",
         "name": "バトルにかつ 2かい",
         "goal": 2,
-        "progress": 0,
+        "progress": 2,
         "reward": 246,
         "rewardType": "coins",
         "claimed": false
@@ -246,7 +258,7 @@
     {
       "id": "dragon-01",
       "level": 18,
-      "xp": 718,
+      "xp": 918,
       "skills": [
         "fire"
       ],
@@ -356,7 +368,7 @@
     {
       "id": "dragon-62",
       "level": 20,
-      "xp": 994,
+      "xp": 1194,
       "skills": [
         "dark"
       ],
