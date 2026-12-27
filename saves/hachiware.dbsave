@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 26,
-    "xp": 1417,
-    "coins": 76,
-    "gems": 10,
-    "food": 1,
+    "xp": 2411,
+    "coins": 0,
+    "gems": 4,
+    "food": 19,
     "energy": 5,
     "energyAt": 1798061964199,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798320251786,
-    "expeditionEnergy": 4,
-    "expeditionEnergyAt": 1798320163985,
-    "trophies": 1553,
+    "arenaEnergyAt": 1798354435259,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798354429885,
+    "trophies": 1803,
     "giftedLevels": [
       2,
       3,
@@ -65,7 +65,7 @@
     }
   },
   "island": {
-    "habitat": 7,
+    "habitat": 8,
     "training": 4,
     "market": 4,
     "academy": 4,
@@ -102,18 +102,34 @@
       }
     },
     "farm": 9,
-    "farmAt": 1798320443638,
-    "coinAt": 1798320443638,
-    "coinFraction": 0.9136863999984257,
-    "farmStored": 0.7414883333332725,
+    "farmAt": 1798354510526,
+    "coinAt": 1798354480460,
+    "coinFraction": 0.9231389999982111,
+    "farmStored": 0.9280261111111117,
     "gemMine": 9,
     "tree": 2,
-    "mineAt": 1798316891593
+    "mineAt": 1798345691593
   },
   "inventory": {
     "eggs": [],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -155,8 +171,8 @@
     }
   },
   "progress": {
-    "wins": 124,
-    "battles": 133,
+    "wins": 134,
+    "battles": 144,
     "stageUnlocked": 48,
     "stageCleared": [
       1,
@@ -227,8 +243,8 @@
     ],
     "name": "Hachiware",
     "seasonSettled": false,
-    "trophies": 1528,
-    "updatedAt": 1798320311717
+    "trophies": 1778,
+    "updatedAt": 1798354483326
   },
   "quests": {
     "day": "2026-12-27",
@@ -284,7 +300,7 @@
     {
       "id": "dragon-01",
       "level": 20,
-      "xp": 427,
+      "xp": 827,
       "skills": [
         "fire"
       ],
@@ -433,8 +449,8 @@
     },
     {
       "id": "dragon-05",
-      "level": 1,
-      "xp": 0,
+      "level": 10,
+      "xp": 49,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
