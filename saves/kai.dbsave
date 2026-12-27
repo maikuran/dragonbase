@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 22,
-    "xp": 2031,
-    "coins": 5,
+    "level": 23,
+    "xp": 1988,
+    "coins": 16,
     "gems": 5,
-    "food": 5,
+    "food": 10,
     "energy": 5,
     "energyAt": 1798108721082,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798340699881,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798340822436,
-    "trophies": 877,
+    "arenaEnergyAt": 1798354826091,
+    "expeditionEnergy": 3,
+    "expeditionEnergyAt": 1798354866013,
+    "trophies": 1002,
     "giftedLevels": [
       2,
       3,
@@ -33,16 +33,30 @@
       19,
       20,
       21,
-      22
+      22,
+      23
     ]
   },
   "inventory": {
     "eggs": [],
     "potions": 0,
-    "trinkets": [],
-    "sigilTrinkets": 8,
+    "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      }
+    ],
+    "sigilTrinkets": 9,
     "sigils": {
-      "Common": 3,
+      "Common": 1,
       "Normal": 0,
       "Hyper": 0,
       "Super": 0,
@@ -57,9 +71,9 @@
       "berserk": 0,
       "fortune": 0,
       "recovery": 0,
-      "piercing": 1,
+      "piercing": 0,
       "resonance": 0,
-      "fortress": 1,
+      "fortress": 0,
       "vampire": 0
     }
   },
@@ -100,21 +114,24 @@
       },
       "wind": {
         "level": 1
+      },
+      "metal": {
+        "level": 1
       }
     },
-    "farm": 6,
-    "farmAt": 1798341055971,
-    "coinAt": 1798341040974,
-    "coinFraction": 0.8945218999985713,
-    "farmStored": 0.9466399999999959,
+    "farm": 7,
+    "farmAt": 1798355025004,
+    "coinAt": 1798354980061,
+    "coinFraction": 0.3032802999983826,
+    "farmStored": 1.062317222222226,
     "gemMine": 7,
     "tree": 3,
     "mineAt": 1798339163239
   },
   "progress": {
-    "wins": 84,
-    "battles": 89,
-    "stageUnlocked": 46,
+    "wins": 91,
+    "battles": 96,
+    "stageUnlocked": 48,
     "stageCleared": [
       1,
       2,
@@ -160,7 +177,9 @@
       42,
       43,
       44,
-      45
+      45,
+      46,
+      47
     ],
     "claimed": {}
   },
@@ -182,8 +201,8 @@
     ],
     "name": "かい",
     "seasonSettled": false,
-    "trophies": 852,
-    "updatedAt": 1798340729686
+    "trophies": 977,
+    "updatedAt": 1798354850731
   },
   "quests": {
     "day": "2026-12-27",
@@ -267,7 +286,7 @@
     {
       "id": "dragon-02",
       "level": 20,
-      "xp": 31,
+      "xp": 590,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -653,6 +672,44 @@
       ],
       "sigils": [],
       "sigil": null
+    },
+    {
+      "id": "dragon-89",
+      "level": 10,
+      "xp": 154,
+      "skills": [
+        "metal"
+      ],
+      "skillLevels": {
+        "metal": 1
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "sigils": [
+        {
+          "type": "piercing",
+          "rank": "Common"
+        },
+        {
+          "type": "fortress",
+          "rank": "Common"
+        }
+      ],
+      "sigil": {
+        "type": "piercing",
+        "rank": "Common"
+      }
+    },
+    {
+      "id": "dragon-23",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
@@ -664,8 +721,5 @@
   "version": "1.2",
   "format": "DBSAVE",
   "academyJob": null,
-  "breedingJob": {
-    "id": "dragon-89",
-    "end": 1798344647103
-  }
+  "breedingJob": null
 }
