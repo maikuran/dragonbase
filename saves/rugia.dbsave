@@ -2,15 +2,15 @@
   "player": {
     "level": 21,
     "xp": 349,
-    "coins": 24,
-    "gems": 8,
+    "coins": 2810,
+    "gems": 3,
     "food": 6,
     "energy": 5,
     "energyAt": 1798084281751,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798284711914,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798284830008,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798341111914,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798341230008,
     "trophies": 976,
     "giftedLevels": [
       2,
@@ -54,7 +54,7 @@
     ],
     "sigilTrinkets": 0,
     "sigils": {
-      "Common": 2,
+      "Common": 4,
       "Normal": 0,
       "Hyper": 0,
       "Super": 0,
@@ -64,13 +64,13 @@
       "royal": 0,
       "guardian": 0,
       "vitality": 0,
-      "swift": 0,
+      "swift": 1,
       "elemental": 0,
       "berserk": 0,
       "fortune": 0,
       "recovery": 0,
       "piercing": 1,
-      "resonance": 0,
+      "resonance": 1,
       "fortress": 0,
       "vampire": 0
     }
@@ -115,13 +115,13 @@
       }
     },
     "farm": 9,
-    "farmAt": 1798285074763,
-    "coinAt": 1798285044765,
-    "coinFraction": 0.7989064999983313,
-    "farmStored": 1.4341866666666783,
+    "farmAt": 1798341651494,
+    "coinAt": 1798341606335,
+    "coinFraction": 0.752952899997581,
+    "farmStored": 264,
     "gemMine": 5,
     "tree": 1,
-    "mineAt": 1798257121681
+    "mineAt": 1798314721681
   },
   "progress": {
     "wins": 82,
@@ -193,52 +193,52 @@
     "updatedAt": 1798284786909
   },
   "quests": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "items": [
       {
-        "id": "battle",
-        "name": "バトルにかつ 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 345,
-        "rewardType": "coins",
-        "claimed": true
-      },
-      {
-        "id": "feed",
-        "name": "ドラゴンにえさをあげる 4かい",
-        "goal": 4,
-        "progress": 4,
-        "reward": 44,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "pet",
-        "name": "ドラゴンをなでる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 65,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "trinket",
-        "name": "トリンケットを入手 1こ",
+        "id": "farm",
+        "name": "のうじょうからえさをうけとる 1かい",
         "goal": 1,
-        "progress": 1,
-        "reward": 7,
+        "progress": 0,
+        "reward": 70,
+        "rewardType": "food",
+        "claimed": false
+      },
+      {
+        "id": "arena",
+        "name": "アリーナでかつ 2かい",
+        "goal": 2,
+        "progress": 0,
+        "reward": 8,
         "rewardType": "gems",
-        "claimed": true
+        "claimed": false
       },
       {
         "id": "stage",
-        "name": "ステージをクリア 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 233,
+        "name": "ステージをクリア 2かい",
+        "goal": 2,
+        "progress": 0,
+        "reward": 459,
         "rewardType": "coins",
-        "claimed": true
+        "claimed": false
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 2かい",
+        "goal": 2,
+        "progress": 0,
+        "reward": 70,
+        "rewardType": "food",
+        "claimed": false
+      },
+      {
+        "id": "battle",
+        "name": "バトルにかつ 2かい",
+        "goal": 2,
+        "progress": 0,
+        "reward": 246,
+        "rewardType": "coins",
+        "claimed": false
       }
     ]
   },
@@ -718,7 +718,17 @@
       "petting": {
         "date": "2026-12-26",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-26",
@@ -732,7 +742,17 @@
       "petting": {
         "date": "2026-12-26",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "water"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "stageTeam": [
