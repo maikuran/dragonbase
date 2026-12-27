@@ -1,10 +1,10 @@
 {
   "name": "リーナさま",
-  "trophies": 990,
+  "trophies": 1015,
   "team": [
     {
       "id": "dragon-01",
-      "level": 17,
+      "level": 18,
       "skills": {
         "fire": 2
       },
@@ -71,5 +71,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T03:16:58.476Z"
+  "updatedAt": "2026-12-27T03:17:04.189Z"
 }
