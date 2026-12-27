@@ -2,13 +2,13 @@
   "player": {
     "level": 26,
     "xp": 1798,
-    "coins": 779,
+    "coins": 1200,
     "gems": 6,
-    "food": 118,
+    "food": 124,
     "energy": 5,
     "energyAt": 1798105430978,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798319731028,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798340131028,
     "expeditionEnergy": 5,
     "expeditionEnergyAt": 1798319723082,
     "trophies": 1588,
@@ -68,7 +68,7 @@
     "habitat": 9,
     "training": 3,
     "market": 5,
-    "academy": 4,
+    "academy": 5,
     "temples": {
       "earth": {
         "level": 1
@@ -84,14 +84,14 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798319828555,
-    "coinAt": 1798319798557,
-    "coinFraction": 0.5280412999968291,
-    "farmStored": 2.0889377777778115,
+    "farmAt": 1798340430680,
+    "coinAt": 1798340415617,
+    "coinFraction": 0.04347529999654398,
+    "farmStored": 105.09956277777782,
     "gemMine": 11,
     "tree": 1,
     "mineAt": 1798319377996,
-    "treeAt": 1798315781401
+    "treeAt": 1798337381401
   },
   "inventory": {
     "eggs": [],
@@ -266,8 +266,8 @@
     ],
     "name": "かにちゃんさま",
     "seasonSettled": false,
-    "trophies": 1563,
-    "updatedAt": 1798319793742
+    "trophies": 1588,
+    "updatedAt": 1798319821691
   },
   "quests": {
     "day": "2026-12-27",
@@ -382,7 +382,7 @@
         "ice"
       ],
       "skillLevels": {
-        "ancient": 3,
+        "ancient": 4,
         "light": 1,
         "ice": 1
       },
@@ -855,11 +855,5 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ancient",
-    "level": 4,
-    "end": 1798330301589,
-    "cost": 2340
-  }
+  "academyJob": null
 }
