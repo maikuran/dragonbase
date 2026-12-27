@@ -2,15 +2,15 @@
   "player": {
     "level": 27,
     "xp": 559,
-    "coins": 30,
-    "gems": 6,
-    "food": 8,
+    "coins": 1277,
+    "gems": 17,
+    "food": 11,
     "energy": 5,
     "energyAt": 1798105430978,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798340467019,
-    "expeditionEnergy": 4,
-    "expeditionEnergyAt": 1798340564246,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798357267019,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798357364246,
     "trophies": 1713,
     "giftedLevels": [
       2,
@@ -85,14 +85,14 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798340640677,
-    "coinAt": 1798340625677,
-    "coinFraction": 0.5241090999965419,
-    "farmStored": 106.14954777777784,
+    "farmAt": 1798358683452,
+    "coinAt": 1798358668398,
+    "coinFraction": 0.2761301999962029,
+    "farmStored": 196.3634227777778,
     "gemMine": 11,
     "tree": 1,
-    "mineAt": 1798319377996,
-    "treeAt": 1798337381401
+    "mineAt": 1798348177996,
+    "treeAt": 1798348181401
   },
   "inventory": {
     "eggs": [
@@ -415,7 +415,7 @@
       ],
       "skillLevels": {
         "ancient": 4,
-        "light": 1,
+        "light": 3,
         "ice": 1
       },
       "masteries": {},
@@ -887,11 +887,5 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "light",
-    "level": 3,
-    "end": 1798344230847,
-    "cost": 1009
-  }
+  "academyJob": null
 }
