@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 31,
-    "xp": 823,
-    "coins": 692,
-    "gems": 2,
-    "food": 27,
+    "level": 32,
+    "xp": 312,
+    "coins": 46,
+    "gems": 14,
+    "food": 14,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798321098445,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798321202737,
-    "trophies": 1863,
+    "arenaEnergyAt": 1798341073195,
+    "expeditionEnergy": 2,
+    "expeditionEnergyAt": 1798341153156,
+    "trophies": 1988,
     "giftedLevels": [
       2,
       3,
@@ -45,7 +45,8 @@
       28,
       29,
       30,
-      31
+      31,
+      32
     ]
   },
   "dragons": [
@@ -287,8 +288,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 23,
-      "xp": 1167,
+      "level": 24,
+      "xp": 1043,
       "skills": [
         "ancient",
         "light",
@@ -296,7 +297,7 @@
       ],
       "skillLevels": {
         "ancient": 3,
-        "light": 1,
+        "light": 3,
         "ice": 2
       },
       "masteries": {},
@@ -333,8 +334,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 25,
-      "xp": 62,
+      "level": 26,
+      "xp": 392,
       "skills": [
         "ancient",
         "light"
@@ -593,24 +594,54 @@
       },
       "sigils": [],
       "sigil": null
+    },
+    {
+      "id": "dragon-65",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
+    },
+    {
+      "id": "dragon-19",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "petting": {
+        "date": "2026-12-27",
+        "count": 2
+      }
     }
   ],
   "inventory": {
-    "eggs": [
+    "eggs": [],
+    "potions": 0,
+    "trinkets": [
       {
-        "id": "dragon-19",
-        "level": 1,
-        "receivedAt": 1798075816117
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       },
       {
-        "id": "dragon-65",
-        "level": 1,
-        "receivedAt": 1798155459634
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "potions": 0,
-    "trinkets": [],
-    "sigilTrinkets": 8,
+    "sigilTrinkets": 9,
     "sigils": {
       "Common": 5,
       "Normal": 0,
@@ -634,7 +665,7 @@
     }
   },
   "island": {
-    "habitat": 7,
+    "habitat": 8,
     "training": 7,
     "market": 4,
     "academy": 7,
@@ -653,19 +684,19 @@
       }
     },
     "farm": 9,
-    "farmAt": 1798321376564,
-    "coinAt": 1798321331605,
-    "coinFraction": 0.9100196999968877,
-    "farmStored": 0.7563927777777921,
+    "farmAt": 1798341288337,
+    "coinAt": 1798341273343,
+    "coinFraction": 0.9313718999966065,
+    "farmStored": 0.43945000000003676,
     "gemMine": 12,
     "tree": 2,
-    "treeAt": 1798312607736,
-    "mineAt": 1798294607736
+    "treeAt": 1798334207736,
+    "mineAt": 1798323407736
   },
   "progress": {
-    "wins": 146,
-    "battles": 150,
-    "stageUnlocked": 64,
+    "wins": 153,
+    "battles": 158,
+    "stageUnlocked": 66,
     "stageCleared": [
       1,
       2,
@@ -729,7 +760,9 @@
       60,
       61,
       62,
-      63
+      63,
+      64,
+      65
     ],
     "claimed": {}
   },
@@ -751,8 +784,8 @@
     ],
     "name": "Seiren",
     "seasonSettled": false,
-    "trophies": 1838,
-    "updatedAt": 1798321142365
+    "trophies": 1963,
+    "updatedAt": 1798341109362
   },
   "quests": {
     "day": "2026-12-27",
@@ -809,13 +842,7 @@
     "dragon-61",
     "dragon-70"
   ],
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "light",
-    "level": 3,
-    "end": 1798324795384,
-    "cost": 1059
-  },
+  "academyJob": null,
   "breedingJob": null,
   "events": {
     "christmas2026": {
