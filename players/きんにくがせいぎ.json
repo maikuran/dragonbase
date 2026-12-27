@@ -1,10 +1,10 @@
 {
   "name": "きんにくがせいぎ",
-  "trophies": 213,
+  "trophies": 238,
   "team": [
     {
       "id": "dragon-01",
-      "level": 10,
+      "level": 12,
       "skills": {
         "fire": 1
       },
@@ -28,7 +28,7 @@
     },
     {
       "id": "dragon-02",
-      "level": 8,
+      "level": 9,
       "skills": {
         "water": 1
       },
@@ -53,7 +53,9 @@
     {
       "id": "dragon-06",
       "level": 10,
-      "skills": {},
+      "skills": {
+        "dark": 1
+      },
       "skillElements": [
         "dark"
       ],
@@ -61,5 +63,5 @@
       "sigils": []
     }
   ],
-  "updatedAt": "2026-12-26T22:36:55.302Z"
+  "updatedAt": "2026-12-27T08:46:15.881Z"
 }
