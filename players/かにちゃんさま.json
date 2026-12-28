@@ -1,6 +1,6 @@
 {
   "name": "かにちゃんさま",
-  "trophies": 2088,
+  "trophies": 2113,
   "team": [
     {
       "id": "dragon-02",
@@ -21,8 +21,8 @@
           "rank": "Common"
         },
         {
-          "type": "fortress",
-          "rank": "Common"
+          "type": "berserk",
+          "rank": "Hyper"
         }
       ]
     },
@@ -30,7 +30,7 @@
       "id": "dragon-61",
       "level": 20,
       "skills": {
-        "ancient": 4,
+        "ancient": 5,
         "light": 4,
         "ice": 1
       },
@@ -79,5 +79,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-27T22:46:38.949Z"
+  "updatedAt": "2026-12-28T21:48:22.864Z"
 }
