@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-61",
-      "level": 24,
+      "level": 26,
       "skills": {
         "ancient": 5,
         "light": 1,
@@ -81,5 +81,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28T21:23:20.858Z"
+  "updatedAt": "2026-12-28T21:26:27.296Z"
 }
