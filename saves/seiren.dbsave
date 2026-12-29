@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 38,
-    "xp": 250,
-    "coins": 37,
-    "gems": 5,
-    "food": 18,
+    "level": 39,
+    "xp": 3238,
+    "coins": 329,
+    "gems": 3,
+    "food": 13,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798493625141,
+    "arenaEnergyAt": 1798548326391,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798493686849,
-    "trophies": 2738,
+    "expeditionEnergyAt": 1798548378787,
+    "trophies": 2863,
     "giftedLevels": [
       2,
       3,
@@ -52,7 +52,8 @@
       35,
       36,
       37,
-      38
+      38,
+      39
     ]
   },
   "dragons": [
@@ -295,7 +296,7 @@
     {
       "id": "dragon-61",
       "level": 30,
-      "xp": 171,
+      "xp": 1696,
       "skills": [
         "ancient",
         "light",
@@ -376,7 +377,7 @@
           "rank": "Hyper"
         },
         {
-          "type": "berserk",
+          "type": "royal",
           "rank": "Hyper"
         }
       ]
@@ -603,8 +604,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 1,
-      "xp": 0,
+      "level": 15,
+      "xp": 547,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -615,15 +616,27 @@
         "count": 2
       },
       "trinketEnhancements": {
-        "hp": 0,
+        "hp": 1,
         "attack": 0,
         "defense": 0
       },
       "elements": [
         "fire"
       ],
-      "sigils": [],
-      "sigil": null
+      "sigils": [
+        {
+          "type": "berserk",
+          "rank": "Hyper"
+        },
+        {
+          "type": "swift",
+          "rank": "Normal"
+        }
+      ],
+      "sigil": {
+        "type": "berserk",
+        "rank": "Hyper"
+      }
     },
     {
       "id": "dragon-19",
@@ -685,10 +698,40 @@
       "petting": {
         "date": "2026-12-29",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "thunder"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-25",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-26",
       "level": 1,
       "xp": 0,
       "skills": [],
@@ -707,11 +750,11 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 15,
+    "sigilTrinkets": 11,
     "sigils": {
-      "Common": 8,
+      "Common": 11,
       "Normal": 2,
-      "Hyper": 1,
+      "Hyper": 0,
       "Super": 0,
       "Extreme": 0
     },
@@ -719,7 +762,7 @@
       "royal": 0,
       "guardian": 1,
       "vitality": 1,
-      "swift": 0,
+      "swift": 2,
       "elemental": 1,
       "berserk": 0,
       "fortune": 3,
@@ -731,7 +774,7 @@
     }
   },
   "island": {
-    "habitat": 10,
+    "habitat": 11,
     "training": 7,
     "market": 5,
     "academy": 7,
@@ -749,20 +792,20 @@
         "level": 1
       }
     },
-    "farm": 11,
-    "farmAt": 1798493852276,
-    "coinAt": 1798493807314,
-    "coinFraction": 0.4386715999955415,
-    "farmStored": 0.12363944444444445,
+    "farm": 13,
+    "farmAt": 1798548568546,
+    "coinAt": 1798548553548,
+    "coinFraction": 0.6939507999952452,
+    "farmStored": 1.056251111111111,
     "gemMine": 14,
     "tree": 2,
-    "treeAt": 1798485407736,
-    "mineAt": 1798467407736
+    "treeAt": 1798539407736,
+    "mineAt": 1798525007736
   },
   "progress": {
-    "wins": 203,
-    "battles": 209,
-    "stageUnlocked": 73,
+    "wins": 213,
+    "battles": 219,
+    "stageUnlocked": 78,
     "stageCleared": [
       1,
       2,
@@ -835,7 +878,12 @@
       69,
       70,
       71,
-      72
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
     ],
     "claimed": {}
   },
@@ -857,8 +905,8 @@
     ],
     "name": "Seiren",
     "seasonSettled": false,
-    "trophies": 2713,
-    "updatedAt": 1798493658293
+    "trophies": 2838,
+    "updatedAt": 1798548357141
   },
   "quests": {
     "day": "2026-12-29",
@@ -885,10 +933,10 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる 2かい",
         "goal": 2,
-        "progress": 1,
+        "progress": 2,
         "reward": 76,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "pet",
@@ -897,7 +945,7 @@
         "progress": 1,
         "reward": 46,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "feed",
