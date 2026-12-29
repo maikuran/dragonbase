@@ -1,6 +1,6 @@
 {
   "name": "リーナさま",
-  "trophies": 1065,
+  "trophies": 1090,
   "team": [
     {
       "id": "dragon-61",
@@ -52,9 +52,10 @@
     },
     {
       "id": "dragon-70",
-      "level": 16,
+      "level": 19,
       "skills": {
-        "ancient": 1
+        "ancient": 1,
+        "light": 1
       },
       "skillElements": [
         "ancient",
@@ -76,5 +77,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-29T03:31:30.702Z"
+  "updatedAt": "2026-12-29T03:34:26.993Z"
 }
