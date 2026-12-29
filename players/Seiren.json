@@ -1,6 +1,6 @@
 {
   "name": "Seiren",
-  "trophies": 2738,
+  "trophies": 2763,
   "team": [
     {
       "id": "dragon-02",
@@ -28,7 +28,7 @@
     },
     {
       "id": "dragon-61",
-      "level": 29,
+      "level": 30,
       "skills": {
         "ancient": 3,
         "light": 3,
@@ -75,11 +75,11 @@
           "rank": "Hyper"
         },
         {
-          "type": "berserk",
+          "type": "royal",
           "rank": "Hyper"
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-28T21:34:24.469Z"
+  "updatedAt": "2026-12-29T12:45:29.444Z"
 }
