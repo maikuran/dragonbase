@@ -3,16 +3,6 @@
   "trophies": 1327,
   "team": [
     {
-      "id": "dragon-02",
-      "level": 20,
-      "skills": {},
-      "skillElements": [
-        "water"
-      ],
-      "sigil": null,
-      "sigils": []
-    },
-    {
       "id": "dragon-61",
       "level": 20,
       "skills": {
@@ -63,7 +53,33 @@
           "rank": "Common"
         }
       ]
+    },
+    {
+      "id": "dragon-89",
+      "level": 19,
+      "skills": {
+        "metal": 2
+      },
+      "skillElements": [
+        "metal",
+        "earth",
+        "fire"
+      ],
+      "sigil": {
+        "type": "piercing",
+        "rank": "Common"
+      },
+      "sigils": [
+        {
+          "type": "piercing",
+          "rank": "Common"
+        },
+        {
+          "type": "royal",
+          "rank": "Normal"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-29T12:50:32.555Z"
+  "updatedAt": "2026-12-29T12:53:51.246Z"
 }
