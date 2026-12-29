@@ -4,7 +4,7 @@
   "team": [
     {
       "id": "dragon-01",
-      "level": 16,
+      "level": 17,
       "skills": {
         "fire": 1
       },
@@ -28,7 +28,7 @@
     },
     {
       "id": "dragon-02",
-      "level": 11,
+      "level": 12,
       "skills": {
         "water": 1
       },
@@ -52,7 +52,7 @@
     },
     {
       "id": "dragon-06",
-      "level": 11,
+      "level": 12,
       "skills": {
         "dark": 1
       },
@@ -63,5 +63,5 @@
       "sigils": []
     }
   ],
-  "updatedAt": "2026-12-29T07:07:17.166Z"
+  "updatedAt": "2026-12-29T07:09:21.996Z"
 }
