@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 32,
-    "xp": 161,
-    "coins": 18,
+    "level": 33,
+    "xp": 500,
+    "coins": 48,
     "gems": 12,
-    "food": 9,
+    "food": 6,
     "energy": 5,
     "energyAt": 1798105430978,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798510931754,
+    "arenaEnergyAt": 1798515731754,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798510833398,
-    "trophies": 2338,
+    "expeditionEnergyAt": 1798515633398,
+    "trophies": 2438,
     "giftedLevels": [
       2,
       3,
@@ -43,7 +43,8 @@
       29,
       30,
       31,
-      32
+      32,
+      33
     ]
   },
   "events": {
@@ -80,7 +81,7 @@
         "level": 1
       },
       "ice": {
-        "level": 1
+        "level": 2
       },
       "fire": {
         "level": 1
@@ -99,19 +100,29 @@
       }
     },
     "farm": 8,
-    "farmAt": 1798510998891,
-    "coinAt": 1798510938893,
-    "coinFraction": 0.20007569999439934,
-    "farmStored": 1.3405355555555523,
+    "farmAt": 1798516748426,
+    "coinAt": 1798516748426,
+    "coinFraction": 0.9070288999943097,
+    "farmStored": 0.2823966666666634,
     "gemMine": 12,
     "tree": 2,
     "mineAt": 1798492177996,
     "treeAt": 1798510181401
   },
   "inventory": {
-    "eggs": [],
+    "eggs": [
+      {
+        "id": "dragon-32",
+        "level": 1,
+        "receivedAt": 1798516674897
+      }
+    ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -145,8 +156,8 @@
     }
   },
   "progress": {
-    "wins": 165,
-    "battles": 171,
+    "wins": 173,
+    "battles": 179,
     "stageUnlocked": 57,
     "stageCleared": [
       1,
@@ -226,8 +237,8 @@
     ],
     "name": "かにちゃんさま",
     "seasonSettled": false,
-    "trophies": 2338,
-    "updatedAt": 1798510984493
+    "trophies": 2413,
+    "updatedAt": 1798516605643
   },
   "quests": {
     "day": "2026-12-29",
@@ -346,8 +357,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 20,
-      "xp": 1237,
+      "level": 21,
+      "xp": 49,
       "skills": [
         "ancient",
         "light",
@@ -652,8 +663,8 @@
     },
     {
       "id": "dragon-16",
-      "level": 17,
-      "xp": 880,
+      "level": 20,
+      "xp": 1,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -870,7 +881,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-31",
@@ -880,7 +901,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "thunder"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "stageTeam": [
