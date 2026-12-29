@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 29,
-    "xp": 1718,
-    "coins": 22,
+    "level": 30,
+    "xp": 1432,
+    "coins": 54,
     "gems": 7,
-    "food": 18,
+    "food": 14,
     "energy": 5,
     "energyAt": 1798061964199,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798493300096,
+    "arenaEnergyAt": 1798511284710,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798493390140,
-    "trophies": 2028,
+    "expeditionEnergyAt": 1798511139213,
+    "trophies": 2153,
     "giftedLevels": [
       2,
       3,
@@ -40,7 +40,8 @@
       26,
       27,
       28,
-      29
+      29,
+      30
     ]
   },
   "events": {
@@ -105,10 +106,10 @@
       }
     },
     "farm": 9,
-    "farmAt": 1798493593533,
-    "coinAt": 1798493578544,
-    "coinFraction": 0.7879478999977207,
-    "farmStored": 0.34173333333333333,
+    "farmAt": 1798511361814,
+    "coinAt": 1798511331814,
+    "coinFraction": 0.9385519999977259,
+    "farmStored": 0.9256727777777937,
     "gemMine": 11,
     "tree": 3,
     "mineAt": 1798489691593
@@ -126,9 +127,13 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 15,
+    "sigilTrinkets": 16,
     "sigils": {
       "Common": 5,
       "Normal": 0,
@@ -152,8 +157,8 @@
     }
   },
   "progress": {
-    "wins": 152,
-    "battles": 163,
+    "wins": 160,
+    "battles": 173,
     "stageUnlocked": 49,
     "stageCleared": [
       1,
@@ -225,8 +230,8 @@
     ],
     "name": "Hachiware",
     "seasonSettled": false,
-    "trophies": 2028,
-    "updatedAt": 1798493593338
+    "trophies": 2128,
+    "updatedAt": 1798511318896
   },
   "quests": {
     "day": "2026-12-29",
@@ -238,7 +243,7 @@
         "progress": 1,
         "reward": 61,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
@@ -274,7 +279,7 @@
         "progress": 4,
         "reward": 63,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
@@ -369,7 +374,7 @@
         "light"
       ],
       "skillLevels": {
-        "ancient": 3,
+        "ancient": 4,
         "ice": 1,
         "light": 1
       },
@@ -431,8 +436,8 @@
     },
     {
       "id": "dragon-05",
-      "level": 17,
-      "xp": 205,
+      "level": 19,
+      "xp": 96,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -495,7 +500,7 @@
       "trinketEnhancements": {
         "hp": 10,
         "attack": 4,
-        "defense": 0
+        "defense": 1
       },
       "elements": [
         "ancient",
@@ -799,9 +804,9 @@
   "academyJob": {
     "dragon": "dragon-61",
     "element": "ancient",
-    "level": 4,
-    "end": 1798504078278,
-    "cost": 2340
+    "level": 5,
+    "end": 1798532933179,
+    "cost": 3656
   },
   "breedingJob": null
 }
