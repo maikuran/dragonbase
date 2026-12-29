@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 30,
-    "xp": 135,
-    "coins": 3,
+    "level": 31,
+    "xp": 626,
+    "coins": 77,
     "gems": 14,
-    "food": 18,
+    "food": 2,
     "energy": 0,
     "energyAt": 1797981647285,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798527079636,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798526781318,
-    "trophies": 1604,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798527787416,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798527702291,
+    "trophies": 1729,
     "giftedLevels": [
       2,
       3,
@@ -41,7 +41,8 @@
       27,
       28,
       29,
-      30
+      30,
+      31
     ]
   },
   "events": {
@@ -88,18 +89,18 @@
         "level": 1
       }
     },
-    "farm": 12,
-    "farmAt": 1798527681062,
-    "coinAt": 1798527651063,
-    "coinFraction": 0.2752432999967107,
-    "farmStored": 1.4253866666666646,
+    "farm": 13,
+    "farmAt": 1798527876061,
+    "coinAt": 1798527861063,
+    "coinFraction": 0.011736699996709454,
+    "farmStored": 2.95871222222222,
     "gemMine": 13,
     "tree": 1,
     "mineAt": 1798501112488
   },
   "inventory": {
     "eggs": [],
-    "potions": 3,
+    "potions": 0,
     "trinkets": [
       {
         "name": "ちからのトリンケット",
@@ -138,8 +139,8 @@
     }
   },
   "progress": {
-    "wins": 145,
-    "battles": 155,
+    "wins": 155,
+    "battles": 165,
     "stageUnlocked": 57,
     "stageCleared": [
       1,
@@ -219,8 +220,8 @@
     ],
     "name": "Oures",
     "seasonSettled": false,
-    "trophies": 1604,
-    "updatedAt": 1798504748739
+    "trophies": 1704,
+    "updatedAt": 1798527825837
   },
   "quests": {
     "day": "2026-12-29",
@@ -250,7 +251,7 @@
         "progress": 3,
         "reward": 53,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "feed",
@@ -638,8 +639,8 @@
     },
     {
       "id": "dragon-16",
-      "level": 14,
-      "xp": 582,
+      "level": 17,
+      "xp": 125,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -707,6 +708,16 @@
         "date": "2026-12-29",
         "count": 2
       }
+    },
+    {
+      "id": "dragon-22",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
