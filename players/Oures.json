@@ -1,6 +1,6 @@
 {
   "name": "Oures",
-  "trophies": 1590,
+  "trophies": 1615,
   "team": [
     {
       "id": "dragon-01",
@@ -19,6 +19,10 @@
         {
           "type": "elemental",
           "rank": "Common"
+        },
+        {
+          "type": "royal",
+          "rank": "Normal"
         }
       ]
     },
@@ -71,5 +75,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-28T23:30:44.794Z"
+  "updatedAt": "2026-12-29T00:32:00.458Z"
 }
