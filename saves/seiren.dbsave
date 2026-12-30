@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 44,
-    "xp": 401,
-    "coins": 18,
-    "gems": 12,
-    "food": 4,
+    "level": 45,
+    "xp": 2822,
+    "coins": 27,
+    "gems": 6,
+    "food": 7,
     "energy": 5,
     "energyAt": 1797977529073,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798617728045,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798667834511,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798618702882,
-    "trophies": 3113,
+    "expeditionEnergyAt": 1798667738025,
+    "trophies": 3161,
     "giftedLevels": [
       2,
       3,
@@ -58,7 +58,8 @@
       41,
       42,
       43,
-      44
+      44,
+      45
     ]
   },
   "dragons": [
@@ -88,7 +89,7 @@
         "defense": 0
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -160,7 +161,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -192,7 +193,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -224,7 +225,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -256,7 +257,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -288,7 +289,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -330,7 +331,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -373,7 +374,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -409,7 +410,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -441,7 +442,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -473,7 +474,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -505,7 +506,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -517,8 +518,8 @@
     },
     {
       "id": "dragon-17",
-      "level": 7,
-      "xp": 63,
+      "level": 18,
+      "xp": 540,
       "skills": [
         "fire"
       ],
@@ -541,7 +542,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -573,7 +574,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [
@@ -601,7 +602,7 @@
         "dark"
       ],
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "sigils": [],
@@ -621,7 +622,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "trinketEnhancements": {
@@ -657,7 +658,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "trinketEnhancements": {
@@ -691,7 +692,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       }
     },
@@ -705,7 +706,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "trinketEnhancements": {
@@ -739,7 +740,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       }
     },
@@ -763,7 +764,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       }
     },
@@ -785,7 +786,11 @@
         "earth"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-31",
+        "count": 2
+      }
     },
     {
       "id": "dragon-29",
@@ -797,7 +802,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       },
       "trinketEnhancements": {
@@ -832,7 +837,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "count": 2
       }
     },
@@ -854,7 +859,11 @@
         "thunder"
       ],
       "sigils": [],
-      "sigil": null
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-31",
+        "count": 2
+      }
     },
     {
       "id": "dragon-32",
@@ -864,7 +873,21 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ],
+      "sigils": [],
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-31",
+        "count": 2
+      }
     },
     {
       "id": "dragon-34",
@@ -874,11 +897,31 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "water"
+      ],
+      "sigils": [],
+      "sigil": null,
+      "petting": {
+        "date": "2026-12-31",
+        "count": 2
+      }
     }
   ],
   "inventory": {
-    "eggs": [],
+    "eggs": [
+      {
+        "id": "dragon-35",
+        "level": 1,
+        "receivedAt": 1798667767876
+      }
+    ],
     "potions": 0,
     "trinkets": [
       {
@@ -888,12 +931,24 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 25,
+    "sigilTrinkets": 30,
     "sigils": {
-      "Common": 16,
-      "Normal": 3,
+      "Common": 17,
+      "Normal": 4,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
@@ -907,7 +962,7 @@
       "berserk": 0,
       "fortune": 3,
       "recovery": 0,
-      "piercing": 2,
+      "piercing": 4,
       "resonance": 0,
       "fortress": 2,
       "vampire": 2
@@ -932,19 +987,19 @@
         "level": 1
       }
     },
-    "farm": 13,
-    "farmAt": 1798618866724,
-    "coinAt": 1798618866724,
-    "coinFraction": 0.9790703999939661,
-    "farmStored": 0.8744011111111596,
+    "farm": 14,
+    "farmAt": 1798667918193,
+    "coinAt": 1798667903230,
+    "coinFraction": 0.4849320999928626,
+    "farmStored": 1.143062222222222,
     "gemMine": 16,
-    "tree": 2,
-    "treeAt": 1798615007736,
-    "mineAt": 1798611407736
+    "tree": 3,
+    "treeAt": 1798658207736,
+    "mineAt": 1798640207736
   },
   "progress": {
-    "wins": 237,
-    "battles": 244,
+    "wins": 247,
+    "battles": 254,
     "stageUnlocked": 79,
     "stageCleared": [
       1,
@@ -1046,55 +1101,55 @@
     ],
     "name": "Seiren",
     "seasonSettled": false,
-    "trophies": 3113,
-    "updatedAt": 1798608281196
+    "trophies": 3153,
+    "updatedAt": 1798667873724
   },
   "quests": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "items": [
       {
-        "id": "pet",
-        "name": "ドラゴンをなでる 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 49,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "stage",
-        "name": "ステージをクリア 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 194,
+        "id": "battle",
+        "name": "バトルにかつ 5かい",
+        "goal": 5,
+        "progress": 5,
+        "reward": 155,
         "rewardType": "coins",
         "claimed": true
       },
       {
+        "id": "trinket",
+        "name": "トリンケットを入手 2こ",
+        "goal": 2,
+        "progress": 2,
+        "reward": 8,
+        "rewardType": "gems",
+        "claimed": true
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 4かい",
+        "goal": 4,
+        "progress": 4,
+        "reward": 37,
+        "rewardType": "food",
+        "claimed": true
+      },
+      {
         "id": "arena",
-        "name": "アリーナでかつ 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 6,
+        "name": "アリーナでかつ 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 5,
         "rewardType": "gems",
         "claimed": true
       },
       {
         "id": "farm",
-        "name": "のうじょうからえさをうけとる 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 35,
+        "name": "のうじょうからえさをうけとる 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 27,
         "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "trinket",
-        "name": "トリンケットを入手 3こ",
-        "goal": 3,
-        "progress": 3,
-        "reward": 5,
-        "rewardType": "gems",
         "claimed": true
       }
     ]
