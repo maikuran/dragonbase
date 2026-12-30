@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 30,
-    "xp": 1432,
-    "coins": 54,
-    "gems": 7,
-    "food": 14,
+    "level": 31,
+    "xp": 2300,
+    "coins": 85,
+    "gems": 5,
+    "food": 15,
     "energy": 5,
     "energyAt": 1798061964199,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798511284710,
+    "arenaEnergyAt": 1798590042487,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798511139213,
-    "trophies": 2153,
+    "expeditionEnergyAt": 1798589769044,
+    "trophies": 2253,
     "giftedLevels": [
       2,
       3,
@@ -41,7 +41,8 @@
       27,
       28,
       29,
-      30
+      30,
+      31
     ]
   },
   "events": {
@@ -81,7 +82,7 @@
         "level": 1
       },
       "light": {
-        "level": 1
+        "level": 2
       },
       "fire": {
         "level": 1
@@ -106,13 +107,13 @@
       }
     },
     "farm": 9,
-    "farmAt": 1798511361814,
-    "coinAt": 1798511331814,
-    "coinFraction": 0.9385519999977259,
-    "farmStored": 0.9256727777777937,
+    "farmAt": 1798590155151,
+    "coinAt": 1798590095152,
+    "coinFraction": 0.5521952999982922,
+    "farmStored": 0.42678944444444405,
     "gemMine": 11,
-    "tree": 3,
-    "mineAt": 1798489691593
+    "tree": 5,
+    "mineAt": 1798576091593
   },
   "inventory": {
     "eggs": [
@@ -157,9 +158,9 @@
     }
   },
   "progress": {
-    "wins": 160,
-    "battles": 173,
-    "stageUnlocked": 49,
+    "wins": 168,
+    "battles": 182,
+    "stageUnlocked": 51,
     "stageCleared": [
       1,
       2,
@@ -208,7 +209,9 @@
       45,
       46,
       47,
-      48
+      48,
+      49,
+      50
     ],
     "claimed": {}
   },
@@ -230,54 +233,54 @@
     ],
     "name": "Hachiware",
     "seasonSettled": false,
-    "trophies": 2128,
-    "updatedAt": 1798511318896
+    "trophies": 2228,
+    "updatedAt": 1798590107388
   },
   "quests": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "items": [
       {
-        "id": "farm",
-        "name": "のうじょうからえさをうけとる 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 61,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
         "id": "arena",
-        "name": "アリーナでかつ 1かい",
-        "goal": 1,
-        "progress": 1,
+        "name": "アリーナでかつ 3かい",
+        "goal": 3,
+        "progress": 3,
         "reward": 5,
         "rewardType": "gems",
         "claimed": true
       },
       {
         "id": "feed",
-        "name": "ドラゴンにえさをあげる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 21,
+        "name": "ドラゴンにえさをあげる 4かい",
+        "goal": 4,
+        "progress": 4,
+        "reward": 62,
         "rewardType": "food",
         "claimed": true
       },
       {
-        "id": "stage",
-        "name": "ステージをクリア 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 300,
+        "id": "farm",
+        "name": "のうじょうからえさをうけとる 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 66,
+        "rewardType": "food",
+        "claimed": true
+      },
+      {
+        "id": "battle",
+        "name": "バトルにかつ 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 322,
         "rewardType": "coins",
         "claimed": true
       },
       {
         "id": "pet",
-        "name": "ドラゴンをなでる 4かい",
-        "goal": 4,
-        "progress": 4,
-        "reward": 63,
+        "name": "ドラゴンをなでる 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 64,
         "rewardType": "food",
         "claimed": true
       }
@@ -306,7 +309,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigils": [
@@ -346,7 +349,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigils": [
@@ -366,15 +369,15 @@
     },
     {
       "id": "dragon-61",
-      "level": 20,
-      "xp": 1237,
+      "level": 22,
+      "xp": 393,
       "skills": [
         "ancient",
         "ice",
         "light"
       ],
       "skillLevels": {
-        "ancient": 4,
+        "ancient": 5,
         "ice": 1,
         "light": 1
       },
@@ -387,7 +390,7 @@
       },
       "trinketEnhancements": {
         "hp": 7,
-        "attack": 0,
+        "attack": 1,
         "defense": 0
       },
       "elements": [
@@ -396,7 +399,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigils": [
@@ -428,7 +431,7 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigils": [],
@@ -436,8 +439,8 @@
     },
     {
       "id": "dragon-05",
-      "level": 19,
-      "xp": 96,
+      "level": 20,
+      "xp": 171,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -452,7 +455,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigils": [],
@@ -476,7 +479,7 @@
         "dark"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigils": [],
@@ -484,8 +487,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 20,
-      "xp": 1237,
+      "level": 21,
+      "xp": 1104,
       "skills": [
         "ancient",
         "light"
@@ -507,7 +510,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigil": {
@@ -543,8 +546,8 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-29",
-        "count": 2
+        "date": "2026-12-30",
+        "count": 1
       },
       "sigils": [],
       "sigil": null
@@ -559,7 +562,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "trinketEnhancements": {
@@ -584,7 +587,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "trinketEnhancements": {
@@ -608,7 +611,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "trinketEnhancements": {
@@ -632,8 +635,8 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-29",
-        "count": 2
+        "date": "2026-12-30",
+        "count": 1
       },
       "trinketEnhancements": {
         "hp": 0,
@@ -666,7 +669,7 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigils": [],
@@ -690,7 +693,7 @@
         "dark"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "sigils": [],
@@ -716,7 +719,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       }
     },
@@ -740,7 +743,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       }
     },
@@ -754,7 +757,7 @@
       "trinkets": [],
       "owned": true,
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       },
       "trinketEnhancements": {
@@ -788,7 +791,7 @@
       "sigils": [],
       "sigil": null,
       "petting": {
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "count": 2
       }
     }
@@ -801,12 +804,6 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-61",
-    "element": "ancient",
-    "level": 5,
-    "end": 1798532933179,
-    "cost": 3656
-  },
+  "academyJob": null,
   "breedingJob": null
 }
