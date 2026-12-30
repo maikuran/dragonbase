@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 36,
-    "xp": 3275,
-    "coins": 156,
-    "gems": 14,
-    "food": 2,
+    "level": 37,
+    "xp": 75,
+    "coins": 3,
+    "gems": 9,
+    "food": 18,
     "energy": 5,
     "energyAt": 1798105430978,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798669016031,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798669699288,
     "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798669601023,
-    "trophies": 2688,
+    "trophies": 2733,
     "giftedLevels": [
       2,
       3,
@@ -47,7 +47,8 @@
       33,
       34,
       35,
-      36
+      36,
+      37
     ]
   },
   "events": {
@@ -103,10 +104,10 @@
       }
     },
     "farm": 11,
-    "farmAt": 1798669680254,
-    "coinAt": 1798669650255,
-    "coinFraction": 0.855158199993439,
-    "farmStored": 0.07014944444444444,
+    "farmAt": 1798669770254,
+    "coinAt": 1798669725254,
+    "coinFraction": 0.9050641999934381,
+    "farmStored": 0.7201494444444445,
     "gemMine": 12,
     "tree": 2,
     "mineAt": 1798664977996,
@@ -143,24 +144,32 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 12,
+    "sigilTrinkets": 13,
     "sigils": {
-      "Common": 16,
-      "Normal": 3,
+      "Common": 17,
+      "Normal": 4,
       "Hyper": 2,
       "Super": 0,
       "Extreme": 0
     },
     "sigilTypes": {
-      "royal": 1,
-      "guardian": 1,
+      "royal": 0,
+      "guardian": 2,
       "vitality": 0,
       "swift": 3,
       "elemental": 2,
-      "berserk": 4,
-      "fortune": 2,
+      "berserk": 5,
+      "fortune": 3,
       "recovery": 2,
       "piercing": 2,
       "resonance": 1,
@@ -169,8 +178,8 @@
     }
   },
   "progress": {
-    "wins": 198,
-    "battles": 204,
+    "wins": 203,
+    "battles": 209,
     "stageUnlocked": 57,
     "stageCleared": [
       1,
@@ -250,8 +259,8 @@
     ],
     "name": "かにちゃんさま",
     "seasonSettled": false,
-    "trophies": 2688,
-    "updatedAt": 1798618664906
+    "trophies": 2725,
+    "updatedAt": 1798669726518
   },
   "quests": {
     "day": "2026-12-31",
@@ -263,7 +272,7 @@
         "progress": 3,
         "reward": 36,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "battle",
@@ -278,19 +287,19 @@
         "id": "arena",
         "name": "アリーナでかつ 1かい",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 7,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "trinket",
         "name": "トリンケットを入手 2こ",
         "goal": 2,
-        "progress": 0,
+        "progress": 2,
         "reward": 3,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "farm",
@@ -371,7 +380,7 @@
     {
       "id": "dragon-61",
       "level": 28,
-      "xp": 512,
+      "xp": 1052,
       "skills": [
         "ancient",
         "light",
@@ -449,8 +458,8 @@
           "rank": "Normal"
         },
         {
-          "type": "fortune",
-          "rank": "Normal"
+          "type": "royal",
+          "rank": "Hyper"
         }
       ]
     },
@@ -988,6 +997,16 @@
     },
     {
       "id": "dragon-35",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-37",
       "level": 1,
       "xp": 0,
       "skills": [],
