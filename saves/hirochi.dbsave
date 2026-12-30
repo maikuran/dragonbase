@@ -4,10 +4,10 @@
   "format": "DBSAVE",
   "player": {
     "level": 41,
-    "xp": 3290,
-    "coins": 2692,
+    "xp": 3308,
+    "coins": 103,
     "gems": 1,
-    "food": 100,
+    "food": 10,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
@@ -341,7 +341,7 @@
       "owned": true,
       "trinketEnhancements": {
         "hp": 13,
-        "attack": 5,
+        "attack": 6,
         "defense": 1
       },
       "elements": [
@@ -370,8 +370,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 20,
-      "xp": 1237,
+      "level": 21,
+      "xp": 149,
       "skills": [
         "light",
         "ancient"
@@ -755,33 +755,23 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "earth"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "inventory": {
     "eggs": [],
     "potions": 14,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -820,7 +810,7 @@
         "level": 2
       },
       "light": {
-        "level": 1
+        "level": 2
       },
       "fire": {
         "level": 1
@@ -845,10 +835,10 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798667446861,
-    "coinAt": 1798667446861,
-    "coinFraction": 0.0435252999989153,
-    "farmStored": 0.9774799999999998,
+    "farmAt": 1798667613085,
+    "coinAt": 1798667568058,
+    "coinFraction": 0.1694098999989162,
+    "farmStored": 1.8085999999999998,
     "gemMine": 14,
     "tree": 6,
     "treeAt": 1798664956205,
@@ -941,8 +931,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 3007,
-    "updatedAt": 1798667308443
+    "trophies": 3026,
+    "updatedAt": 1798667445135
   },
   "quests": {
     "day": "2026-12-31",
