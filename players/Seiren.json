@@ -58,7 +58,7 @@
     },
     {
       "id": "dragon-65",
-      "level": 19,
+      "level": 20,
       "skills": {},
       "skillElements": [
         "fire"
@@ -79,5 +79,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-30T00:28:49.704Z"
+  "updatedAt": "2026-12-30T00:29:30.828Z"
 }
