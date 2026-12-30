@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 31,
-    "xp": 626,
-    "coins": 77,
-    "gems": 14,
-    "food": 2,
+    "level": 32,
+    "xp": 1563,
+    "coins": 428,
+    "gems": 79,
+    "food": 109,
     "energy": 0,
     "energyAt": 1797981647285,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798527787416,
+    "arenaEnergyAt": 1798672808109,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798527702291,
-    "trophies": 1729,
+    "expeditionEnergyAt": 1798672475125,
+    "trophies": 1807,
     "giftedLevels": [
       2,
       3,
@@ -42,7 +42,8 @@
       28,
       29,
       30,
-      31
+      31,
+      32
     ]
   },
   "events": {
@@ -74,7 +75,7 @@
     "academy": 6,
     "temples": {
       "ice": {
-        "level": 1
+        "level": 2
       },
       "fire": {
         "level": 1
@@ -90,13 +91,13 @@
       }
     },
     "farm": 13,
-    "farmAt": 1798527876061,
-    "coinAt": 1798527861063,
-    "coinFraction": 0.011736699996709454,
-    "farmStored": 2.95871222222222,
+    "farmAt": 1798672959627,
+    "coinAt": 1798672914626,
+    "coinFraction": 0.5854428999956598,
+    "farmStored": 8.124116666666668,
     "gemMine": 13,
     "tree": 1,
-    "mineAt": 1798501112488
+    "mineAt": 1798645112488
   },
   "inventory": {
     "eggs": [],
@@ -113,11 +114,47 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 3,
+    "sigilTrinkets": 1,
     "sigils": {
-      "Common": 9,
+      "Common": 8,
       "Normal": 0,
       "Hyper": 0,
       "Super": 0,
@@ -127,11 +164,11 @@
       "royal": 0,
       "guardian": 0,
       "vitality": 2,
-      "swift": 1,
-      "elemental": 2,
+      "swift": 0,
+      "elemental": 1,
       "berserk": 0,
       "fortune": 1,
-      "recovery": 2,
+      "recovery": 3,
       "piercing": 0,
       "resonance": 0,
       "fortress": 0,
@@ -139,8 +176,8 @@
     }
   },
   "progress": {
-    "wins": 155,
-    "battles": 165,
+    "wins": 164,
+    "battles": 176,
     "stageUnlocked": 57,
     "stageCleared": [
       1,
@@ -215,59 +252,59 @@
   "arena": {
     "team": [
       "dragon-01",
-      "dragon-02",
-      "dragon-61"
+      "dragon-61",
+      "dragon-16"
     ],
     "name": "Oures",
     "seasonSettled": false,
-    "trophies": 1704,
-    "updatedAt": 1798527825837
+    "trophies": 1807,
+    "updatedAt": 1798672933902
   },
   "quests": {
-    "day": "2026-12-29",
+    "day": "2026-12-31",
     "items": [
       {
-        "id": "battle",
-        "name": "バトルにかつ 6かい",
-        "goal": 6,
-        "progress": 6,
-        "reward": 254,
-        "rewardType": "coins",
-        "claimed": true
-      },
-      {
-        "id": "trinket",
-        "name": "トリンケットを入手 2こ",
+        "id": "arena",
+        "name": "アリーナでかつ 2かい",
         "goal": 2,
         "progress": 2,
-        "reward": 2,
+        "reward": 5,
         "rewardType": "gems",
-        "claimed": true
+        "claimed": false
       },
       {
         "id": "pet",
         "name": "ドラゴンをなでる 3かい",
         "goal": 3,
-        "progress": 3,
-        "reward": 53,
+        "progress": 1,
+        "reward": 55,
         "rewardType": "food",
+        "claimed": false
+      },
+      {
+        "id": "farm",
+        "name": "のうじょうからえさをうけとる 1かい",
+        "goal": 1,
+        "progress": 1,
+        "reward": 78,
+        "rewardType": "food",
+        "claimed": true
+      },
+      {
+        "id": "stage",
+        "name": "ステージをクリア 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 316,
+        "rewardType": "coins",
         "claimed": true
       },
       {
         "id": "feed",
-        "name": "ドラゴンにえさをあげる 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 57,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
-        "id": "farm",
-        "name": "のうじょうからえさをうけとる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 77,
+        "name": "ドラゴンにえさをあげる 4かい",
+        "goal": 4,
+        "progress": 4,
+        "reward": 37,
         "rewardType": "food",
         "claimed": true
       }
@@ -335,20 +372,12 @@
       "elements": [
         "water"
       ],
-      "sigil": {
-        "type": "recovery",
-        "rank": "Common"
-      },
+      "sigil": null,
       "petting": {
         "date": "2026-12-29",
         "count": 2
       },
-      "sigils": [
-        {
-          "type": "recovery",
-          "rank": "Common"
-        }
-      ]
+      "sigils": []
     },
     {
       "id": "dragon-03",
@@ -400,8 +429,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 20,
-      "xp": 1237,
+      "level": 21,
+      "xp": 794,
       "skills": [
         "ancient",
         "ice",
@@ -511,8 +540,8 @@
         "wind"
       ],
       "petting": {
-        "date": "2026-12-29",
-        "count": 2
+        "date": "2026-12-31",
+        "count": 1
       },
       "sigils": [],
       "sigil": null
@@ -568,7 +597,7 @@
     {
       "id": "dragon-08",
       "level": 20,
-      "xp": 146,
+      "xp": 1237,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -639,8 +668,8 @@
     },
     {
       "id": "dragon-16",
-      "level": 17,
-      "xp": 125,
+      "level": 20,
+      "xp": 236,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -658,8 +687,20 @@
       "elements": [
         "ice"
       ],
-      "sigils": [],
-      "sigil": null
+      "sigils": [
+        {
+          "type": "swift",
+          "rank": "Common"
+        },
+        {
+          "type": "elemental",
+          "rank": "Common"
+        }
+      ],
+      "sigil": {
+        "type": "swift",
+        "rank": "Common"
+      }
     },
     {
       "id": "dragon-17",
@@ -717,6 +758,26 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-23",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
       "owned": true
     }
   ],
@@ -728,5 +789,11 @@
   "game": "Dragon Battle",
   "version": "1.2",
   "format": "DBSAVE",
-  "academyJob": null
+  "academyJob": {
+    "dragon": "dragon-16",
+    "element": "ice",
+    "level": 1,
+    "end": 1798673076954,
+    "cost": 107
+  }
 }
