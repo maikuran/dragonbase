@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 29,
-    "xp": 2057,
-    "coins": 33,
-    "gems": 9,
-    "food": 15,
+    "level": 31,
+    "xp": 373,
+    "coins": 11,
+    "gems": 2,
+    "food": 7,
     "energy": 5,
     "energyAt": 1798108260777,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798601963905,
+    "arenaEnergyAt": 1798668900789,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798601893677,
-    "trophies": 1550,
+    "expeditionEnergyAt": 1798668817235,
+    "trophies": 1605,
     "giftedLevels": [
       2,
       3,
@@ -40,13 +40,27 @@
       26,
       27,
       28,
-      29
+      29,
+      30,
+      31
     ]
   },
   "inventory": {
     "eggs": [],
-    "potions": 1,
+    "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -56,11 +70,11 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 23,
+    "sigilTrinkets": 27,
     "sigils": {
-      "Common": 8,
+      "Common": 11,
       "Normal": 3,
-      "Hyper": 0,
+      "Hyper": 1,
       "Super": 0,
       "Extreme": 0
     },
@@ -69,12 +83,12 @@
       "guardian": 1,
       "vitality": 0,
       "swift": 0,
-      "elemental": 0,
+      "elemental": 1,
       "berserk": 0,
       "fortune": 4,
-      "recovery": 0,
-      "piercing": 1,
-      "resonance": 0,
+      "recovery": 1,
+      "piercing": 2,
+      "resonance": 1,
       "fortress": 2,
       "vampire": 2
     }
@@ -100,7 +114,7 @@
     }
   },
   "island": {
-    "habitat": 6,
+    "habitat": 7,
     "training": 5,
     "market": 4,
     "academy": 6,
@@ -116,17 +130,17 @@
       }
     },
     "farm": 10,
-    "farmAt": 1798602012210,
-    "coinAt": 1798601997218,
-    "coinFraction": 0.8466398999973501,
-    "farmStored": 0.4921466666666667,
+    "farmAt": 1798669001824,
+    "coinAt": 1798669001825,
+    "coinFraction": 0.5441546999966427,
+    "farmStored": 0.07385333333333333,
     "gemMine": 8,
     "tree": 1,
-    "mineAt": 1798597921860
+    "mineAt": 1798655521860
   },
   "progress": {
-    "wins": 129,
-    "battles": 130,
+    "wins": 139,
+    "battles": 140,
     "stageUnlocked": 49,
     "stageCleared": [
       1,
@@ -198,55 +212,55 @@
     ],
     "name": "うるるんほたて",
     "seasonSettled": false,
-    "trophies": 1550,
-    "updatedAt": 1798601983681
+    "trophies": 1594,
+    "updatedAt": 1798668930024
   },
   "quests": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "items": [
       {
-        "id": "battle",
-        "name": "バトルにかつ 4かい",
+        "id": "stage",
+        "name": "ステージをクリア 4かい",
         "goal": 4,
         "progress": 4,
-        "reward": 354,
-        "rewardType": "coins",
-        "claimed": true
-      },
-      {
-        "id": "pet",
-        "name": "ドラゴンをなでる 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 34,
-        "rewardType": "food",
-        "claimed": false
-      },
-      {
-        "id": "stage",
-        "name": "ステージをクリア 1かい",
-        "goal": 1,
-        "progress": 1,
-        "reward": 378,
+        "reward": 437,
         "rewardType": "coins",
         "claimed": true
       },
       {
         "id": "feed",
-        "name": "ドラゴンにえさをあげる 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 26,
+        "name": "ドラゴンにえさをあげる 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 24,
         "rewardType": "food",
         "claimed": true
       },
       {
+        "id": "arena",
+        "name": "アリーナでかつ 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 3,
+        "rewardType": "gems",
+        "claimed": true
+      },
+      {
         "id": "trinket",
-        "name": "トリンケットを入手 1こ",
-        "goal": 1,
-        "progress": 1,
+        "name": "トリンケットを入手 2こ",
+        "goal": 2,
+        "progress": 2,
         "reward": 4,
         "rewardType": "gems",
+        "claimed": true
+      },
+      {
+        "id": "battle",
+        "name": "バトルにかつ 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 162,
+        "rewardType": "coins",
         "claimed": true
       }
     ]
@@ -314,8 +328,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 23,
-      "xp": 859,
+      "level": 26,
+      "xp": 57,
       "skills": [
         "ancient",
         "light"
@@ -358,8 +372,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 25,
-      "xp": 304,
+      "level": 26,
+      "xp": 702,
       "skills": [
         "ancient",
         "light"
@@ -627,7 +641,27 @@
       "petting": {
         "date": "2026-12-30",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "fire"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-19",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
