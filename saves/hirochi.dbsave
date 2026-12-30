@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 38,
-    "xp": 2924,
-    "coins": 3,
+    "level": 40,
+    "xp": 1221,
+    "coins": 15,
     "gems": 3,
-    "food": 0,
+    "food": 17,
     "energy": 5,
     "energyAt": 1798010541937,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798589470418,
+    "arenaEnergyAt": 1798607940198,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798589336905,
-    "trophies": 2850,
+    "expeditionEnergyAt": 1798607994489,
+    "trophies": 2975,
     "giftedLevels": [
       2,
       3,
@@ -52,14 +52,16 @@
       35,
       36,
       37,
-      38
+      38,
+      39,
+      40
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 11,
-      "xp": 409,
+      "level": 17,
+      "xp": 224,
       "skills": [
         "fire"
       ],
@@ -248,20 +250,12 @@
       "elements": [
         "light"
       ],
-      "sigil": {
-        "type": "royal",
-        "rank": "Hyper"
-      },
+      "sigil": null,
       "petting": {
         "date": "2026-12-30",
         "count": 2
       },
-      "sigils": [
-        {
-          "type": "royal",
-          "rank": "Hyper"
-        }
-      ]
+      "sigils": []
     },
     {
       "id": "dragon-06",
@@ -330,7 +324,7 @@
     {
       "id": "dragon-61",
       "level": 30,
-      "xp": 1140,
+      "xp": 2073,
       "skills": [
         "ancient",
         "light",
@@ -412,7 +406,7 @@
         },
         {
           "type": "royal",
-          "rank": "Normal"
+          "rank": "Hyper"
         }
       ]
     },
@@ -431,8 +425,8 @@
       "owned": true,
       "trinketEnhancements": {
         "hp": 3,
-        "attack": 2,
-        "defense": 1
+        "attack": 3,
+        "defense": 2
       },
       "elements": [
         "fire"
@@ -692,7 +686,17 @@
       "petting": {
         "date": "2026-12-30",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-19",
@@ -706,17 +710,31 @@
       "petting": {
         "date": "2026-12-30",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-25",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "inventory": {
-    "eggs": [
-      {
-        "id": "dragon-25",
-        "level": 1,
-        "receivedAt": 1798589125923
-      }
-    ],
+    "eggs": [],
     "potions": 0,
     "trinkets": [
       {
@@ -734,46 +752,18 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 30,
+    "sigilTrinkets": 27,
     "sigils": {
       "Common": 12,
-      "Normal": 3,
+      "Normal": 4,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
     },
     "sigilTypes": {
-      "royal": 1,
+      "royal": 2,
       "guardian": 0,
       "vitality": 0,
       "swift": 1,
@@ -788,9 +778,9 @@
     }
   },
   "island": {
-    "habitat": 10,
+    "habitat": 11,
     "training": 4,
-    "market": 4,
+    "market": 5,
     "academy": 6,
     "temples": {
       "ice": {
@@ -821,19 +811,19 @@
         "level": 1
       }
     },
-    "farm": 6,
-    "farmAt": 1798589523596,
-    "coinAt": 1798589493599,
-    "coinFraction": 0.7692493999994916,
-    "farmStored": 0.9803200000000004,
+    "farm": 7,
+    "farmAt": 1798608061117,
+    "coinAt": 1798608031119,
+    "coinFraction": 0.3494375999990904,
+    "farmStored": 0.3757977777777846,
     "gemMine": 14,
     "tree": 6,
-    "treeAt": 1798589356205,
+    "treeAt": 1798600156205,
     "mineAt": 1798582156205
   },
   "progress": {
-    "wins": 211,
-    "battles": 217,
+    "wins": 221,
+    "battles": 227,
     "stageUnlocked": 72,
     "stageCleared": [
       1,
@@ -918,8 +908,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 2825,
-    "updatedAt": 1798589511246
+    "trophies": 2950,
+    "updatedAt": 1798607974500
   },
   "quests": {
     "day": "2026-12-30",
