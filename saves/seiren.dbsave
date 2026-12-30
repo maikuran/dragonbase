@@ -3,18 +3,18 @@
   "version": "1.2",
   "format": "DBSAVE",
   "player": {
-    "level": 41,
-    "xp": 651,
-    "coins": 36,
+    "level": 42,
+    "xp": 2896,
+    "coins": 0,
     "gems": 12,
     "food": 0,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798590498258,
+    "arenaEnergyAt": 1798608128045,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798590329407,
-    "trophies": 2988,
+    "expeditionEnergyAt": 1798608191969,
+    "trophies": 3113,
     "giftedLevels": [
       2,
       3,
@@ -55,14 +55,15 @@
       38,
       39,
       40,
-      41
+      41,
+      42
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 11,
-      "xp": 365,
+      "level": 16,
+      "xp": 422,
       "skills": [
         "fire"
       ],
@@ -607,9 +608,13 @@
     {
       "id": "dragon-65",
       "level": 20,
-      "xp": 46,
-      "skills": [],
-      "skillLevels": {},
+      "xp": 1237,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -768,7 +773,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "earth"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-29",
@@ -782,7 +797,37 @@
       "petting": {
         "date": "2026-12-30",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-76",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-31",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "inventory": {
@@ -794,7 +839,7 @@
         "quality": "normal"
       }
     ],
-    "sigilTrinkets": 9,
+    "sigilTrinkets": 22,
     "sigils": {
       "Common": 14,
       "Normal": 3,
@@ -837,18 +882,18 @@
       }
     },
     "farm": 13,
-    "farmAt": 1798590566206,
-    "coinAt": 1798590521205,
-    "coinFraction": 0.2111088999943629,
-    "farmStored": 1.0367511111111603,
-    "gemMine": 14,
+    "farmAt": 1798608269835,
+    "coinAt": 1798608239819,
+    "coinFraction": 0.7849565999941213,
+    "farmStored": 0.5669927777778466,
+    "gemMine": 15,
     "tree": 2,
-    "treeAt": 1798582607736,
+    "treeAt": 1798604207736,
     "mineAt": 1798582607736
   },
   "progress": {
-    "wins": 222,
-    "battles": 229,
+    "wins": 232,
+    "battles": 239,
     "stageUnlocked": 79,
     "stageCleared": [
       1,
@@ -950,8 +995,8 @@
     ],
     "name": "Seiren",
     "seasonSettled": false,
-    "trophies": 2963,
-    "updatedAt": 1798590526725
+    "trophies": 3088,
+    "updatedAt": 1798608152035
   },
   "quests": {
     "day": "2026-12-30",
@@ -1008,17 +1053,8 @@
     "dragon-61",
     "dragon-70"
   ],
-  "academyJob": {
-    "dragon": "dragon-65",
-    "element": "fire",
-    "level": 1,
-    "end": 1798590613574,
-    "cost": 105
-  },
-  "breedingJob": {
-    "id": "dragon-76",
-    "end": 1798594066863
-  },
+  "academyJob": null,
+  "breedingJob": null,
   "events": {
     "christmas2026": {
       "claimedDays": [
