@@ -1,6 +1,6 @@
 {
   "name": "Oures",
-  "trophies": 1729,
+  "trophies": 1748,
   "team": [
     {
       "id": "dragon-01",
@@ -27,28 +27,8 @@
       ]
     },
     {
-      "id": "dragon-02",
-      "level": 20,
-      "skills": {
-        "water": 2
-      },
-      "skillElements": [
-        "water"
-      ],
-      "sigil": {
-        "type": "recovery",
-        "rank": "Common"
-      },
-      "sigils": [
-        {
-          "type": "recovery",
-          "rank": "Common"
-        }
-      ]
-    },
-    {
       "id": "dragon-61",
-      "level": 20,
+      "level": 21,
       "skills": {
         "ancient": 2,
         "ice": 1,
@@ -73,7 +53,29 @@
           "rank": "Normal"
         }
       ]
+    },
+    {
+      "id": "dragon-16",
+      "level": 20,
+      "skills": {},
+      "skillElements": [
+        "ice"
+      ],
+      "sigil": {
+        "type": "swift",
+        "rank": "Common"
+      },
+      "sigils": [
+        {
+          "type": "swift",
+          "rank": "Common"
+        },
+        {
+          "type": "elemental",
+          "rank": "Common"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-29T07:04:36.457Z"
+  "updatedAt": "2026-12-30T23:20:54.284Z"
 }
