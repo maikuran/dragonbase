@@ -1,19 +1,19 @@
 {
   "game": "Dragon Battle",
-  "version": "1.2",
+  "version": "1.3",
   "format": "DBSAVE",
   "player": {
     "level": 41,
     "xp": 3308,
-    "coins": 103,
-    "gems": 1,
-    "food": 10,
+    "coins": 4148,
+    "gems": 0,
+    "food": 298,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798667283249,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798667332045,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798710483249,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798710532045,
     "trophies": 3026,
     "giftedLevels": [
       2,
@@ -336,7 +336,9 @@
         "light": 1,
         "ice": 1
       },
-      "masteries": {},
+      "masteries": {
+        "ancient": "Mass Leech"
+      },
       "trinkets": [],
       "owned": true,
       "trinketEnhancements": {
@@ -779,7 +781,7 @@
     ],
     "sigilTrinkets": 28,
     "sigils": {
-      "Common": 14,
+      "Common": 16,
       "Normal": 6,
       "Hyper": 0,
       "Super": 0,
@@ -789,14 +791,14 @@
       "royal": 2,
       "guardian": 0,
       "vitality": 1,
-      "swift": 2,
+      "swift": 3,
       "elemental": 3,
       "berserk": 0,
       "fortune": 4,
       "recovery": 1,
       "piercing": 1,
       "resonance": 3,
-      "fortress": 2,
+      "fortress": 3,
       "vampire": 1
     }
   },
@@ -835,14 +837,14 @@
       }
     },
     "farm": 7,
-    "farmAt": 1798667613085,
-    "coinAt": 1798667568058,
-    "coinFraction": 0.1694098999989162,
-    "farmStored": 1.8085999999999998,
-    "gemMine": 14,
+    "farmAt": 1798711631179,
+    "coinAt": 1798711585990,
+    "coinFraction": 0.41736069999842584,
+    "farmStored": 0.18103999999999998,
+    "gemMine": 3,
     "tree": 6,
-    "treeAt": 1798664956205,
-    "mineAt": 1798639756205
+    "treeAt": 1798708156205,
+    "mineAt": 1798668556205
   },
   "progress": {
     "wins": 231,
@@ -932,7 +934,7 @@
     "name": "Hirochi",
     "seasonSettled": false,
     "trophies": 3026,
-    "updatedAt": 1798667445135
+    "updatedAt": 1798667607949
   },
   "quests": {
     "day": "2026-12-31",
@@ -1025,11 +1027,5 @@
       "claimed": false
     }
   },
-  "masteryJob": {
-    "dragon": "dragon-61",
-    "element": "ancient",
-    "mastery": "Mass Leech",
-    "end": 1798710589728,
-    "cost": 2550
-  }
+  "masteryJob": null
 }
