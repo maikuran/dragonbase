@@ -1,0 +1,517 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japanese AI Assistant</title>
+<style>
+:root{
+  --bg:#f4f5f8;
+  --surface:#fff;
+  --text:#292d3a;
+  --muted:#777d8d;
+  --border:#e3e5eb;
+  --primary:#6264dc;
+  --soft:#eeeefa;
+  --user:#e8edff;
+}
+body.dark{
+  --bg:#17191f;
+  --surface:#22252e;
+  --text:#edf0f8;
+  --muted:#a0a6b5;
+  --border:#383c48;
+  --primary:#9294ff;
+  --soft:#34334d;
+  --user:#30374a;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:system-ui,-apple-system,sans-serif;
+  transition:background .2s,color .2s;
+}
+header{
+  height:66px;background:var(--surface);
+  border-bottom:1px solid var(--border);
+  padding:0 20px;display:flex;align-items:center;
+  justify-content:space-between;position:sticky;top:0;z-index:5;
+}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.5px}
+.header-right{display:flex;align-items:center;gap:12px}
+.status{font-size:12px;color:var(--muted)}
+.iconbtn{
+  background:var(--soft);color:var(--text);
+  border:1px solid var(--border);padding:9px 12px;
+}
+main{max-width:850px;margin:auto;padding:22px 16px 180px}
+.welcome{text-align:center;padding:65px 10px 35px}
+.welcome h1{font-size:29px;margin-bottom:10px}
+.welcome p{color:var(--muted)}
+#messages{display:flex;flex-direction:column;gap:23px}
+.message{display:flex;gap:12px}
+.avatar{
+  width:36px;height:36px;flex-shrink:0;border-radius:12px;
+  background:var(--soft);display:grid;place-items:center;
+  font-size:11px;font-weight:750;
+}
+.user .avatar{background:var(--user)}
+.content{
+  flex:1;white-space:pre-wrap;overflow-wrap:anywhere;
+  line-height:1.85;padding-top:5px;min-width:0;
+}
+.bottom{
+  position:fixed;bottom:0;left:0;right:0;
+  padding:14px;background:var(--bg);z-index:4;
+  border-top:1px solid var(--border);
+}
+.panel{
+  max-width:820px;margin:auto;background:var(--surface);
+  border:1px solid var(--border);border-radius:16px;padding:12px;
+}
+textarea{
+  width:100%;resize:vertical;border:1px solid var(--border);
+  background:var(--bg);color:var(--text);
+  border-radius:9px;padding:11px;font:inherit;outline:none;
+}
+#input{height:65px;border:0;background:transparent;resize:none}
+textarea:focus,select:focus{border-color:var(--primary)}
+.controls{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+button{
+  border:0;border-radius:9px;padding:10px 15px;
+  font-weight:650;cursor:pointer;font:inherit;
+}
+button:disabled{opacity:.4;cursor:not-allowed}
+.send{background:var(--primary);color:white}
+.stop{background:#fbe3e3;color:#a32e2e}
+.secondary{background:var(--soft);color:var(--text)}
+#progress{font-size:12px;color:var(--muted);padding:3px 5px 10px}
+.settings{
+  display:none;position:fixed;inset:0;z-index:10;
+  background:#0009;align-items:center;justify-content:center;
+  padding:15px;
+}
+.settings.open{display:flex}
+.settings-card{
+  background:var(--surface);color:var(--text);
+  border:1px solid var(--border);border-radius:17px;
+  width:min(550px,100%);max-height:90vh;overflow:auto;
+  padding:22px;
+}
+.settings-head{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-bottom:20px;
+}
+.settings-head h2{font-size:20px;margin:0}
+.field{margin-bottom:20px}
+.field label{
+  display:block;font-weight:700;font-size:13px;margin-bottom:8px;
+}
+.field small{display:block;color:var(--muted);margin-top:6px;line-height:1.5}
+select{
+  width:100%;padding:11px;border-radius:9px;
+  border:1px solid var(--border);background:var(--bg);
+  color:var(--text);font:inherit;
+}
+.toggle-row{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:13px 0;border-top:1px solid var(--border);
+}
+.toggle{
+  width:45px;height:25px;border-radius:20px;
+  background:#aaa;position:relative;cursor:pointer;
+}
+.toggle::after{
+  content:"";position:absolute;width:19px;height:19px;
+  background:white;border-radius:50%;top:3px;left:3px;
+  transition:.2s;
+}
+.toggle.active{background:var(--primary)}
+.toggle.active::after{left:23px}
+.settings-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:15px}
+.note{font-size:12px;color:var(--muted);line-height:1.6}
+@media(max-width:550px){
+  header{padding:0 12px}
+  .status{max-width:130px;text-align:right}
+  main{padding-left:12px;padding-right:12px}
+  .welcome{padding-top:38px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Japanese AI</div>
+  <div class="header-right">
+    <div class="status" id="status">未起動</div>
+    <button class="iconbtn" id="settingsBtn">設定</button>
+  </div>
+</header>
+
+<main>
+  <section class="welcome" id="welcome">
+    <h1>こんにちは。</h1>
+    <p>あなたのための日本語AIアシスタントです。</p>
+  </section>
+  <div id="messages"></div>
+</main>
+
+<div class="bottom">
+  <div class="panel">
+    <div id="progress">AIを起動してください。</div>
+    <textarea id="input" placeholder="メッセージを入力..." disabled></textarea>
+    <div class="controls">
+      <div>
+        <button class="secondary" id="load">AIを起動</button>
+        <button class="secondary" id="clear">履歴削除</button>
+      </div>
+      <div>
+        <button class="stop" id="stop" disabled>停止</button>
+        <button class="send" id="send" disabled>送信</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 設定画面 -->
+<div class="settings" id="settings">
+  <div class="settings-card">
+    <div class="settings-head">
+      <h2>AI設定</h2>
+      <button class="secondary" id="closeSettings">閉じる</button>
+    </div>
+
+    <div class="field">
+      <label for="model">AIモデル</label>
+      <select id="model">
+        <option value="Qwen2.5-0.5B-Instruct-q4f16_1-MLC">Qwen2.5 0.5B - 軽量</option>
+        <option value="Qwen2.5-1.5B-Instruct-q4f16_1-MLC">Qwen2.5 1.5B - バランス</option>
+        <option value="Qwen2.5-3B-Instruct-q4f16_1-MLC" selected>Qwen2.5 3B - 高品質</option>
+      </select>
+      <small>モデルを変更すると、新しいモデルのダウンロードが必要です。</small>
+    </div>
+
+    <div class="field">
+      <label for="personality">AIの性格</label>
+      <select id="personality">
+        <option value="friendly">親切で優しい</option>
+        <option value="formal" selected>礼儀正しく丁寧</option>
+        <option value="intellectual">知的で論理的</option>
+        <option value="cheerful">明るく元気</option>
+        <option value="calm">冷静で落ち着いている</option>
+        <option value="concise">簡潔で要点重視</option>
+        <option value="custom">自由設定</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="customPersonality">性格の追加設定</label>
+      <textarea id="customPersonality" rows="3"
+        placeholder="例：親しみやすく、説明が上手で、少しユーモアがあります。"></textarea>
+      <small>性格の指定を追加できます。</small>
+    </div>
+
+    <div class="field">
+      <label for="systemPrompt">システムプロンプト</label>
+      <textarea id="systemPrompt" rows="6"
+        placeholder="AIの役割や回答ルールを指定してください。"></textarea>
+      <small>性格設定とは別に、AIの基本的な役割やルールを設定できます。</small>
+    </div>
+
+    <div class="toggle-row">
+      <div>
+        <strong>ダークモード</strong>
+        <div class="note">画面を暗い配色にします。</div>
+      </div>
+      <div class="toggle" id="darkToggle" role="switch"
+        aria-label="ダークモード" aria-checked="false" tabindex="0"></div>
+    </div>
+
+    <div class="settings-actions">
+      <button class="secondary" id="resetSettings">初期設定に戻す</button>
+      <button class="send" id="saveSettings">設定を保存</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+"use strict";
+
+const $=id=>document.getElementById(id);
+
+const defaultPrompt=
+`あなたは日本語で会話するAIアシスタントです。
+自然で読みやすい日本語を使用してください。
+基本的に丁寧語（です・ます調）で話してください。
+質問に直接答え、必要以上に長くしないでください。
+知らない情報を推測で断定しないでください。`;
+
+const personalities={
+  friendly:"親切で優しく、相手に寄り添う性格です。",
+  formal:"礼儀正しく、落ち着いた丁寧な性格です。",
+  intellectual:"知的で論理的です。理由や根拠を大切にします。",
+  cheerful:"明るく元気で、前向きな性格です。",
+  calm:"冷静で穏やかです。感情的にならずに回答します。",
+  concise:"簡潔で要点を重視します。無駄な説明を避けます。",
+  custom:"ユーザーが指定した性格を優先してください。"
+};
+
+let engine=null;
+let history=[];
+let busy=false;
+let loading=false;
+let abortController=null;
+let selectedModel=$("model").value;
+
+function setStatus(s){$("status").textContent=s}
+function setProgress(s){$("progress").textContent=s}
+
+function addMessage(role,value=""){
+  $("welcome").style.display="none";
+  const div=document.createElement("div");
+  div.className="message "+role;
+  const avatar=document.createElement("div");
+  avatar.className="avatar";
+  avatar.textContent=role==="user"?"YOU":"AI";
+  const content=document.createElement("div");
+  content.className="content";
+  content.textContent=value;
+  div.append(avatar,content);
+  $("messages").appendChild(div);
+  window.scrollTo(0,document.body.scrollHeight);
+  return content;
+}
+
+function getSystemPrompt(){
+  const key=$("personality").value;
+  const personality=personalities[key]||personalities.formal;
+  const extra=$("customPersonality").value.trim();
+  const custom=$("systemPrompt").value.trim();
+
+  return [
+    defaultPrompt,
+    "【性格】",
+    personality,
+    extra ? "【追加の性格設定】\n"+extra : "",
+    custom ? "【追加のシステム指示】\n"+custom : ""
+  ].filter(Boolean).join("\n\n");
+}
+
+async function loadAI(){
+  if(engine||loading)return;
+
+  loading=true;
+  $("load").disabled=true;
+  setStatus("準備中");
+  setProgress("WebGPUを確認しています...");
+
+  try{
+    if(!navigator.gpu){
+      throw new Error("WebGPUが利用できません。対応ブラウザを使用してください。");
+    }
+
+    const webllm=await import("https://esm.sh/@mlc-ai/web-llm");
+
+    setProgress("モデルをダウンロード・読み込み中...");
+
+    engine=await webllm.CreateMLCEngine(selectedModel,{
+      initProgressCallback(info){
+        setProgress(info.text||"モデルを準備しています...");
+      }
+    });
+
+    setStatus("準備完了");
+    setProgress("AIの準備ができました。");
+    $("input").disabled=false;
+    $("send").disabled=false;
+    $("model").disabled=true;
+    $("input").focus();
+
+  }catch(e){
+    console.error(e);
+    engine=null;
+    setStatus("読み込みエラー");
+    setProgress("エラー: "+e.message);
+    $("load").disabled=false;
+  }finally{
+    loading=false;
+  }
+}
+
+async function sendMessage(){
+  const prompt=$("input").value.trim();
+  if(!prompt||!engine||busy)return;
+
+  $("input").value="";
+  addMessage("user",prompt);
+  history.push({role:"user",content:prompt});
+
+  const output=addMessage("assistant");
+  busy=true;
+  abortController=new AbortController();
+
+  $("send").disabled=true;
+  $("stop").disabled=false;
+  setProgress("回答を生成しています...");
+
+  let answer="";
+
+  try{
+    const stream=await engine.chat.completions.create({
+      messages:[
+        {role:"system",content:getSystemPrompt()},
+        ...history
+      ],
+      temperature:0.7,
+      max_tokens:1024,
+      stream:true
+    });
+
+    for await(const chunk of stream){
+      if(abortController.signal.aborted)break;
+
+      const delta=chunk.choices?.[0]?.delta?.content||"";
+      if(delta){
+        answer+=delta;
+        output.textContent=answer;
+        window.scrollTo(0,document.body.scrollHeight);
+      }
+    }
+
+    if(answer){
+      history.push({role:"assistant",content:answer});
+    }
+
+    setProgress(abortController.signal.aborted?
+      "生成を停止しました。":"回答完了");
+
+  }catch(e){
+    console.error(e);
+    if(answer){
+      history.push({role:"assistant",content:answer});
+    }else{
+      history.pop();
+      output.textContent="回答の生成に失敗しました。";
+    }
+    setProgress("生成エラー");
+
+  }finally{
+    busy=false;
+    abortController=null;
+    $("send").disabled=false;
+    $("stop").disabled=true;
+    $("input").focus();
+  }
+}
+
+function applyDark(enabled){
+  document.body.classList.toggle("dark",enabled);
+  $("darkToggle").classList.toggle("active",enabled);
+  $("darkToggle").setAttribute("aria-checked",String(enabled));
+}
+
+function openSettings(){
+  $("settings").classList.add("open");
+}
+function closeSettings(){
+  $("settings").classList.remove("open");
+}
+
+$("settingsBtn").addEventListener("click",openSettings);
+$("closeSettings").addEventListener("click",closeSettings);
+
+$("settings").addEventListener("click",e=>{
+  if(e.target===$("settings"))closeSettings();
+});
+
+function toggleDark(){
+  applyDark(!$("darkToggle").classList.contains("active"));
+}
+$("darkToggle").addEventListener("click",toggleDark);
+$("darkToggle").addEventListener("keydown",e=>{
+  if(e.key==="Enter"||e.key===" "){
+    e.preventDefault();
+    toggleDark();
+  }
+});
+
+$("saveSettings").addEventListener("click",()=>{
+  const newModel=$("model").value;
+
+  if(engine&&newModel!==selectedModel){
+    $("model").value=selectedModel;
+    setProgress("モデルを変更するにはページを再読み込みしてから選び直してください。");
+    return;
+  }
+
+  selectedModel=newModel;
+  const settings={
+    model:selectedModel,
+    personality:$("personality").value,
+    extra:$("customPersonality").value,
+    prompt:$("systemPrompt").value,
+    dark:$("darkToggle").classList.contains("active")
+  };
+
+  try{
+    localStorage.setItem("japanese-ai-settings",JSON.stringify(settings));
+  }catch(e){console.warn("設定を保存できませんでした",e)}
+
+  closeSettings();
+  setProgress("設定を保存しました。次の回答から反映されます。");
+});
+
+$("resetSettings").addEventListener("click",()=>{
+  $("model").value="Qwen2.5-3B-Instruct-q4f16_1-MLC";
+  $("personality").value="formal";
+  $("customPersonality").value="";
+  $("systemPrompt").value="";
+  applyDark(false);
+});
+
+function restoreSettings(){
+  try{
+    const s=JSON.parse(localStorage.getItem("japanese-ai-settings")||"null");
+    if(!s)return;
+    if(s.model)$("model").value=s.model;
+    if(s.personality)$("personality").value=s.personality;
+    $("customPersonality").value=s.extra||"";
+    $("systemPrompt").value=s.prompt||"";
+    applyDark(!!s.dark);
+    selectedModel=$("model").value;
+  }catch(e){console.warn(e)}
+}
+
+$("load").addEventListener("click",loadAI);
+$("send").addEventListener("click",sendMessage);
+
+$("input").addEventListener("keydown",e=>{
+  if(e.key==="Enter"&&!e.shiftKey){
+    e.preventDefault();
+    sendMessage();
+  }
+});
+
+$("stop").addEventListener("click",()=>{
+  if(abortController){
+    abortController.abort();
+    setProgress("停止しています...");
+  }
+});
+
+$("clear").addEventListener("click",()=>{
+  if(busy)return;
+  history=[];
+  $("messages").replaceChildren();
+  $("welcome").style.display="";
+  setProgress("会話履歴を削除しました。");
+});
+
+restoreSettings();
+
+})();
+</script>
+</body>
+</html>
