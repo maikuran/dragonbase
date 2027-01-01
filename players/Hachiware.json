@@ -1,34 +1,10 @@
 {
   "name": "Hachiware",
-  "trophies": 2378,
+  "trophies": 2261,
   "team": [
     {
-      "id": "dragon-01",
-      "level": 20,
-      "skills": {
-        "fire": 1
-      },
-      "skillElements": [
-        "fire"
-      ],
-      "sigil": {
-        "type": "fortress",
-        "rank": "Normal"
-      },
-      "sigils": [
-        {
-          "type": "fortress",
-          "rank": "Normal"
-        },
-        {
-          "type": "fortress",
-          "rank": "Normal"
-        }
-      ]
-    },
-    {
       "id": "dragon-61",
-      "level": 24,
+      "level": 22,
       "skills": {
         "ancient": 5,
         "ice": 1,
@@ -56,7 +32,7 @@
     },
     {
       "id": "dragon-70",
-      "level": 23,
+      "level": 22,
       "skills": {
         "ancient": 2,
         "light": 2
@@ -79,7 +55,33 @@
           "rank": "Common"
         }
       ]
+    },
+    {
+      "id": "dragon-71",
+      "level": 15,
+      "skills": {
+        "ancient": 1
+      },
+      "skillElements": [
+        "ancient",
+        "wind",
+        "thunder"
+      ],
+      "sigil": {
+        "type": "fortress",
+        "rank": "Normal"
+      },
+      "sigils": [
+        {
+          "type": "fortress",
+          "rank": "Normal"
+        },
+        {
+          "type": "elemental",
+          "rank": "Common"
+        }
+      ]
     }
   ],
-  "updatedAt": "2026-12-30T02:15:15.786Z"
+  "updatedAt": "2027-01-01T10:59:24.832Z"
 }
