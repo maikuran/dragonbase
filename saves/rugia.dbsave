@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 31,
-    "xp": 611,
-    "coins": 756,
-    "gems": 13,
-    "food": 3,
+    "level": 32,
+    "xp": 2103,
+    "coins": 6,
+    "gems": 0,
+    "food": 1,
     "energy": 5,
     "energyAt": 1798084281751,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798668713371,
+    "arenaEnergyAt": 1798800530300,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798668574112,
-    "trophies": 1869,
+    "expeditionEnergyAt": 1798800403253,
+    "trophies": 1909,
     "giftedLevels": [
       2,
       3,
@@ -42,7 +42,8 @@
       28,
       29,
       30,
-      31
+      31,
+      32
     ]
   },
   "inventory": {
@@ -52,68 +53,12 @@
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
       }
     ],
-    "sigilTrinkets": 10,
+    "sigilTrinkets": 8,
     "sigils": {
-      "Common": 15,
-      "Normal": 1,
+      "Common": 17,
+      "Normal": 0,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
@@ -127,7 +72,7 @@
       "berserk": 0,
       "fortune": 1,
       "recovery": 0,
-      "piercing": 4,
+      "piercing": 5,
       "resonance": 1,
       "fortress": 3,
       "vampire": 1
@@ -145,7 +90,7 @@
       ]
     },
     "iruDragon2027": {
-      "claimed": false
+      "claimed": true
     },
     "ivikkeArena": {
       "sacrificeLog": [],
@@ -170,20 +115,26 @@
       },
       "wood": {
         "level": 1
+      },
+      "wind": {
+        "level": 1
+      },
+      "thunder": {
+        "level": 1
       }
     },
     "farm": 9,
-    "farmAt": 1798668784869,
-    "coinAt": 1798668754869,
-    "coinFraction": 0.04741639999484448,
-    "farmStored": 0.6749172222222222,
-    "gemMine": 9,
+    "farmAt": 1798800822403,
+    "coinAt": 1798800777380,
+    "coinFraction": 0.18025389999453623,
+    "farmStored": 1.9924583333333334,
+    "gemMine": 3,
     "tree": 3,
     "mineAt": 1798660321681
   },
   "progress": {
-    "wins": 150,
-    "battles": 155,
+    "wins": 160,
+    "battles": 165,
     "stageUnlocked": 50,
     "stageCleared": [
       1,
@@ -250,52 +201,46 @@
   },
   "arena": {
     "team": [
-      "dragon-01",
       "dragon-61",
-      "dragon-62"
+      "dragon-62",
+      "dragon-71"
     ],
     "name": "Rugia",
-    "seasonSettled": false,
-    "trophies": 1869,
-    "updatedAt": 1798668748264
+    "seasonSettled": true,
+    "trophies": 1909,
+    "updatedAt": 1798800595551,
+    "seasonChecking": false,
+    "ancientGift": true,
+    "reward": "ウペリドラゴン"
   },
   "quests": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "items": [
       {
-        "id": "battle",
-        "name": "バトルにかつ 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 238,
-        "rewardType": "coins",
-        "claimed": true
-      },
-      {
-        "id": "arena",
-        "name": "アリーナでかつ 2かい",
+        "id": "trinket",
+        "name": "トリンケットを入手 2こ",
         "goal": 2,
         "progress": 2,
-        "reward": 5,
+        "reward": 2,
         "rewardType": "gems",
         "claimed": true
       },
       {
         "id": "pet",
-        "name": "ドラゴンをなでる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 35,
+        "name": "ドラゴンをなでる 4かい",
+        "goal": 4,
+        "progress": 4,
+        "reward": 32,
         "rewardType": "food",
         "claimed": true
       },
       {
-        "id": "trinket",
-        "name": "トリンケットを入手 1こ",
-        "goal": 1,
-        "progress": 1,
-        "reward": 2,
-        "rewardType": "gems",
+        "id": "battle",
+        "name": "バトルにかつ 6かい",
+        "goal": 6,
+        "progress": 6,
+        "reward": 225,
+        "rewardType": "coins",
         "claimed": true
       },
       {
@@ -303,7 +248,16 @@
         "name": "のうじょうからえさをうけとる 1かい",
         "goal": 1,
         "progress": 1,
-        "reward": 44,
+        "reward": 59,
+        "rewardType": "food",
+        "claimed": true
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 62,
         "rewardType": "food",
         "claimed": true
       }
@@ -332,21 +286,17 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "count": 2
       },
       "sigils": [
-        {
-          "type": "fortune",
-          "rank": "Normal"
-        },
         {
           "type": "piercing",
           "rank": "Normal"
         }
       ],
       "sigil": {
-        "type": "fortune",
+        "type": "piercing",
         "rank": "Normal"
       }
     },
@@ -368,7 +318,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-29",
+        "date": "2027-01-01",
         "count": 2
       },
       "sigils": [],
@@ -376,8 +326,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 22,
-      "xp": 403,
+      "level": 23,
+      "xp": 22,
       "skills": [
         "ancient",
         "ice",
@@ -406,7 +356,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "count": 2
       },
       "sigils": [
@@ -1025,7 +975,17 @@
       "petting": {
         "date": "2026-12-31",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-43",
@@ -1039,17 +999,88 @@
       "petting": {
         "date": "2026-12-31",
         "count": 2
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-71",
+      "level": 16,
+      "xp": 637,
+      "skills": [
+        "ancient",
+        "wind"
+      ],
+      "skillLevels": {
+        "ancient": 1,
+        "wind": 1
+      },
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "sigils": [
+        {
+          "type": "fortune",
+          "rank": "Normal"
+        },
+        {
+          "type": "berserk",
+          "rank": "Normal"
+        }
+      ],
+      "sigil": {
+        "type": "fortune",
+        "rank": "Normal"
+      },
+      "trinketEnhancements": {
+        "hp": 3,
+        "attack": 1,
+        "defense": 0
       }
+    },
+    {
+      "id": "dragon-59",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-44",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
-    "dragon-01",
     "dragon-61",
-    "dragon-62"
+    "dragon-62",
+    "dragon-71"
   ],
   "game": "Dragon Battle",
-  "version": "1.2",
+  "version": "1.3",
   "format": "DBSAVE",
-  "academyJob": null,
+  "academyJob": {
+    "dragon": "dragon-71",
+    "element": "thunder",
+    "level": 1,
+    "end": 1798800905895,
+    "cost": 105
+  },
   "breedingJob": null
 }
