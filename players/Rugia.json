@@ -3,30 +3,6 @@
   "trophies": 1909,
   "team": [
     {
-      "id": "dragon-01",
-      "level": 20,
-      "skills": {
-        "fire": 2
-      },
-      "skillElements": [
-        "fire"
-      ],
-      "sigil": {
-        "type": "fortune",
-        "rank": "Normal"
-      },
-      "sigils": [
-        {
-          "type": "fortune",
-          "rank": "Normal"
-        },
-        {
-          "type": "piercing",
-          "rank": "Normal"
-        }
-      ]
-    },
-    {
       "id": "dragon-61",
       "level": 23,
       "skills": {
@@ -77,7 +53,34 @@
           "rank": "Hyper"
         }
       ]
+    },
+    {
+      "id": "dragon-71",
+      "level": 16,
+      "skills": {
+        "ancient": 1,
+        "wind": 1
+      },
+      "skillElements": [
+        "ancient",
+        "wind",
+        "thunder"
+      ],
+      "sigil": {
+        "type": "fortune",
+        "rank": "Normal"
+      },
+      "sigils": [
+        {
+          "type": "fortune",
+          "rank": "Normal"
+        },
+        {
+          "type": "berserk",
+          "rank": "Normal"
+        }
+      ]
     }
   ],
-  "updatedAt": "2027-01-01T10:49:39.480Z"
+  "updatedAt": "2027-01-01T10:53:37.416Z"
 }
