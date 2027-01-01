@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 28,
-    "xp": 367,
-    "coins": 5,
-    "gems": 2,
-    "food": 15,
+    "level": 29,
+    "xp": 2147,
+    "coins": 4,
+    "gems": 11,
+    "food": 7,
     "energy": 5,
     "energyAt": 1798084917060,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798668396813,
+    "arenaEnergyAt": 1798800086805,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798668233969,
-    "trophies": 1338,
+    "expeditionEnergyAt": 1798800128985,
+    "trophies": 1378,
     "giftedLevels": [
       2,
       3,
@@ -39,7 +39,8 @@
       25,
       26,
       27,
-      28
+      28,
+      29
     ]
   },
   "inventory": {
@@ -52,6 +53,10 @@
     ],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -132,7 +137,7 @@
       ]
     },
     "iruDragon2027": {
-      "claimed": false
+      "claimed": true
     },
     "ivikkeArena": {
       "sacrificeLog": [],
@@ -154,20 +159,26 @@
       },
       "light": {
         "level": 1
+      },
+      "wind": {
+        "level": 1
+      },
+      "thunder": {
+        "level": 1
       }
     },
     "farm": 9,
-    "farmAt": 1798668454776,
-    "coinAt": 1798668409774,
-    "coinFraction": 0.8962311999965671,
-    "farmStored": 0.8680772222222224,
-    "gemMine": 8,
+    "farmAt": 1798800229823,
+    "coinAt": 1798800169826,
+    "coinFraction": 0.5300740999962965,
+    "farmStored": 0.2891411111111111,
+    "gemMine": 3,
     "tree": 1,
     "mineAt": 1798660970277
   },
   "progress": {
-    "wins": 123,
-    "battles": 128,
+    "wins": 133,
+    "battles": 138,
     "stageUnlocked": 49,
     "stageCleared": [
       1,
@@ -238,57 +249,60 @@
       "dragon-70"
     ],
     "name": "リーナさま",
-    "seasonSettled": false,
-    "trophies": 1330,
-    "updatedAt": 1798668430236
+    "seasonSettled": true,
+    "trophies": 1370,
+    "updatedAt": 1798800110998,
+    "seasonChecking": false,
+    "ancientGift": true,
+    "reward": "ウペリドラゴン"
   },
   "quests": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "items": [
       {
-        "id": "feed",
-        "name": "ドラゴンにえさをあげる 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 34,
-        "rewardType": "food",
-        "claimed": true
-      },
-      {
         "id": "pet",
-        "name": "ドラゴンをなでる 4かい",
-        "goal": 4,
-        "progress": 4,
-        "reward": 54,
+        "name": "ドラゴンをなでる 3かい",
+        "goal": 3,
+        "progress": 0,
+        "reward": 62,
         "rewardType": "food",
-        "claimed": true
+        "claimed": false
       },
       {
-        "id": "battle",
-        "name": "バトルにかつ 6かい",
-        "goal": 6,
-        "progress": 6,
-        "reward": 313,
-        "rewardType": "coins",
-        "claimed": true
-      },
-      {
-        "id": "trinket",
-        "name": "トリンケットを入手 2こ",
-        "goal": 2,
-        "progress": 2,
-        "reward": 7,
+        "id": "arena",
+        "name": "アリーナでかつ 1かい",
+        "goal": 1,
+        "progress": 1,
+        "reward": 9,
         "rewardType": "gems",
         "claimed": true
       },
       {
+        "id": "stage",
+        "name": "ステージをクリア 4かい",
+        "goal": 4,
+        "progress": 4,
+        "reward": 490,
+        "rewardType": "coins",
+        "claimed": true
+      },
+      {
         "id": "farm",
-        "name": "のうじょうからえさをうけとる 2かい",
-        "goal": 2,
+        "name": "のうじょうからえさをうけとる 1かい",
+        "goal": 1,
         "progress": 1,
-        "reward": 74,
+        "reward": 63,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
+      },
+      {
+        "id": "feed",
+        "name": "ドラゴンにえさをあげる 5かい",
+        "goal": 5,
+        "progress": 5,
+        "reward": 55,
+        "rewardType": "food",
+        "claimed": true
       }
     ]
   },
@@ -886,6 +900,26 @@
         "date": "2026-12-31",
         "count": 2
       }
+    },
+    {
+      "id": "dragon-71",
+      "level": 15,
+      "xp": 626,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-59",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
@@ -894,7 +928,7 @@
     "dragon-70"
   ],
   "game": "Dragon Battle",
-  "version": "1.2",
+  "version": "1.3",
   "format": "DBSAVE",
   "academyJob": null,
   "breedingJob": null
