@@ -57,13 +57,13 @@
       ]
     },
     {
-      "id": "dragon-65",
-      "level": 20,
-      "skills": {
-        "fire": 2
-      },
+      "id": "dragon-71",
+      "level": 16,
+      "skills": {},
       "skillElements": [
-        "fire"
+        "ancient",
+        "wind",
+        "thunder"
       ],
       "sigil": {
         "type": "royal",
@@ -81,5 +81,5 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-01T00:16:53.000Z"
+  "updatedAt": "2027-01-01T00:19:15.313Z"
 }
