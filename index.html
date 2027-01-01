@@ -4,514 +4,704 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Japanese AI Assistant</title>
+<title>Japanese AI</title>
 <style>
 :root{
-  --bg:#f4f5f8;
-  --surface:#fff;
-  --text:#292d3a;
-  --muted:#777d8d;
-  --border:#e3e5eb;
-  --primary:#6264dc;
-  --soft:#eeeefa;
-  --user:#e8edff;
+--bg:#f4f5f8;--surface:#fff;--text:#292d3a;
+--muted:#7b8190;--border:#e3e5eb;
+--primary:#6264dc;--soft:#eeeefa;--user:#e8edff;
 }
 body.dark{
-  --bg:#17191f;
-  --surface:#22252e;
-  --text:#edf0f8;
-  --muted:#a0a6b5;
-  --border:#383c48;
-  --primary:#9294ff;
-  --soft:#34334d;
-  --user:#30374a;
+--bg:#17191f;--surface:#22252e;--text:#edf0f8;
+--muted:#a0a6b5;--border:#383c48;
+--primary:#9294ff;--soft:#34334d;--user:#30374a;
 }
 *{box-sizing:border-box}
-body{
-  margin:0;background:var(--bg);color:var(--text);
-  font-family:system-ui,-apple-system,sans-serif;
-  transition:background .2s,color .2s;
-}
-header{
-  height:66px;background:var(--surface);
-  border-bottom:1px solid var(--border);
-  padding:0 20px;display:flex;align-items:center;
-  justify-content:space-between;position:sticky;top:0;z-index:5;
-}
-.logo{font-weight:800;font-size:19px;letter-spacing:-.5px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;transition:.2s}
+header{height:64px;background:var(--surface);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;padding:0 20px;position:sticky;top:0;z-index:5}
+.logo{font-size:19px;font-weight:800}
 .header-right{display:flex;align-items:center;gap:12px}
 .status{font-size:12px;color:var(--muted)}
-.iconbtn{
-  background:var(--soft);color:var(--text);
-  border:1px solid var(--border);padding:9px 12px;
-}
-main{max-width:850px;margin:auto;padding:22px 16px 180px}
+button{border:0;border-radius:9px;padding:10px 14px;font:inherit;font-weight:650;cursor:pointer}
+button:disabled{opacity:.4;cursor:not-allowed}
+.primary{background:var(--primary);color:white}
+.secondary{background:var(--soft);color:var(--text)}
+.danger{background:#fce5e5;color:#a32e2e}
+main{max-width:850px;margin:auto;padding:24px 16px 180px}
 .welcome{text-align:center;padding:65px 10px 35px}
-.welcome h1{font-size:29px;margin-bottom:10px}
+.welcome h1{font-size:29px}
 .welcome p{color:var(--muted)}
 #messages{display:flex;flex-direction:column;gap:23px}
 .message{display:flex;gap:12px}
-.avatar{
-  width:36px;height:36px;flex-shrink:0;border-radius:12px;
-  background:var(--soft);display:grid;place-items:center;
-  font-size:11px;font-weight:750;
-}
+.avatar{width:36px;height:36px;flex-shrink:0;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:11px;font-weight:800}
 .user .avatar{background:var(--user)}
-.content{
-  flex:1;white-space:pre-wrap;overflow-wrap:anywhere;
-  line-height:1.85;padding-top:5px;min-width:0;
-}
-.bottom{
-  position:fixed;bottom:0;left:0;right:0;
-  padding:14px;background:var(--bg);z-index:4;
-  border-top:1px solid var(--border);
-}
-.panel{
-  max-width:820px;margin:auto;background:var(--surface);
-  border:1px solid var(--border);border-radius:16px;padding:12px;
-}
-textarea{
-  width:100%;resize:vertical;border:1px solid var(--border);
-  background:var(--bg);color:var(--text);
-  border-radius:9px;padding:11px;font:inherit;outline:none;
-}
+.content{flex:1;min-width:0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.85;padding-top:5px}
+.bottom{position:fixed;bottom:0;left:0;right:0;padding:14px;background:var(--bg);z-index:4;border-top:1px solid var(--border)}
+.panel{max-width:820px;margin:auto;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:12px}
+textarea,input,select{width:100%;padding:11px;border:1px solid var(--border);border-radius:9px;background:var(--bg);color:var(--text);font:inherit;outline:none}
+textarea{resize:vertical}
 #input{height:65px;border:0;background:transparent;resize:none}
-textarea:focus,select:focus{border-color:var(--primary)}
 .controls{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
-button{
-  border:0;border-radius:9px;padding:10px 15px;
-  font-weight:650;cursor:pointer;font:inherit;
-}
-button:disabled{opacity:.4;cursor:not-allowed}
-.send{background:var(--primary);color:white}
-.stop{background:#fbe3e3;color:#a32e2e}
-.secondary{background:var(--soft);color:var(--text)}
 #progress{font-size:12px;color:var(--muted);padding:3px 5px 10px}
-.settings{
-  display:none;position:fixed;inset:0;z-index:10;
-  background:#0009;align-items:center;justify-content:center;
-  padding:15px;
-}
-.settings.open{display:flex}
-.settings-card{
-  background:var(--surface);color:var(--text);
-  border:1px solid var(--border);border-radius:17px;
-  width:min(550px,100%);max-height:90vh;overflow:auto;
-  padding:22px;
-}
-.settings-head{
-  display:flex;align-items:center;justify-content:space-between;
-  margin-bottom:20px;
-}
-.settings-head h2{font-size:20px;margin:0}
-.field{margin-bottom:20px}
-.field label{
-  display:block;font-weight:700;font-size:13px;margin-bottom:8px;
-}
-.field small{display:block;color:var(--muted);margin-top:6px;line-height:1.5}
-select{
-  width:100%;padding:11px;border-radius:9px;
-  border:1px solid var(--border);background:var(--bg);
-  color:var(--text);font:inherit;
-}
-.toggle-row{
-  display:flex;align-items:center;justify-content:space-between;
-  padding:13px 0;border-top:1px solid var(--border);
-}
-.toggle{
-  width:45px;height:25px;border-radius:20px;
-  background:#aaa;position:relative;cursor:pointer;
-}
-.toggle::after{
-  content:"";position:absolute;width:19px;height:19px;
-  background:white;border-radius:50%;top:3px;left:3px;
-  transition:.2s;
-}
+.modal{display:none;position:fixed;inset:0;background:#0009;z-index:20;align-items:center;justify-content:center;padding:12px}
+.modal.open{display:flex}
+.modal-card{width:min(590px,100%);max-height:92vh;overflow-y:auto;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:17px;padding:21px}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.modal-head h2{margin:0;font-size:20px}
+.field{margin-bottom:17px}
+.field label{display:block;font-size:13px;font-weight:750;margin-bottom:7px}
+.field small,.hint{display:block;color:var(--muted);font-size:12px;line-height:1.6;margin-top:5px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+.actions button{flex:1}
+.separator{border:0;border-top:1px solid var(--border);margin:20px 0}
+.toggle-row{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.toggle{width:46px;height:25px;border-radius:20px;background:#999;position:relative;cursor:pointer}
+.toggle:after{content:"";position:absolute;left:3px;top:3px;width:19px;height:19px;background:white;border-radius:50%;transition:.2s}
 .toggle.active{background:var(--primary)}
-.toggle.active::after{left:23px}
-.settings-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:15px}
-.note{font-size:12px;color:var(--muted);line-height:1.6}
-@media(max-width:550px){
-  header{padding:0 12px}
-  .status{max-width:130px;text-align:right}
-  main{padding-left:12px;padding-right:12px}
-  .welcome{padding-top:38px}
-}
+.toggle.active:after{left:24px}
+.model-info{padding:11px;border:1px solid var(--border);border-radius:10px;background:var(--bg);font-size:12px;color:var(--muted);line-height:1.6;margin-top:8px}
+@media(max-width:550px){header{padding:0 12px}.status{max-width:100px;text-align:right}main{padding:15px 12px 190px}.welcome{padding-top:40px}.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">Japanese AI</div>
-  <div class="header-right">
-    <div class="status" id="status">未起動</div>
-    <button class="iconbtn" id="settingsBtn">設定</button>
-  </div>
+<div class="logo">Japanese AI</div>
+<div class="header-right">
+<span class="status" id="status">未起動</span>
+<button class="secondary" id="settingsBtn">設定</button>
+</div>
 </header>
 
 <main>
-  <section class="welcome" id="welcome">
-    <h1>こんにちは。</h1>
-    <p>あなたのための日本語AIアシスタントです。</p>
-  </section>
-  <div id="messages"></div>
+<section class="welcome" id="welcome">
+<h1>こんにちは。</h1>
+<p>あなたのための日本語AIアシスタントです。</p>
+</section>
+<div id="messages"></div>
 </main>
 
 <div class="bottom">
-  <div class="panel">
-    <div id="progress">AIを起動してください。</div>
-    <textarea id="input" placeholder="メッセージを入力..." disabled></textarea>
-    <div class="controls">
-      <div>
-        <button class="secondary" id="load">AIを起動</button>
-        <button class="secondary" id="clear">履歴削除</button>
-      </div>
-      <div>
-        <button class="stop" id="stop" disabled>停止</button>
-        <button class="send" id="send" disabled>送信</button>
-      </div>
-    </div>
-  </div>
+<div class="panel">
+<div id="progress">AIモデルを読み込んでください。</div>
+<textarea id="input" placeholder="メッセージを入力..." disabled></textarea>
+<div class="controls">
+<div>
+<button class="secondary" id="load">AIを起動</button>
+<button class="secondary" id="clear">履歴削除</button>
+</div>
+<div>
+<button class="danger" id="stop" disabled>表示停止</button>
+<button class="primary" id="send" disabled>送信</button>
+</div>
+</div>
+</div>
 </div>
 
-<!-- 設定画面 -->
-<div class="settings" id="settings">
-  <div class="settings-card">
-    <div class="settings-head">
-      <h2>AI設定</h2>
-      <button class="secondary" id="closeSettings">閉じる</button>
-    </div>
-
-    <div class="field">
-      <label for="model">AIモデル</label>
-      <select id="model">
-        <option value="Qwen2.5-0.5B-Instruct-q4f16_1-MLC">Qwen2.5 0.5B - 軽量</option>
-        <option value="Qwen2.5-1.5B-Instruct-q4f16_1-MLC">Qwen2.5 1.5B - バランス</option>
-        <option value="Qwen2.5-3B-Instruct-q4f16_1-MLC" selected>Qwen2.5 3B - 高品質</option>
-      </select>
-      <small>モデルを変更すると、新しいモデルのダウンロードが必要です。</small>
-    </div>
-
-    <div class="field">
-      <label for="personality">AIの性格</label>
-      <select id="personality">
-        <option value="friendly">親切で優しい</option>
-        <option value="formal" selected>礼儀正しく丁寧</option>
-        <option value="intellectual">知的で論理的</option>
-        <option value="cheerful">明るく元気</option>
-        <option value="calm">冷静で落ち着いている</option>
-        <option value="concise">簡潔で要点重視</option>
-        <option value="custom">自由設定</option>
-      </select>
-    </div>
-
-    <div class="field">
-      <label for="customPersonality">性格の追加設定</label>
-      <textarea id="customPersonality" rows="3"
-        placeholder="例：親しみやすく、説明が上手で、少しユーモアがあります。"></textarea>
-      <small>性格の指定を追加できます。</small>
-    </div>
-
-    <div class="field">
-      <label for="systemPrompt">システムプロンプト</label>
-      <textarea id="systemPrompt" rows="6"
-        placeholder="AIの役割や回答ルールを指定してください。"></textarea>
-      <small>性格設定とは別に、AIの基本的な役割やルールを設定できます。</small>
-    </div>
-
-    <div class="toggle-row">
-      <div>
-        <strong>ダークモード</strong>
-        <div class="note">画面を暗い配色にします。</div>
-      </div>
-      <div class="toggle" id="darkToggle" role="switch"
-        aria-label="ダークモード" aria-checked="false" tabindex="0"></div>
-    </div>
-
-    <div class="settings-actions">
-      <button class="secondary" id="resetSettings">初期設定に戻す</button>
-      <button class="send" id="saveSettings">設定を保存</button>
-    </div>
-  </div>
+<div class="modal" id="settings">
+<div class="modal-card">
+<div class="modal-head">
+<h2>AI設定</h2>
+<button class="secondary" id="closeSettings">閉じる</button>
 </div>
 
-<script>
-(function(){
-"use strict";
+<div class="field">
+<label>保存済み設定</label>
+<select id="profiles">
+<option value="">設定を選択してください</option>
+</select>
+<div class="actions">
+<button class="secondary" id="loadProfile">読み込み</button>
+<button class="secondary" id="deleteProfile">削除</button>
+</div>
+</div>
+
+<hr class="separator">
+
+<div class="field">
+<label>設定名</label>
+<input id="profileName" placeholder="例：日本語アシスタント">
+</div>
+
+<div class="field">
+<label>初期モデル一覧</label>
+<select id="preset">
+<option value="custom">自由入力（カスタムモデル）</option>
+<option value="onnx-community/sarashina2.2-0.5b-instruct-v0.1-ONNX">Sarashina 2.2 0.5B Instruct - 日本語特化候補</option>
+<option value="onnx-community/Qwen2.5-0.5B-Instruct">Qwen2.5 0.5B Instruct</option>
+<option value="onnx-community/Qwen2.5-1.5B-Instruct">Qwen2.5 1.5B Instruct</option>
+<option value="onnx-community/Qwen3-1.7B-ONNX">Qwen3 1.7B</option>
+<option value="onnx-community/Qwen3-4B-ONNX" selected>Qwen3 4B - おすすめ</option>
+</select>
+<small>一覧から選ぶか、カスタムモデルを指定できます。</small>
+</div>
+
+<div class="field">
+<label>モデルの表示名</label>
+<input id="modelName" placeholder="例：Qwen3 4B">
+</div>
+
+<div class="field">
+<label>Hugging Face モデルID</label>
+<input id="modelId" value="onnx-community/Qwen3-4B-ONNX" placeholder="組織名/モデル名">
+<div class="model-info" id="modelInfo">
+Qwen3 4B。比較的高性能ですが、メモリを多く使います。
+</div>
+<small>ONNX対応のTransformers.jsモデルを指定してください。</small>
+</div>
+
+<div class="grid">
+<div class="field">
+<label>量子化方式</label>
+<select id="dtype">
+<option value="q4f16">4bit・FP16混合</option>
+<option value="q4">4bit</option>
+<option value="q8">8bit</option>
+<option value="fp16">FP16</option>
+<option value="fp32">FP32</option>
+</select>
+</div>
+<div class="field">
+<label>実行環境</label>
+<select id="device">
+<option value="auto">自動選択</option>
+<option value="webgpu">WebGPU</option>
+<option value="wasm">WASM / CPU</option>
+</select>
+</div>
+</div>
+
+<div class="field">
+<label>AIの性格</label>
+<select id="personality">
+<option value="礼儀正しく丁寧で、相手を尊重する性格">礼儀正しく丁寧</option>
+<option value="親切で優しく、相手に寄り添う性格">親切で優しい</option>
+<option value="知的で論理的、根拠を大切にする性格">知的で論理的</option>
+<option value="明るく元気で、前向きな性格">明るく元気</option>
+<option value="冷静で穏やか、落ち着いた性格">冷静で落ち着いている</option>
+<option value="簡潔で要点を重視する性格">簡潔で要点重視</option>
+<option value="自由設定">自由設定</option>
+</select>
+</div>
+
+<div class="field">
+<label>性格の追加設定</label>
+<textarea id="extraPersonality" rows="3" placeholder="例：説明が上手で、ユーモアもあります。"></textarea>
+</div>
+
+<div class="field">
+<label>システムプロンプト</label>
+<textarea id="systemPrompt" rows="7" placeholder="AIの役割、話し方、ルールなどを指定してください。"></textarea>
+</div>
+
+<div class="grid">
+<div class="field">
+<label>Temperature</label>
+<input id="temperature" type="number" min="0" max="2" step="0.1" value="0.7">
+</div>
+<div class="field">
+<label>最大生成トークン数</label>
+<input id="maxTokens" type="number" min="32" max="4096" step="32" value="1024">
+</div>
+</div>
+
+<div class="toggle-row">
+<strong>ダークモード</strong>
+<div class="toggle" id="darkToggle" role="switch" tabindex="0" aria-label="ダークモード" aria-checked="false"></div>
+</div>
+
+<div class="actions">
+<button class="secondary" id="newProfile">新規設定</button>
+<button class="secondary" id="updateProfile">上書き保存</button>
+<button class="primary" id="saveProfile">名前を付けて保存</button>
+</div>
+
+<p class="hint">設定はIndexedDBに保存されます。複数のモデルと性格を別々に管理できます。</p>
+</div>
+</div>
+
+<script type="module">
+import {
+ pipeline,
+ TextStreamer
+} from "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1";
 
 const $=id=>document.getElementById(id);
 
-const defaultPrompt=
+const PRESETS={
+ "onnx-community/sarashina2.2-0.5b-instruct-v0.1-ONNX":{
+  name:"Sarashina 2.2 0.5B Instruct",
+  info:"日本語向けの軽量指示モデルです。小さなモデルなので複雑な会話には限界があります。"
+ },
+ "onnx-community/Qwen2.5-0.5B-Instruct":{
+  name:"Qwen2.5 0.5B Instruct",
+  info:"軽量な多言語モデルです。速度とメモリ消費を重視する場合に向いています。"
+ },
+ "onnx-community/Qwen2.5-1.5B-Instruct":{
+  name:"Qwen2.5 1.5B Instruct",
+  info:"多言語の指示対応モデルです。軽量ですが、複雑な推論には限界があります。"
+ },
+ "onnx-community/Qwen3-1.7B-ONNX":{
+  name:"Qwen3 1.7B",
+  info:"Qwen3シリーズの小型モデルです。一般会話や推論を試せます。"
+ },
+ "onnx-community/Qwen3-4B-ONNX":{
+  name:"Qwen3 4B",
+  info:"今回の標準モデルです。比較的高い性能を狙えますが、GPUメモリを多く使います。"
+ }
+};
+
+const DEFAULT_SYSTEM=
 `あなたは日本語で会話するAIアシスタントです。
 自然で読みやすい日本語を使用してください。
 基本的に丁寧語（です・ます調）で話してください。
-質問に直接答え、必要以上に長くしないでください。
+相手を尊重し、質問に直接答えてください。
 知らない情報を推測で断定しないでください。`;
 
-const personalities={
-  friendly:"親切で優しく、相手に寄り添う性格です。",
-  formal:"礼儀正しく、落ち着いた丁寧な性格です。",
-  intellectual:"知的で論理的です。理由や根拠を大切にします。",
-  cheerful:"明るく元気で、前向きな性格です。",
-  calm:"冷静で穏やかです。感情的にならずに回答します。",
-  concise:"簡潔で要点を重視します。無駄な説明を避けます。",
-  custom:"ユーザーが指定した性格を優先してください。"
-};
-
-let engine=null;
+let db=null;
+let generator=null;
+let generatorModel="";
 let history=[];
 let busy=false;
-let loading=false;
-let abortController=null;
-let selectedModel=$("model").value;
+let stopDisplay=false;
+let activeProfileId=null;
 
-function setStatus(s){$("status").textContent=s}
-function setProgress(s){$("progress").textContent=s}
+function progress(s){$("progress").textContent=s}
+function status(s){$("status").textContent=s}
 
-function addMessage(role,value=""){
-  $("welcome").style.display="none";
-  const div=document.createElement("div");
-  div.className="message "+role;
-  const avatar=document.createElement("div");
-  avatar.className="avatar";
-  avatar.textContent=role==="user"?"YOU":"AI";
-  const content=document.createElement("div");
-  content.className="content";
-  content.textContent=value;
-  div.append(avatar,content);
-  $("messages").appendChild(div);
-  window.scrollTo(0,document.body.scrollHeight);
-  return content;
+// IndexedDB
+function openDB(){
+ return new Promise((resolve,reject)=>{
+  const request=indexedDB.open("JapaneseAI_Database",1);
+  request.onupgradeneeded=()=>{
+   const d=request.result;
+   if(!d.objectStoreNames.contains("profiles"))
+    d.createObjectStore("profiles",{keyPath:"id"});
+   if(!d.objectStoreNames.contains("meta"))
+    d.createObjectStore("meta",{keyPath:"key"});
+  };
+  request.onsuccess=()=>resolve(request.result);
+  request.onerror=()=>reject(request.error);
+ });
 }
 
-function getSystemPrompt(){
-  const key=$("personality").value;
-  const personality=personalities[key]||personalities.formal;
-  const extra=$("customPersonality").value.trim();
-  const custom=$("systemPrompt").value.trim();
+function dbRequest(store,mode,action){
+ return new Promise((resolve,reject)=>{
+  const tx=db.transaction(store,mode);
+  const request=action(tx.objectStore(store));
+  request.onsuccess=()=>resolve(request.result);
+  request.onerror=()=>reject(request.error);
+ });
+}
+const getProfiles=()=>dbRequest("profiles","readonly",s=>s.getAll());
+const putProfile=p=>dbRequest("profiles","readwrite",s=>s.put(p));
+const removeProfile=id=>dbRequest("profiles","readwrite",s=>s.delete(id));
 
-  return [
-    defaultPrompt,
-    "【性格】",
-    personality,
-    extra ? "【追加の性格設定】\n"+extra : "",
-    custom ? "【追加のシステム指示】\n"+custom : ""
-  ].filter(Boolean).join("\n\n");
+async function saveActive(id){
+ await dbRequest("meta","readwrite",s=>s.put({key:"active",value:id}));
+}
+async function getActive(){
+ const v=await dbRequest("meta","readonly",s=>s.get("active"));
+ return v?.value||null;
 }
 
-async function loadAI(){
-  if(engine||loading)return;
+// Model selector
+function selectPreset(id){
+ if(id==="custom"){
+  $("modelName").value="";
+  $("modelId").value="";
+  $("modelInfo").textContent="Hugging FaceのTransformers.js対応ONNXモデルIDを入力してください。";
+  return;
+ }
+ const p=PRESETS[id];
+ if(!p)return;
+ $("modelName").value=p.name;
+ $("modelId").value=id;
+ $("modelInfo").textContent=p.info;
+}
 
-  loading=true;
-  $("load").disabled=true;
-  setStatus("準備中");
-  setProgress("WebGPUを確認しています...");
+$("preset").addEventListener("change",()=>{
+ selectPreset($("preset").value);
+});
 
-  try{
-    if(!navigator.gpu){
-      throw new Error("WebGPUが利用できません。対応ブラウザを使用してください。");
+$("modelId").addEventListener("input",()=>{
+ const id=$("modelId").value.trim();
+ if(PRESETS[id]){
+  $("preset").value=id;
+  $("modelName").value=PRESETS[id].name;
+  $("modelInfo").textContent=PRESETS[id].info;
+ }else{
+  $("preset").value="custom";
+  $("modelInfo").textContent="カスタムモデルです。モデルカードでTransformers.jsとONNXの対応を確認してください。";
+ }
+});
+
+// Form
+function readForm(){
+ return {
+  name:$("profileName").value.trim(),
+  modelName:$("modelName").value.trim(),
+  modelId:$("modelId").value.trim(),
+  dtype:$("dtype").value,
+  device:$("device").value,
+  personality:$("personality").value,
+  extra:$("extraPersonality").value,
+  systemPrompt:$("systemPrompt").value,
+  temperature:Number($("temperature").value),
+  maxTokens:Number($("maxTokens").value),
+  dark:$("darkToggle").classList.contains("active")
+ };
+}
+
+function setDark(v){
+ document.body.classList.toggle("dark",v);
+ $("darkToggle").classList.toggle("active",v);
+ $("darkToggle").setAttribute("aria-checked",String(v));
+}
+
+function applyForm(s){
+ $("profileName").value=s.name||"";
+ $("modelName").value=s.modelName||"";
+ $("modelId").value=s.modelId||"";
+ $("dtype").value=s.dtype||"q4f16";
+ $("device").value=s.device||"auto";
+ $("personality").value=s.personality||"礼儀正しく丁寧で、相手を尊重する性格";
+ $("extraPersonality").value=s.extra||"";
+ $("systemPrompt").value=s.systemPrompt||"";
+ $("temperature").value=s.temperature??0.7;
+ $("maxTokens").value=s.maxTokens??1024;
+ setDark(!!s.dark);
+
+ const id=s.modelId||"custom";
+ $("preset").value=PRESETS[id]?id:"custom";
+ $("modelInfo").textContent=PRESETS[id]?.info||"カスタムモデル";
+}
+
+function getSystem(){
+ return [
+  DEFAULT_SYSTEM,
+  "【性格】\n"+$("personality").value,
+  $("extraPersonality").value.trim()?
+   "【追加の性格】\n"+$("extraPersonality").value.trim():"",
+  $("systemPrompt").value.trim()?
+   "【追加のシステム指示】\n"+$("systemPrompt").value.trim():""
+ ].filter(Boolean).join("\n\n");
+}
+
+async function refreshProfiles(){
+ const list=await getProfiles();
+ const select=$("profiles");
+ select.replaceChildren();
+ const first=document.createElement("option");
+ first.value="";
+ first.textContent="保存済み設定を選択";
+ select.append(first);
+
+ list.sort((a,b)=>(b.updated||0)-(a.updated||0));
+ for(const p of list){
+  const o=document.createElement("option");
+  o.value=p.id;
+  o.textContent=p.name+" — "+p.modelName;
+  select.append(o);
+ }
+ if(activeProfileId)select.value=activeProfileId;
+}
+
+async function saveNew(){
+ const data=readForm();
+ if(!data.name||!data.modelId){
+  alert("設定名とモデルIDを入力してください。");
+  return;
+ }
+ const id=crypto.randomUUID();
+ await putProfile({...data,id,created:Date.now(),updated:Date.now()});
+ activeProfileId=id;
+ await saveActive(id);
+ await refreshProfiles();
+ progress("新しい設定を保存しました。");
+}
+
+async function updateCurrent(){
+ const id=$("profiles").value||activeProfileId;
+ if(!id){
+  alert("上書きする設定を選んでください。");
+  return;
+ }
+ const old=(await getProfiles()).find(p=>p.id===id);
+ if(!old)return;
+ const data=readForm();
+ if(!data.name||!data.modelId){
+  alert("設定名とモデルIDを入力してください。");
+  return;
+ }
+ await putProfile({...old,...data,id,updated:Date.now()});
+ activeProfileId=id;
+ await saveActive(id);
+ await refreshProfiles();
+ progress("設定を上書きしました。");
+}
+
+async function loadProfile(){
+ const id=$("profiles").value;
+ if(!id)return;
+ const p=(await getProfiles()).find(x=>x.id===id);
+ if(!p)return;
+ applyForm(p);
+ activeProfileId=id;
+ await saveActive(id);
+ progress("設定を読み込みました。モデルを変えた場合は再起動してください。");
+}
+
+async function deleteCurrent(){
+ const id=$("profiles").value;
+ if(!id)return;
+ const p=(await getProfiles()).find(x=>x.id===id);
+ if(!p)return;
+ if(!confirm("「"+p.name+"」を削除しますか？"))return;
+ await removeProfile(id);
+ if(activeProfileId===id){
+  activeProfileId=null;
+  await saveActive(null);
+ }
+ await refreshProfiles();
+ progress("設定を削除しました。");
+}
+
+function newProfile(){
+ activeProfileId=null;
+ $("profiles").value="";
+ applyForm({
+  name:"",
+  modelName:"",
+  modelId:"",
+  dtype:"q4f16",
+  device:"auto",
+  personality:"礼儀正しく丁寧で、相手を尊重する性格",
+  temperature:0.7,
+  maxTokens:1024,
+  dark:document.body.classList.contains("dark")
+ });
+ $("preset").value="custom";
+}
+
+// Load model
+async function loadModel(){
+ if(busy)return;
+ const modelId=$("modelId").value.trim();
+ if(!modelId){
+  progress("モデルIDを入力してください。");
+  return;
+ }
+ if(generator&&generatorModel===modelId){
+  progress("このモデルはすでに読み込まれています。");
+  $("input").disabled=false;
+  $("send").disabled=false;
+  return;
+ }
+
+ $("load").disabled=true;
+ $("send").disabled=true;
+ $("input").disabled=true;
+ status("モデル読み込み中");
+
+ try{
+  generator=null;
+  generatorModel="";
+  progress("モデルを準備しています...");
+
+  const requested=$("device").value;
+  const device=requested==="auto"?
+   (navigator.gpu?"webgpu":"wasm"):requested;
+
+  if(device==="webgpu"&&!navigator.gpu)
+   throw new Error("WebGPUに対応していません。自動選択を使用してください。");
+
+  const loaded=await pipeline("text-generation",modelId,{
+   dtype:$("dtype").value,
+   device,
+   progress_callback(info){
+    if(info.status==="progress"){
+     progress((info.file||"モデル")+" : "+Math.round(info.progress||0)+"%");
+    }else{
+     progress(info.status||"モデル読み込み中...");
     }
+   }
+  });
 
-    const webllm=await import("https://esm.sh/@mlc-ai/web-llm");
+  generator=loaded;
+  generatorModel=modelId;
+  status("準備完了");
+  progress("モデルの読み込みが完了しました。");
+  $("input").disabled=false;
+  $("send").disabled=false;
 
-    setProgress("モデルをダウンロード・読み込み中...");
+ }catch(e){
+  console.error(e);
+  generator=null;
+  generatorModel="";
+  status("読み込み失敗");
+  progress("エラー: "+e.message);
+ }finally{
+  $("load").disabled=false;
+ }
+}
 
-    engine=await webllm.CreateMLCEngine(selectedModel,{
-      initProgressCallback(info){
-        setProgress(info.text||"モデルを準備しています...");
-      }
-    });
-
-    setStatus("準備完了");
-    setProgress("AIの準備ができました。");
-    $("input").disabled=false;
-    $("send").disabled=false;
-    $("model").disabled=true;
-    $("input").focus();
-
-  }catch(e){
-    console.error(e);
-    engine=null;
-    setStatus("読み込みエラー");
-    setProgress("エラー: "+e.message);
-    $("load").disabled=false;
-  }finally{
-    loading=false;
-  }
+// Chat
+function addMessage(role,text=""){
+ $("welcome").style.display="none";
+ const div=document.createElement("div");
+ div.className="message "+role;
+ const avatar=document.createElement("div");
+ avatar.className="avatar";
+ avatar.textContent=role==="user"?"YOU":"AI";
+ const content=document.createElement("div");
+ content.className="content";
+ content.textContent=text;
+ div.append(avatar,content);
+ $("messages").append(div);
+ window.scrollTo(0,document.body.scrollHeight);
+ return content;
 }
 
 async function sendMessage(){
-  const prompt=$("input").value.trim();
-  if(!prompt||!engine||busy)return;
+ const prompt=$("input").value.trim();
+ if(!prompt||!generator||busy)return;
+ $("input").value="";
+ addMessage("user",prompt);
+ const output=addMessage("assistant");
+ history.push({role:"user",content:prompt});
+ busy=true;
+ stopDisplay=false;
+ $("send").disabled=true;
+ $("stop").disabled=false;
+ $("load").disabled=true;
+ progress("回答を生成しています...");
 
-  $("input").value="";
-  addMessage("user",prompt);
-  history.push({role:"user",content:prompt});
+ let answer="";
+ try{
+  const messages=[
+   {role:"system",content:getSystem()},
+   ...history
+  ];
 
-  const output=addMessage("assistant");
-  busy=true;
-  abortController=new AbortController();
+  const streamer=new TextStreamer(generator.tokenizer,{
+   skip_prompt:true,
+   skip_special_tokens:true,
+   callback_function(text){
+    if(stopDisplay)return;
+    answer+=text;
+    output.textContent=answer;
+    window.scrollTo(0,document.body.scrollHeight);
+   }
+  });
 
-  $("send").disabled=true;
-  $("stop").disabled=false;
-  setProgress("回答を生成しています...");
+  const result=await generator(messages,{
+   max_new_tokens:Math.max(32,Math.min(4096,Number($("maxTokens").value)||1024)),
+   temperature:Math.max(0,Math.min(2,Number($("temperature").value)||0.7)),
+   do_sample:true,
+   streamer
+  });
 
-  let answer="";
-
-  try{
-    const stream=await engine.chat.completions.create({
-      messages:[
-        {role:"system",content:getSystemPrompt()},
-        ...history
-      ],
-      temperature:0.7,
-      max_tokens:1024,
-      stream:true
-    });
-
-    for await(const chunk of stream){
-      if(abortController.signal.aborted)break;
-
-      const delta=chunk.choices?.[0]?.delta?.content||"";
-      if(delta){
-        answer+=delta;
-        output.textContent=answer;
-        window.scrollTo(0,document.body.scrollHeight);
-      }
-    }
-
-    if(answer){
-      history.push({role:"assistant",content:answer});
-    }
-
-    setProgress(abortController.signal.aborted?
-      "生成を停止しました。":"回答完了");
-
-  }catch(e){
-    console.error(e);
-    if(answer){
-      history.push({role:"assistant",content:answer});
-    }else{
-      history.pop();
-      output.textContent="回答の生成に失敗しました。";
-    }
-    setProgress("生成エラー");
-
-  }finally{
-    busy=false;
-    abortController=null;
-    $("send").disabled=false;
-    $("stop").disabled=true;
-    $("input").focus();
-  }
-}
-
-function applyDark(enabled){
-  document.body.classList.toggle("dark",enabled);
-  $("darkToggle").classList.toggle("active",enabled);
-  $("darkToggle").setAttribute("aria-checked",String(enabled));
-}
-
-function openSettings(){
-  $("settings").classList.add("open");
-}
-function closeSettings(){
-  $("settings").classList.remove("open");
-}
-
-$("settingsBtn").addEventListener("click",openSettings);
-$("closeSettings").addEventListener("click",closeSettings);
-
-$("settings").addEventListener("click",e=>{
-  if(e.target===$("settings"))closeSettings();
-});
-
-function toggleDark(){
-  applyDark(!$("darkToggle").classList.contains("active"));
-}
-$("darkToggle").addEventListener("click",toggleDark);
-$("darkToggle").addEventListener("keydown",e=>{
-  if(e.key==="Enter"||e.key===" "){
-    e.preventDefault();
-    toggleDark();
-  }
-});
-
-$("saveSettings").addEventListener("click",()=>{
-  const newModel=$("model").value;
-
-  if(engine&&newModel!==selectedModel){
-    $("model").value=selectedModel;
-    setProgress("モデルを変更するにはページを再読み込みしてから選び直してください。");
-    return;
+  const generated=result?.[0]?.generated_text;
+  const last=Array.isArray(generated)?generated[generated.length-1]:null;
+  if(!answer&&last?.content){
+   answer=last.content;
+   output.textContent=answer;
   }
 
-  selectedModel=newModel;
-  const settings={
-    model:selectedModel,
-    personality:$("personality").value,
-    extra:$("customPersonality").value,
-    prompt:$("systemPrompt").value,
-    dark:$("darkToggle").classList.contains("active")
-  };
+  if(answer)history.push({role:"assistant",content:answer});
+  else{
+   history.pop();
+   output.textContent="回答を取得できませんでした。";
+  }
+  progress(stopDisplay?"表示停止しました。":"回答完了");
 
-  try{
-    localStorage.setItem("japanese-ai-settings",JSON.stringify(settings));
-  }catch(e){console.warn("設定を保存できませんでした",e)}
-
-  closeSettings();
-  setProgress("設定を保存しました。次の回答から反映されます。");
-});
-
-$("resetSettings").addEventListener("click",()=>{
-  $("model").value="Qwen2.5-3B-Instruct-q4f16_1-MLC";
-  $("personality").value="formal";
-  $("customPersonality").value="";
-  $("systemPrompt").value="";
-  applyDark(false);
-});
-
-function restoreSettings(){
-  try{
-    const s=JSON.parse(localStorage.getItem("japanese-ai-settings")||"null");
-    if(!s)return;
-    if(s.model)$("model").value=s.model;
-    if(s.personality)$("personality").value=s.personality;
-    $("customPersonality").value=s.extra||"";
-    $("systemPrompt").value=s.prompt||"";
-    applyDark(!!s.dark);
-    selectedModel=$("model").value;
-  }catch(e){console.warn(e)}
+ }catch(e){
+  console.error(e);
+  if(answer)history.push({role:"assistant",content:answer});
+  else{
+   history.pop();
+   output.textContent="生成エラー: "+e.message;
+  }
+  progress("生成エラー");
+ }finally{
+  busy=false;
+  $("send").disabled=false;
+  $("stop").disabled=true;
+  $("load").disabled=false;
+  $("input").focus();
+ }
 }
 
-$("load").addEventListener("click",loadAI);
+// Events
+$("load").addEventListener("click",loadModel);
 $("send").addEventListener("click",sendMessage);
-
 $("input").addEventListener("keydown",e=>{
-  if(e.key==="Enter"&&!e.shiftKey){
-    e.preventDefault();
-    sendMessage();
-  }
+ if(e.key==="Enter"&&!e.shiftKey){
+  e.preventDefault();
+  sendMessage();
+ }
 });
-
 $("stop").addEventListener("click",()=>{
-  if(abortController){
-    abortController.abort();
-    setProgress("停止しています...");
-  }
+ stopDisplay=true;
+ progress("表示停止を要求しました。内部の推論は完了まで続きます。");
 });
-
 $("clear").addEventListener("click",()=>{
-  if(busy)return;
-  history=[];
-  $("messages").replaceChildren();
-  $("welcome").style.display="";
-  setProgress("会話履歴を削除しました。");
+ if(busy)return;
+ history=[];
+ $("messages").replaceChildren();
+ $("welcome").style.display="";
+ progress("履歴を削除しました。");
 });
+$("settingsBtn").addEventListener("click",()=>{
+ $("settings").classList.add("open");
+});
+$("closeSettings").addEventListener("click",()=>{
+ $("settings").classList.remove("open");
+});
+$("settings").addEventListener("click",e=>{
+ if(e.target===$("settings"))$("settings").classList.remove("open");
+});
+$("darkToggle").addEventListener("click",()=>{
+ setDark(!$("darkToggle").classList.contains("active"));
+});
+$("darkToggle").addEventListener("keydown",e=>{
+ if(e.key==="Enter"||e.key===" "){
+  e.preventDefault();
+  setDark(!$("darkToggle").classList.contains("active"));
+ }
+});
+$("saveProfile").addEventListener("click",saveNew);
+$("updateProfile").addEventListener("click",updateCurrent);
+$("loadProfile").addEventListener("click",loadProfile);
+$("deleteProfile").addEventListener("click",deleteCurrent);
+$("newProfile").addEventListener("click",newProfile);
 
-restoreSettings();
-
-})();
+// Init
+async function init(){
+ try{
+  db=await openDB();
+  await refreshProfiles();
+  const id=await getActive();
+  if(id){
+   const p=(await getProfiles()).find(x=>x.id===id);
+   if(p){
+    activeProfileId=id;
+    applyForm(p);
+    await refreshProfiles();
+   }
+  }
+  if(!$("modelId").value){
+   selectPreset("onnx-community/Qwen3-4B-ONNX");
+  }
+  progress("モデルを選択してAIを起動してください。");
+ }catch(e){
+  console.error(e);
+  progress("IndexedDBエラー: "+e.message);
+ }
+}
+init();
 </script>
 </body>
 </html>
