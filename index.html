@@ -60,8 +60,15 @@ textarea{resize:vertical}
 .toggle:after{content:"";position:absolute;left:3px;top:3px;width:19px;height:19px;background:white;border-radius:50%;transition:.2s}
 .toggle.active{background:var(--primary)}
 .toggle.active:after{left:24px}
-.model-info{padding:11px;border:1px solid var(--border);border-radius:10px;background:var(--bg);font-size:12px;color:var(--muted);line-height:1.6;margin-top:8px}
-@media(max-width:550px){header{padding:0 12px}.status{max-width:100px;text-align:right}main{padding:15px 12px 190px}.welcome{padding-top:40px}.grid{grid-template-columns:1fr}}
+.model-info,.cache-info{padding:11px;border:1px solid var(--border);border-radius:10px;background:var(--bg);font-size:12px;color:var(--muted);line-height:1.7;margin-top:8px;overflow-wrap:anywhere}
+.cache-info strong{color:var(--text)}
+@media(max-width:550px){
+ header{padding:0 12px}
+ .status{max-width:100px;text-align:right}
+ main{padding:15px 12px 190px}
+ .welcome{padding-top:40px}
+ .grid{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -172,6 +179,25 @@ Qwen3 4B。比較的高性能ですが、メモリを多く使います。
 </div>
 </div>
 
+<hr class="separator">
+
+<div class="field">
+<label>モデルの保存状態</label>
+<div class="cache-info" id="cacheInfo">
+キャッシュ情報を確認しています...
+</div>
+<div class="actions">
+<button class="secondary" id="refreshCache">保存状態を更新</button>
+<button class="danger" id="clearCache">モデルキャッシュを削除</button>
+</div>
+<small>
+ダウンロードしたモデルはブラウザのCache Storageに保存されます。
+キャッシュを削除すると、次回起動時に再ダウンロードが必要になります。
+</small>
+</div>
+
+<hr class="separator">
+
 <div class="field">
 <label>AIの性格</label>
 <select id="personality">
@@ -217,17 +243,29 @@ Qwen3 4B。比較的高性能ですが、メモリを多く使います。
 <button class="primary" id="saveProfile">名前を付けて保存</button>
 </div>
 
-<p class="hint">設定はIndexedDBに保存されます。複数のモデルと性格を別々に管理できます。</p>
+<p class="hint">設定はIndexedDBに保存されます。モデル本体は別のブラウザキャッシュに保存されます。</p>
 </div>
 </div>
 
 <script type="module">
 import {
  pipeline,
- TextStreamer
+ TextStreamer,
+ env
 } from "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.8.1";
 
 const $=id=>document.getElementById(id);
+
+/*
+ * Transformers.jsのブラウザキャッシュを有効化。
+ * Cache APIに保存されたモデルは、ページを閉じても再利用されます。
+ */
+env.useBrowserCache=true;
+env.useWasmCache=true;
+env.allowRemoteModels=true;
+
+// Transformers.js 3.8.1の標準キャッシュ名
+const TRANSFORMERS_CACHE_NAME="transformers-cache";
 
 const PRESETS={
  "onnx-community/sarashina2.2-0.5b-instruct-v0.1-ONNX":{
@@ -262,10 +300,12 @@ const DEFAULT_SYSTEM=
 let db=null;
 let generator=null;
 let generatorModel="";
+let generatorConfigKey="";
 let history=[];
 let busy=false;
 let stopDisplay=false;
 let activeProfileId=null;
+let storagePersistent=false;
 
 function progress(s){$("progress").textContent=s}
 function status(s){$("status").textContent=s}
@@ -304,6 +344,92 @@ async function saveActive(id){
 async function getActive(){
  const v=await dbRequest("meta","readonly",s=>s.get("active"));
  return v?.value||null;
+}
+
+// Browser storage
+async function requestPersistentStorage(){
+ if(!navigator.storage?.persist){
+  storagePersistent=false;
+  return;
+ }
+ try{
+  storagePersistent=await navigator.storage.persist();
+ }catch(e){
+  storagePersistent=false;
+ }
+}
+
+function formatBytes(bytes){
+ if(!Number.isFinite(bytes)||bytes<=0)return "0 MB";
+ const units=["B","KB","MB","GB","TB"];
+ let value=bytes;
+ let index=0;
+ while(value>=1024&&index<units.length-1){
+  value/=1024;
+  index++;
+ }
+ return value.toFixed(index>=2?2:1)+" "+units[index];
+}
+
+async function getCacheInfo(){
+ const lines=[];
+ let cacheCount=0;
+ let cacheBytes=0;
+ let cacheAvailable=false;
+
+ if("caches" in window){
+  try{
+   const cache=await caches.open(TRANSFORMERS_CACHE_NAME);
+   const keys=await cache.keys();
+   cacheCount=keys.length;
+   cacheAvailable=true;
+
+   for(const request of keys){
+    try{
+     const response=await cache.match(request);
+     const size=response?.headers?.get("content-length");
+     if(size)cacheBytes+=Number(size)||0;
+    }catch(e){}
+   }
+  }catch(e){
+   console.warn("Cache Storage error",e);
+  }
+ }
+
+ let storageText="取得できません";
+ if(navigator.storage?.estimate){
+  try{
+   const estimate=await navigator.storage.estimate();
+   storageText=
+    formatBytes(estimate.usage||0)+" / "+
+    formatBytes(estimate.quota||0);
+  }catch(e){}
+ }
+
+ lines.push("<strong>モデルキャッシュ</strong>");
+ lines.push(cacheAvailable?
+  "Cache Storage: 利用可能":
+  "Cache Storage: 利用できません");
+ lines.push("保存ファイル数: "+cacheCount+" 件");
+
+ if(cacheBytes>0){
+  lines.push("取得できたファイル容量: "+formatBytes(cacheBytes));
+ }else{
+  lines.push("ファイル容量: ブラウザから取得できません");
+ }
+
+ lines.push("ブラウザ全体の使用量: "+storageText);
+ lines.push("永続保存: "+(
+  storagePersistent?"許可済み":"未許可または未対応"
+ ));
+
+ return lines.join("<br>");
+}
+
+async function refreshCacheInfo(){
+ $("cacheInfo").textContent="キャッシュ情報を確認しています...";
+ const html=await getCacheInfo();
+ $("cacheInfo").innerHTML=html;
 }
 
 // Model selector
@@ -485,15 +611,68 @@ function newProfile(){
  $("preset").value="custom";
 }
 
+// Clear browser model cache
+async function clearModelCache(){
+ if(!("caches" in window)){
+  alert("このブラウザはCache Storageに対応していません。");
+  return;
+ }
+
+ if(busy){
+  alert("AIの生成中はキャッシュを削除できません。");
+  return;
+ }
+
+ if(!confirm(
+  "保存済みのモデルファイルとWASMキャッシュを削除します。\n"+
+  "次回AIを起動すると、必要なファイルを再ダウンロードします。\n\n"+
+  "削除しますか？"
+ ))return;
+
+ try{
+  if(generator){
+   if(typeof generator.dispose==="function"){
+    await generator.dispose();
+   }
+   generator=null;
+   generatorModel="";
+   generatorConfigKey="";
+   $("input").disabled=true;
+   $("send").disabled=true;
+   status("モデル未起動");
+  }
+
+  const deleted=await caches.delete(TRANSFORMERS_CACHE_NAME);
+
+  progress(deleted?
+   "モデルキャッシュを削除しました。":
+   "対象のキャッシュが見つかりませんでした。");
+
+  await refreshCacheInfo();
+ }catch(e){
+  console.error(e);
+  progress("キャッシュ削除エラー: "+e.message);
+ }
+}
+
 // Load model
 async function loadModel(){
  if(busy)return;
+
  const modelId=$("modelId").value.trim();
  if(!modelId){
   progress("モデルIDを入力してください。");
   return;
  }
- if(generator&&generatorModel===modelId){
+
+ const requested=$("device").value;
+ const device=requested==="auto"?
+  (navigator.gpu?"webgpu":"wasm"):requested;
+
+ const dtype=$("dtype").value;
+ const configKey=modelId+"|"+dtype+"|"+device;
+
+ if(generator&&generatorConfigKey===configKey){
   progress("このモデルはすでに読み込まれています。");
   $("input").disabled=false;
   $("send").disabled=false;
@@ -506,23 +685,32 @@ async function loadModel(){
  status("モデル読み込み中");
 
  try{
-  generator=null;
-  generatorModel="";
+  if(device==="webgpu"&&!navigator.gpu){
+   throw new Error("WebGPUに対応していません。自動選択を使用してください。");
+  }
+
+  if(generator){
+   if(typeof generator.dispose==="function"){
+    await generator.dispose();
+   }
+   generator=null;
+   generatorModel="";
+   generatorConfigKey="";
+  }
+
   progress("モデルを準備しています...");
 
-  const requested=$("device").value;
-  const device=requested==="auto"?
-   (navigator.gpu?"webgpu":"wasm"):requested;
-
-  if(device==="webgpu"&&!navigator.gpu)
-   throw new Error("WebGPUに対応していません。自動選択を使用してください。");
-
   const loaded=await pipeline("text-generation",modelId,{
-   dtype:$("dtype").value,
+   dtype,
    device,
    progress_callback(info){
     if(info.status==="progress"){
-     progress((info.file||"モデル")+" : "+Math.round(info.progress||0)+"%");
+     const percent=Math.round(info.progress||0);
+     progress(
+      (info.file||"モデルファイル")+" : "+percent+"%"
+     );
+    }else if(info.status==="done"){
+     progress("ファイルを準備しています...");
     }else{
      progress(info.status||"モデル読み込み中...");
     }
@@ -531,15 +719,20 @@ async function loadModel(){
 
   generator=loaded;
   generatorModel=modelId;
+  generatorConfigKey=configKey;
+
   status("準備完了");
-  progress("モデルの読み込みが完了しました。");
+  progress("モデルの読み込みが完了しました。キャッシュを利用できます。");
   $("input").disabled=false;
   $("send").disabled=false;
+
+  refreshCacheInfo();
 
  }catch(e){
   console.error(e);
   generator=null;
   generatorModel="";
+  generatorConfigKey="";
   status("読み込み失敗");
   progress("エラー: "+e.message);
  }finally{
@@ -567,10 +760,12 @@ function addMessage(role,text=""){
 async function sendMessage(){
  const prompt=$("input").value.trim();
  if(!prompt||!generator||busy)return;
+
  $("input").value="";
  addMessage("user",prompt);
  const output=addMessage("assistant");
  history.push({role:"user",content:prompt});
+
  busy=true;
  stopDisplay=false;
  $("send").disabled=true;
@@ -579,6 +774,7 @@ async function sendMessage(){
  progress("回答を生成しています...");
 
  let answer="";
+
  try{
   const messages=[
    {role:"system",content:getSystem()},
@@ -596,31 +792,43 @@ async function sendMessage(){
    }
   });
 
+  const temperatureValue=Number($("temperature").value);
+  const temperature=Number.isFinite(temperatureValue)?
+   Math.max(0,Math.min(2,temperatureValue)):0.7;
+
   const result=await generator(messages,{
-   max_new_tokens:Math.max(32,Math.min(4096,Number($("maxTokens").value)||1024)),
-   temperature:Math.max(0,Math.min(2,Number($("temperature").value)||0.7)),
-   do_sample:true,
+   max_new_tokens:Math.max(
+    32,
+    Math.min(4096,Number($("maxTokens").value)||1024)
+   ),
+   temperature,
+   do_sample:temperature>0,
    streamer
   });
 
   const generated=result?.[0]?.generated_text;
-  const last=Array.isArray(generated)?generated[generated.length-1]:null;
+  const last=Array.isArray(generated)?
+   generated[generated.length-1]:null;
+
   if(!answer&&last?.content){
    answer=last.content;
    output.textContent=answer;
   }
 
-  if(answer)history.push({role:"assistant",content:answer});
-  else{
+  if(answer){
+   history.push({role:"assistant",content:answer});
+  }else{
    history.pop();
    output.textContent="回答を取得できませんでした。";
   }
+
   progress(stopDisplay?"表示停止しました。":"回答完了");
 
  }catch(e){
   console.error(e);
-  if(answer)history.push({role:"assistant",content:answer});
-  else{
+  if(answer){
+   history.push({role:"assistant",content:answer});
+  }else{
    history.pop();
    output.textContent="生成エラー: "+e.message;
   }
@@ -637,16 +845,19 @@ async function sendMessage(){
 // Events
 $("load").addEventListener("click",loadModel);
 $("send").addEventListener("click",sendMessage);
+
 $("input").addEventListener("keydown",e=>{
  if(e.key==="Enter"&&!e.shiftKey){
   e.preventDefault();
   sendMessage();
  }
 });
+
 $("stop").addEventListener("click",()=>{
  stopDisplay=true;
  progress("表示停止を要求しました。内部の推論は完了まで続きます。");
 });
+
 $("clear").addEventListener("click",()=>{
  if(busy)return;
  history=[];
@@ -654,35 +865,48 @@ $("clear").addEventListener("click",()=>{
  $("welcome").style.display="";
  progress("履歴を削除しました。");
 });
+
 $("settingsBtn").addEventListener("click",()=>{
  $("settings").classList.add("open");
+ refreshCacheInfo();
 });
+
 $("closeSettings").addEventListener("click",()=>{
  $("settings").classList.remove("open");
 });
+
 $("settings").addEventListener("click",e=>{
  if(e.target===$("settings"))$("settings").classList.remove("open");
 });
+
 $("darkToggle").addEventListener("click",()=>{
  setDark(!$("darkToggle").classList.contains("active"));
 });
+
 $("darkToggle").addEventListener("keydown",e=>{
  if(e.key==="Enter"||e.key===" "){
   e.preventDefault();
   setDark(!$("darkToggle").classList.contains("active"));
  }
 });
+
 $("saveProfile").addEventListener("click",saveNew);
 $("updateProfile").addEventListener("click",updateCurrent);
 $("loadProfile").addEventListener("click",loadProfile);
 $("deleteProfile").addEventListener("click",deleteCurrent);
 $("newProfile").addEventListener("click",newProfile);
 
+$("refreshCache").addEventListener("click",refreshCacheInfo);
+$("clearCache").addEventListener("click",clearModelCache);
+
 // Init
 async function init(){
  try{
   db=await openDB();
+
+  await requestPersistentStorage();
   await refreshProfiles();
+
   const id=await getActive();
   if(id){
    const p=(await getProfiles()).find(x=>x.id===id);
@@ -692,15 +916,25 @@ async function init(){
     await refreshProfiles();
    }
   }
+
   if(!$("modelId").value){
    selectPreset("onnx-community/Qwen3-4B-ONNX");
   }
-  progress("モデルを選択してAIを起動してください。");
+
+  await refreshCacheInfo();
+
+  progress(
+   env.useBrowserCache?
+   "モデルキャッシュ有効。モデルを選択してAIを起動してください。":
+   "ブラウザキャッシュが利用できません。"
+  );
+
  }catch(e){
   console.error(e);
-  progress("IndexedDBエラー: "+e.message);
+  progress("初期化エラー: "+e.message);
  }
 }
+
 init();
 </script>
 </body>
