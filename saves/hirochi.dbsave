@@ -3,18 +3,18 @@
   "version": "1.3",
   "format": "DBSAVE",
   "player": {
-    "level": 41,
-    "xp": 3308,
-    "coins": 4148,
-    "gems": 0,
-    "food": 298,
+    "level": 43,
+    "xp": 925,
+    "coins": 28,
+    "gems": 9,
+    "food": 17,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798710483249,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798710532045,
-    "trophies": 3026,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798762559014,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798762484774,
+    "trophies": 3079,
     "giftedLevels": [
       2,
       3,
@@ -55,7 +55,9 @@
       38,
       39,
       40,
-      41
+      41,
+      42,
+      43
     ]
   },
   "dragons": [
@@ -85,7 +87,7 @@
         "defense": 0
       },
       "petting": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "count": 2
       },
       "sigils": [
@@ -121,7 +123,7 @@
         "defense": 0
       },
       "petting": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "count": 2
       },
       "sigils": [
@@ -153,7 +155,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "count": 2
       },
       "sigils": [
@@ -372,8 +374,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 21,
-      "xp": 149,
+      "level": 22,
+      "xp": 148,
       "skills": [
         "light",
         "ancient"
@@ -434,24 +436,12 @@
       "elements": [
         "fire"
       ],
-      "sigil": {
-        "type": "royal",
-        "rank": "Hyper"
-      },
+      "sigil": null,
       "petting": {
         "date": "2026-12-31",
         "count": 2
       },
-      "sigils": [
-        {
-          "type": "royal",
-          "rank": "Hyper"
-        },
-        {
-          "type": "berserk",
-          "rank": "Hyper"
-        }
-      ]
+      "sigils": []
     },
     {
       "id": "dragon-63",
@@ -768,12 +758,98 @@
       ],
       "sigils": [],
       "sigil": null
+    },
+    {
+      "id": "dragon-71",
+      "level": 16,
+      "xp": 377,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient",
+        "wind",
+        "thunder"
+      ],
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Hyper"
+        },
+        {
+          "type": "berserk",
+          "rank": "Hyper"
+        }
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Hyper"
+      }
+    },
+    {
+      "id": "dragon-59",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-29",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-31",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "inventory": {
     "eggs": [],
-    "potions": 14,
+    "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -803,7 +879,7 @@
     }
   },
   "island": {
-    "habitat": 12,
+    "habitat": 13,
     "training": 4,
     "market": 5,
     "academy": 6,
@@ -836,19 +912,19 @@
         "level": 1
       }
     },
-    "farm": 7,
-    "farmAt": 1798711631179,
-    "coinAt": 1798711585990,
-    "coinFraction": 0.41736069999842584,
-    "farmStored": 0.18103999999999998,
+    "farm": 15,
+    "farmAt": 1798762749733,
+    "coinAt": 1798762719662,
+    "coinFraction": 0.4630962999977566,
+    "farmStored": 1.1205927777777778,
     "gemMine": 3,
     "tree": 6,
-    "treeAt": 1798708156205,
+    "treeAt": 1798762156205,
     "mineAt": 1798668556205
   },
   "progress": {
-    "wins": 231,
-    "battles": 237,
+    "wins": 241,
+    "battles": 247,
     "stageUnlocked": 72,
     "stageCleared": [
       1,
@@ -929,23 +1005,26 @@
     "team": [
       "dragon-61",
       "dragon-70",
-      "dragon-65"
+      "dragon-71"
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 3026,
-    "updatedAt": 1798667607949
+    "trophies": 3079,
+    "updatedAt": 1798762734947,
+    "seasonChecking": true,
+    "ancientGift": true,
+    "reward": "ウペリドラゴン"
   },
   "quests": {
-    "day": "2026-12-31",
+    "day": "2027-01-01",
     "items": [
       {
-        "id": "feed",
-        "name": "ドラゴンにえさをあげる 5かい",
-        "goal": 5,
-        "progress": 5,
-        "reward": 69,
-        "rewardType": "food",
+        "id": "stage",
+        "name": "ステージをクリア 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 276,
+        "rewardType": "coins",
         "claimed": true
       },
       {
@@ -953,36 +1032,36 @@
         "name": "ドラゴンをなでる 3かい",
         "goal": 3,
         "progress": 3,
-        "reward": 20,
+        "reward": 58,
         "rewardType": "food",
         "claimed": true
       },
       {
-        "id": "battle",
-        "name": "バトルにかつ 6かい",
-        "goal": 6,
-        "progress": 6,
-        "reward": 121,
-        "rewardType": "coins",
+        "id": "arena",
+        "name": "アリーナでかつ 2かい",
+        "goal": 2,
+        "progress": 2,
+        "reward": 4,
+        "rewardType": "gems",
         "claimed": true
       },
       {
-        "id": "stage",
-        "name": "ステージをクリア 3かい",
-        "goal": 3,
-        "progress": 3,
-        "reward": 263,
-        "rewardType": "coins",
+        "id": "farm",
+        "name": "のうじょうからえさをうけとる 1かい",
+        "goal": 1,
+        "progress": 1,
+        "reward": 70,
+        "rewardType": "food",
         "claimed": true
       },
       {
         "id": "trinket",
-        "name": "トリンケットを入手 3こ",
-        "goal": 3,
-        "progress": 2,
-        "reward": 8,
+        "name": "トリンケットを入手 1こ",
+        "goal": 1,
+        "progress": 1,
+        "reward": 5,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
@@ -1019,7 +1098,7 @@
       ]
     },
     "iruDragon2027": {
-      "claimed": false
+      "claimed": true
     },
     "ivikkeArena": {
       "sacrificeLog": [],
