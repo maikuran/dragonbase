@@ -4,16 +4,16 @@
   "format": "DBSAVE",
   "player": {
     "level": 45,
-    "xp": 4119,
-    "coins": 21,
+    "xp": 4125,
+    "coins": 3279,
     "gems": 0,
-    "food": 21,
+    "food": 27,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 3,
-    "arenaEnergyAt": 1798861122840,
-    "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798860985173,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798889922840,
+    "expeditionEnergy": 5,
+    "expeditionEnergyAt": 1798889785173,
     "trophies": 3154,
     "giftedLevels": [
       2,
@@ -377,7 +377,7 @@
     {
       "id": "dragon-70",
       "level": 27,
-      "xp": 979,
+      "xp": 1029,
       "skills": [
         "light",
         "ancient"
@@ -883,7 +883,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "water"
+      ],
+      "sigils": [],
+      "sigil": null
     }
   ],
   "inventory": {
@@ -948,13 +958,13 @@
       }
     },
     "farm": 18,
-    "farmAt": 1798861214792,
-    "coinAt": 1798861154795,
-    "coinFraction": 0.26570719999619463,
+    "farmAt": 1798890007798,
+    "coinAt": 1798889992727,
+    "coinFraction": 0.9520231999963471,
     "farmStored": 480,
     "gemMine": 3,
     "tree": 6,
-    "treeAt": 1798859356205,
+    "treeAt": 1798880956205,
     "mineAt": 1798841356205
   },
   "progress": {
