@@ -27,32 +27,8 @@
       ]
     },
     {
-      "id": "dragon-02",
-      "level": 13,
-      "skills": {
-        "water": 1
-      },
-      "skillElements": [
-        "water"
-      ],
-      "sigil": {
-        "type": "resonance",
-        "rank": "Common"
-      },
-      "sigils": [
-        {
-          "type": "resonance",
-          "rank": "Common"
-        },
-        {
-          "type": "resonance",
-          "rank": "Common"
-        }
-      ]
-    },
-    {
       "id": "dragon-71",
-      "level": 6,
+      "level": 10,
       "skills": {},
       "skillElements": [
         "ancient",
@@ -60,7 +36,16 @@
         "thunder"
       ],
       "sigils": []
+    },
+    {
+      "id": "dragon-59",
+      "level": 10,
+      "skills": {},
+      "skillElements": [
+        "ancient"
+      ],
+      "sigils": []
     }
   ],
-  "updatedAt": "2027-01-02T08:11:22.662Z"
+  "updatedAt": "2027-01-02T08:15:16.785Z"
 }
