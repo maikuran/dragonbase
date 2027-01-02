@@ -1,0 +1,52 @@
+{
+  "name": "☆ステラ・ルー☆",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-02",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "water"
+      ],
+      "sigil": null,
+      "sigils": []
+    },
+    {
+      "id": "dragon-71",
+      "level": 6,
+      "skills": {
+        "thunder": 1
+      },
+      "skillElements": [
+        "ancient",
+        "wind",
+        "thunder"
+      ],
+      "sigil": {
+        "type": "royal",
+        "rank": "Hyper"
+      },
+      "sigils": [
+        {
+          "type": "royal",
+          "rank": "Hyper"
+        },
+        {
+          "type": "fortune",
+          "rank": "Normal"
+        }
+      ]
+    },
+    {
+      "id": "dragon-59",
+      "level": 5,
+      "skills": {},
+      "skillElements": [
+        "ancient"
+      ],
+      "sigils": []
+    }
+  ],
+  "updatedAt": "2027-01-02T05:17:07.297Z"
+}
