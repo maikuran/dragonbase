@@ -1,6 +1,6 @@
 {
   "name": "☆ステラ・ルー☆",
-  "trophies": 0,
+  "trophies": 65,
   "team": [
     {
       "id": "dragon-01",
@@ -16,7 +16,7 @@
     },
     {
       "id": "dragon-71",
-      "level": 7,
+      "level": 10,
       "skills": {
         "thunder": 1
       },
@@ -63,5 +63,5 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-02T05:21:36.182Z"
+  "updatedAt": "2027-01-02T21:21:40.203Z"
 }
