@@ -1,6 +1,6 @@
 {
   "name": "おにぃにまるまる",
-  "trophies": 8,
+  "trophies": 16,
   "team": [
     {
       "id": "dragon-01",
@@ -46,5 +46,5 @@
       "sigils": []
     }
   ],
-  "updatedAt": "2027-01-02T05:10:26.412Z"
+  "updatedAt": "2027-01-02T05:10:43.686Z"
 }
