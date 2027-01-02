@@ -1,11 +1,13 @@
 {
   "name": "☆ステラ・ルー☆",
-  "trophies": 50,
+  "trophies": 65,
   "team": [
     {
       "id": "dragon-01",
       "level": 6,
-      "skills": {},
+      "skills": {
+        "fire": 1
+      },
       "skillElements": [
         "fire"
       ],
@@ -48,5 +50,5 @@
       "sigils": []
     }
   ],
-  "updatedAt": "2027-01-02T05:19:16.760Z"
+  "updatedAt": "2027-01-02T05:19:33.815Z"
 }
