@@ -1,6 +1,6 @@
 {
   "name": "リーナさま",
-  "trophies": 1394,
+  "trophies": 1402,
   "team": [
     {
       "id": "dragon-61",
@@ -31,26 +31,6 @@
       ]
     },
     {
-      "id": "dragon-65",
-      "level": 20,
-      "skills": {
-        "fire": 1
-      },
-      "skillElements": [
-        "fire"
-      ],
-      "sigil": {
-        "type": "berserk",
-        "rank": "Common"
-      },
-      "sigils": [
-        {
-          "type": "berserk",
-          "rank": "Common"
-        }
-      ]
-    },
-    {
       "id": "dragon-70",
       "level": 20,
       "skills": {
@@ -75,7 +55,29 @@
           "rank": "Common"
         }
       ]
+    },
+    {
+      "id": "dragon-71",
+      "level": 20,
+      "skills": {
+        "ancient": 1
+      },
+      "skillElements": [
+        "ancient",
+        "wind",
+        "thunder"
+      ],
+      "sigil": {
+        "type": "berserk",
+        "rank": "Normal"
+      },
+      "sigils": [
+        {
+          "type": "berserk",
+          "rank": "Normal"
+        }
+      ]
     }
   ],
-  "updatedAt": "2027-01-02T03:52:06.026Z"
+  "updatedAt": "2027-01-02T03:52:17.090Z"
 }
