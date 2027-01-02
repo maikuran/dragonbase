@@ -1,10 +1,10 @@
 {
   "name": "おにぃにまるまる",
-  "trophies": 110,
+  "trophies": 124,
   "team": [
     {
       "id": "dragon-01",
-      "level": 7,
+      "level": 8,
       "skills": {
         "fire": 1
       },
@@ -52,5 +52,5 @@
       "sigils": []
     }
   ],
-  "updatedAt": "2027-01-02T07:57:14.833Z"
+  "updatedAt": "2027-01-02T07:57:26.452Z"
 }
