@@ -9,3 +9,5 @@ https://incredible-baklava-ca9e07.netlify.app/
 はちごん
 https://royal-queen-4e8f.kakusekai4002.workers.dev/
 https://proud-tooth-4ee4.kakusekai4002.workers.dev
+
+https://three.kakusekai4002.workers.dev
