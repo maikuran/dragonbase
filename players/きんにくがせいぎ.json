@@ -1,6 +1,6 @@
 {
   "name": "きんにくがせいぎ",
-  "trophies": 370,
+  "trophies": 571,
   "team": [
     {
       "id": "dragon-01",
@@ -51,17 +51,16 @@
       ]
     },
     {
-      "id": "dragon-06",
-      "level": 13,
-      "skills": {
-        "dark": 1
-      },
+      "id": "dragon-71",
+      "level": 6,
+      "skills": {},
       "skillElements": [
-        "dark"
+        "ancient",
+        "wind",
+        "thunder"
       ],
-      "sigil": null,
       "sigils": []
     }
   ],
-  "updatedAt": "2026-12-30T23:58:30.736Z"
+  "updatedAt": "2027-01-02T08:09:56.271Z"
 }
