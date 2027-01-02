@@ -1,10 +1,10 @@
 {
   "name": "おにぃにまるまる",
-  "trophies": 16,
+  "trophies": 29,
   "team": [
     {
       "id": "dragon-01",
-      "level": 4,
+      "level": 6,
       "skills": {},
       "skillElements": [
         "fire"
@@ -14,8 +14,10 @@
     },
     {
       "id": "dragon-71",
-      "level": 7,
-      "skills": {},
+      "level": 8,
+      "skills": {
+        "ancient": 1
+      },
       "skillElements": [
         "ancient",
         "wind",
@@ -38,7 +40,7 @@
     },
     {
       "id": "dragon-59",
-      "level": 5,
+      "level": 8,
       "skills": {},
       "skillElements": [
         "ancient"
@@ -46,5 +48,5 @@
       "sigils": []
     }
   ],
-  "updatedAt": "2027-01-02T05:10:43.686Z"
+  "updatedAt": "2027-01-02T05:12:13.337Z"
 }
