@@ -1,17 +1,17 @@
 {
   "player": {
     "level": 8,
-    "xp": 39,
-    "coins": 17,
+    "xp": 433,
+    "coins": 86,
     "gems": 9,
     "food": 4,
     "energy": 5,
     "energyAt": 1798866282802,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798876211100,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798876569564,
     "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798876454925,
-    "trophies": 55,
+    "trophies": 124,
     "giftedLevels": [
       2,
       3,
@@ -26,6 +26,22 @@
     "eggs": [],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -110,18 +126,18 @@
         "level": 1
       }
     },
-    "farm": 3,
-    "farmAt": 1798876544850,
-    "coinAt": 1798876499876,
-    "coinFraction": 0.4369394999999443,
-    "farmStored": 0.1138733333333326,
+    "farm": 4,
+    "farmAt": 1798876679850,
+    "coinAt": 1798876634986,
+    "coinFraction": 0.3744680999999437,
+    "farmStored": 0.4971244444444437,
     "gemMine": 2,
     "tree": 0,
     "mineAt": 1798866784412
   },
   "progress": {
-    "wins": 15,
-    "battles": 15,
+    "wins": 20,
+    "battles": 20,
     "stageUnlocked": 11,
     "stageCleared": [
       1,
@@ -158,8 +174,8 @@
     "seasonChecking": false,
     "ancientGift": true,
     "reward": "ウペリドラゴン",
-    "trophies": 55,
-    "updatedAt": 1798866769316
+    "trophies": 110,
+    "updatedAt": 1798876637898
   },
   "quests": {
     "day": "2027-01-02",
@@ -214,10 +230,14 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 7,
-      "xp": 188,
-      "skills": [],
-      "skillLevels": {},
+      "level": 8,
+      "xp": 38,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -263,7 +283,7 @@
     {
       "id": "dragon-71",
       "level": 11,
-      "xp": 10,
+      "xp": 495,
       "skills": [
         "ancient",
         "thunder"
@@ -306,8 +326,8 @@
     },
     {
       "id": "dragon-59",
-      "level": 9,
-      "xp": 331,
+      "level": 10,
+      "xp": 64,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -453,11 +473,5 @@
   "game": "Dragon Battle",
   "version": "1.3",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-01",
-    "element": "fire",
-    "level": 1,
-    "end": 1798876588384,
-    "cost": 82
-  }
+  "academyJob": null
 }
