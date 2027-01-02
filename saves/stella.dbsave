@@ -1,30 +1,38 @@
 {
   "player": {
-    "level": 3,
-    "xp": 195,
-    "coins": 693,
-    "gems": 5,
-    "food": 6,
+    "level": 6,
+    "xp": 68,
+    "coins": 82,
+    "gems": 11,
+    "food": 3,
     "energy": 5,
     "energyAt": 1798866826412,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798866826412,
-    "expeditionEnergy": 3,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798867100819,
+    "expeditionEnergy": 0,
     "expeditionEnergyAt": 1798866897407,
-    "trophies": 0,
+    "trophies": 65,
     "giftedLevels": [
       2,
-      3
+      3,
+      4,
+      5,
+      6
     ]
   },
   "inventory": {
     "eggs": [],
-    "potions": 3,
-    "trinkets": [],
-    "sigilTrinkets": 3,
+    "potions": 0,
+    "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      }
+    ],
+    "sigilTrinkets": 1,
     "sigils": {
-      "Common": 5,
-      "Normal": 1,
+      "Common": 4,
+      "Normal": 0,
       "Hyper": 0,
       "Super": 0,
       "Extreme": 0
@@ -34,10 +42,10 @@
       "guardian": 0,
       "vitality": 2,
       "swift": 0,
-      "elemental": 1,
+      "elemental": 0,
       "berserk": 0,
       "fortune": 0,
-      "recovery": 1,
+      "recovery": 0,
       "piercing": 0,
       "resonance": 1,
       "fortress": 0,
@@ -59,27 +67,30 @@
     }
   },
   "island": {
-    "habitat": 2,
+    "habitat": 5,
     "training": 1,
     "market": 1,
     "academy": 1,
     "temples": {},
-    "farm": 2,
-    "farmAt": 1798866991494,
-    "coinAt": 1798866946495,
-    "coinFraction": 0.17938399999999977,
-    "farmStored": 0.35013722222222216,
+    "farm": 5,
+    "farmAt": 1798867291494,
+    "coinAt": 1798867276495,
+    "coinFraction": 0.958524299999999,
+    "farmStored": 0.36679722222222205,
     "gemMine": 1,
     "tree": 0,
     "mineAt": 1798866867622
   },
   "progress": {
-    "wins": 2,
-    "battles": 2,
-    "stageUnlocked": 3,
+    "wins": 10,
+    "battles": 10,
+    "stageUnlocked": 6,
     "stageCleared": [
       1,
-      2
+      2,
+      3,
+      4,
+      5
     ],
     "claimed": {}
   },
@@ -96,13 +107,16 @@
   "arena": {
     "team": [
       "dragon-01",
-      "dragon-02"
+      "dragon-71",
+      "dragon-59"
     ],
-    "name": "プレイヤー",
+    "name": "☆ステラ・ルー☆",
     "seasonSettled": true,
     "seasonChecking": false,
     "ancientGift": true,
-    "reward": "ウペリドラゴン"
+    "reward": "ウペリドラゴン",
+    "trophies": 65,
+    "updatedAt": 1798867181378
   },
   "quests": {
     "day": "2027-01-02",
@@ -111,10 +125,10 @@
         "id": "battle",
         "name": "バトルにかつ 6かい",
         "goal": 6,
-        "progress": 2,
+        "progress": 6,
         "reward": 333,
         "rewardType": "coins",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "feed",
@@ -138,29 +152,33 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる 1かい",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 25,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "arena",
         "name": "アリーナでかつ 3かい",
         "goal": 3,
-        "progress": 0,
+        "progress": 3,
         "reward": 6,
         "rewardType": "gems",
-        "claimed": false
+        "claimed": true
       }
     ]
   },
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 5,
-      "xp": 97,
-      "skills": [],
-      "skillLevels": {},
+      "level": 6,
+      "xp": 172,
+      "skills": [
+        "fire"
+      ],
+      "skillLevels": {
+        "fire": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -182,7 +200,7 @@
     {
       "id": "dragon-02",
       "level": 1,
-      "xp": 0,
+      "xp": 40,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -205,10 +223,14 @@
     },
     {
       "id": "dragon-71",
-      "level": 6,
-      "xp": 6,
-      "skills": [],
-      "skillLevels": {},
+      "level": 7,
+      "xp": 288,
+      "skills": [
+        "thunder"
+      ],
+      "skillLevels": {
+        "thunder": 1
+      },
       "masteries": {},
       "trinkets": [],
       "owned": true,
@@ -233,13 +255,27 @@
     },
     {
       "id": "dragon-59",
-      "level": 5,
-      "xp": 97,
+      "level": 9,
+      "xp": 351,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "sigils": [
+        {
+          "type": "elemental",
+          "rank": "Normal"
+        },
+        {
+          "type": "recovery",
+          "rank": "Common"
+        }
+      ],
+      "sigil": {
+        "type": "elemental",
+        "rank": "Normal"
+      }
     },
     {
       "id": "dragon-03",
@@ -260,6 +296,36 @@
       "masteries": {},
       "trinkets": [],
       "owned": true
+    },
+    {
+      "id": "dragon-06",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-08",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-11",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "stageTeam": [
@@ -270,11 +336,5 @@
   "game": "Dragon Battle",
   "version": "1.3",
   "format": "DBSAVE",
-  "academyJob": {
-    "dragon": "dragon-71",
-    "element": "thunder",
-    "level": 1,
-    "end": 1798867014624,
-    "cost": 86
-  }
+  "academyJob": null
 }
