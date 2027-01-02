@@ -3,18 +3,18 @@
   "version": "1.3",
   "format": "DBSAVE",
   "player": {
-    "level": 47,
-    "xp": 133,
-    "coins": 76,
+    "level": 48,
+    "xp": 1184,
+    "coins": 77,
     "gems": 1,
-    "food": 16,
+    "food": 13,
     "energy": 5,
     "energyAt": 1797977529073,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798859962947,
+    "arenaEnergyAt": 1798875816154,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798860053421,
-    "trophies": 3204,
+    "expeditionEnergyAt": 1798875743448,
+    "trophies": 3256,
     "giftedLevels": [
       2,
       3,
@@ -61,7 +61,8 @@
       44,
       45,
       46,
-      47
+      47,
+      48
     ]
   },
   "dragons": [
@@ -364,7 +365,7 @@
       "owned": true,
       "trinketEnhancements": {
         "hp": 7,
-        "attack": 3,
+        "attack": 4,
         "defense": 1
       },
       "elements": [
@@ -612,8 +613,8 @@
     },
     {
       "id": "dragon-65",
-      "level": 23,
-      "xp": 1007,
+      "level": 25,
+      "xp": 722,
       "skills": [
         "fire"
       ],
@@ -923,7 +924,19 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient",
+        "wind",
+        "thunder"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-59",
@@ -933,7 +946,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-60",
@@ -943,7 +966,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-35",
@@ -953,7 +986,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-37",
@@ -963,10 +1006,40 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-38",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-41",
       "level": 1,
       "xp": 0,
       "skills": [],
@@ -980,26 +1053,6 @@
     "eggs": [],
     "potions": 0,
     "trinkets": [
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
-      {
-        "name": "ちからのトリンケット",
-        "quality": "normal"
-      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -1029,8 +1082,8 @@
     }
   },
   "island": {
-    "habitat": 13,
-    "training": 7,
+    "habitat": 14,
+    "training": 8,
     "market": 5,
     "academy": 6,
     "temples": {
@@ -1047,19 +1100,19 @@
         "level": 1
       }
     },
-    "farm": 16,
-    "farmAt": 1798860132099,
-    "coinAt": 1798860132099,
-    "coinFraction": 0.11823789999229106,
-    "farmStored": 2.022408888888889,
+    "farm": 18,
+    "farmAt": 1798875927057,
+    "coinAt": 1798875912058,
+    "coinFraction": 0.562720999992047,
+    "farmStored": 1.0286866666666992,
     "gemMine": 3,
     "tree": 3,
-    "treeAt": 1798852607736,
+    "treeAt": 1798874207736,
     "mineAt": 1798813007736
   },
   "progress": {
-    "wins": 257,
-    "battles": 264,
+    "wins": 267,
+    "battles": 274,
     "stageUnlocked": 79,
     "stageCleared": [
       1,
@@ -1161,8 +1214,8 @@
     ],
     "name": "Seiren",
     "seasonSettled": true,
-    "trophies": 3193,
-    "updatedAt": 1798859994560,
+    "trophies": 3244,
+    "updatedAt": 1798875863295,
     "seasonChecking": false,
     "ancientGift": true,
     "reward": "ウペリドラゴン",
