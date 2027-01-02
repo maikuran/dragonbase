@@ -1,0 +1,37 @@
+{
+  "name": "おにぃにまるまる",
+  "trophies": 0,
+  "team": [
+    {
+      "id": "dragon-01",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "fire"
+      ],
+      "sigil": null,
+      "sigils": []
+    },
+    {
+      "id": "dragon-71",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "ancient",
+        "wind",
+        "thunder"
+      ],
+      "sigils": []
+    },
+    {
+      "id": "dragon-59",
+      "level": 1,
+      "skills": {},
+      "skillElements": [
+        "ancient"
+      ],
+      "sigils": []
+    }
+  ],
+  "updatedAt": "2027-01-02T05:06:01.856Z"
+}
