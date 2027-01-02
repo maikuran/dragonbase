@@ -1,6 +1,6 @@
 {
   "name": "かにちゃんさま",
-  "trophies": 2693,
+  "trophies": 2834,
   "team": [
     {
       "id": "dragon-61",
@@ -56,10 +56,11 @@
     },
     {
       "id": "dragon-71",
-      "level": 18,
+      "level": 20,
       "skills": {
         "ancient": 1,
-        "wind": 1
+        "wind": 1,
+        "thunder": 1
       },
       "skillElements": [
         "ancient",
@@ -82,5 +83,5 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-02T07:47:55.472Z"
+  "updatedAt": "2027-01-02T07:53:48.979Z"
 }
