@@ -1,29 +1,39 @@
 {
   "player": {
-    "level": 6,
-    "xp": 44,
-    "coins": 9,
+    "level": 8,
+    "xp": 39,
+    "coins": 17,
     "gems": 9,
-    "food": 0,
+    "food": 4,
     "energy": 5,
     "energyAt": 1798866282802,
-    "arenaEnergy": 0,
-    "arenaEnergyAt": 1798866611100,
+    "arenaEnergy": 5,
+    "arenaEnergyAt": 1798876211100,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798866536875,
+    "expeditionEnergyAt": 1798876454925,
     "trophies": 55,
     "giftedLevels": [
       2,
       3,
       4,
       5,
-      6
+      6,
+      7,
+      8
     ]
   },
   "inventory": {
     "eggs": [],
-    "potions": 1,
+    "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -91,30 +101,39 @@
     }
   },
   "island": {
-    "habitat": 5,
+    "habitat": 6,
     "training": 2,
     "market": 2,
     "academy": 1,
-    "temples": {},
+    "temples": {
+      "wind": {
+        "level": 1
+      }
+    },
     "farm": 3,
-    "farmAt": 1798866792899,
-    "coinAt": 1798866732903,
-    "coinFraction": 0.20625870000000024,
-    "farmStored": 1.0251205555555554,
+    "farmAt": 1798876544850,
+    "coinAt": 1798876499876,
+    "coinFraction": 0.4369394999999443,
+    "farmStored": 0.1138733333333326,
     "gemMine": 2,
     "tree": 0,
     "mineAt": 1798866784412
   },
   "progress": {
-    "wins": 10,
-    "battles": 10,
-    "stageUnlocked": 6,
+    "wins": 15,
+    "battles": 15,
+    "stageUnlocked": 11,
     "stageCleared": [
       1,
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
     ],
     "claimed": {}
   },
@@ -195,8 +214,8 @@
   "dragons": [
     {
       "id": "dragon-01",
-      "level": 6,
-      "xp": 162,
+      "level": 7,
+      "xp": 188,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -243,13 +262,15 @@
     },
     {
       "id": "dragon-71",
-      "level": 8,
-      "xp": 123,
+      "level": 11,
+      "xp": 10,
       "skills": [
-        "ancient"
+        "ancient",
+        "thunder"
       ],
       "skillLevels": {
-        "ancient": 1
+        "ancient": 1,
+        "thunder": 1
       },
       "masteries": {},
       "trinkets": [],
@@ -271,17 +292,37 @@
       "petting": {
         "date": "2027-01-02",
         "count": 2
-      }
+      },
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient",
+        "wind",
+        "thunder"
+      ]
     },
     {
       "id": "dragon-59",
       "level": 9,
-      "xp": 11,
+      "xp": 331,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ancient"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-03",
@@ -291,7 +332,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-05",
@@ -301,7 +352,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "light"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-06",
@@ -311,7 +372,17 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "dark"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-08",
@@ -321,10 +392,50 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
-      "owned": true
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "ice"
+      ],
+      "sigils": [],
+      "sigil": null
     },
     {
       "id": "dragon-11",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-13",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-14",
       "level": 1,
       "xp": 0,
       "skills": [],
@@ -343,10 +454,10 @@
   "version": "1.3",
   "format": "DBSAVE",
   "academyJob": {
-    "dragon": "dragon-71",
-    "element": "thunder",
+    "dragon": "dragon-01",
+    "element": "fire",
     "level": 1,
-    "end": 1798866798012,
-    "cost": 90
+    "end": 1798876588384,
+    "cost": 82
   }
 }
