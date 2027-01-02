@@ -42,13 +42,26 @@
     },
     {
       "id": "dragon-59",
-      "level": 8,
+      "level": 9,
       "skills": {},
       "skillElements": [
         "ancient"
       ],
-      "sigils": []
+      "sigil": {
+        "type": "elemental",
+        "rank": "Normal"
+      },
+      "sigils": [
+        {
+          "type": "elemental",
+          "rank": "Normal"
+        },
+        {
+          "type": "recovery",
+          "rank": "Common"
+        }
+      ]
     }
   ],
-  "updatedAt": "2027-01-02T05:19:33.815Z"
+  "updatedAt": "2027-01-02T05:21:36.182Z"
 }
