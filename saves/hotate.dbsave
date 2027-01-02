@@ -1,17 +1,17 @@
 {
   "player": {
-    "level": 31,
-    "xp": 373,
-    "coins": 11,
-    "gems": 2,
-    "food": 7,
+    "level": 32,
+    "xp": 1711,
+    "coins": 99,
+    "gems": 11,
+    "food": 15,
     "energy": 5,
     "energyAt": 1798108260777,
     "arenaEnergy": 0,
-    "arenaEnergyAt": 1798668900789,
+    "arenaEnergyAt": 1798860381354,
     "expeditionEnergy": 0,
-    "expeditionEnergyAt": 1798668817235,
-    "trophies": 1605,
+    "expeditionEnergyAt": 1798860270562,
+    "trophies": 1649,
     "giftedLevels": [
       2,
       3,
@@ -42,13 +42,26 @@
       28,
       29,
       30,
-      31
+      31,
+      32
     ]
   },
   "inventory": {
     "eggs": [],
     "potions": 0,
     "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
       {
         "name": "ちからのトリンケット",
         "quality": "normal"
@@ -105,7 +118,7 @@
       ]
     },
     "iruDragon2027": {
-      "claimed": false
+      "claimed": true
     },
     "ivikkeArena": {
       "sacrificeLog": [],
@@ -129,18 +142,18 @@
         "level": 2
       }
     },
-    "farm": 10,
-    "farmAt": 1798669001824,
-    "coinAt": 1798669001825,
-    "coinFraction": 0.5441546999966427,
-    "farmStored": 0.07385333333333333,
-    "gemMine": 8,
+    "farm": 14,
+    "farmAt": 1798860449881,
+    "coinAt": 1798860449881,
+    "coinFraction": 0.4679431999965953,
+    "farmStored": 0.9457,
+    "gemMine": 3,
     "tree": 1,
-    "mineAt": 1798655521860
+    "mineAt": 1798828321860
   },
   "progress": {
-    "wins": 139,
-    "battles": 140,
+    "wins": 149,
+    "battles": 150,
     "stageUnlocked": 49,
     "stageCleared": [
       1,
@@ -211,38 +224,41 @@
       "dragon-70"
     ],
     "name": "うるるんほたて",
-    "seasonSettled": false,
-    "trophies": 1594,
-    "updatedAt": 1798668930024
+    "seasonSettled": true,
+    "trophies": 1649,
+    "updatedAt": 1798860427305,
+    "seasonChecking": false,
+    "ancientGift": true,
+    "reward": "ウペリドラゴン"
   },
   "quests": {
-    "day": "2026-12-31",
+    "day": "2027-01-02",
     "items": [
       {
-        "id": "stage",
-        "name": "ステージをクリア 4かい",
-        "goal": 4,
-        "progress": 4,
-        "reward": 437,
-        "rewardType": "coins",
-        "claimed": true
-      },
-      {
         "id": "feed",
-        "name": "ドラゴンにえさをあげる 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 24,
+        "name": "ドラゴンにえさをあげる 3かい",
+        "goal": 3,
+        "progress": 3,
+        "reward": 32,
         "rewardType": "food",
         "claimed": true
       },
       {
-        "id": "arena",
-        "name": "アリーナでかつ 2かい",
-        "goal": 2,
-        "progress": 2,
-        "reward": 3,
-        "rewardType": "gems",
+        "id": "farm",
+        "name": "のうじょうからえさをうけとる 1かい",
+        "goal": 1,
+        "progress": 1,
+        "reward": 37,
+        "rewardType": "food",
+        "claimed": true
+      },
+      {
+        "id": "pet",
+        "name": "ドラゴンをなでる 3かい",
+        "goal": 3,
+        "progress": 3,
+        "reward": 37,
+        "rewardType": "food",
         "claimed": true
       },
       {
@@ -250,16 +266,16 @@
         "name": "トリンケットを入手 2こ",
         "goal": 2,
         "progress": 2,
-        "reward": 4,
+        "reward": 8,
         "rewardType": "gems",
         "claimed": true
       },
       {
-        "id": "battle",
-        "name": "バトルにかつ 2かい",
+        "id": "stage",
+        "name": "ステージをクリア 2かい",
         "goal": 2,
         "progress": 2,
-        "reward": 162,
+        "reward": 394,
         "rewardType": "coins",
         "claimed": true
       }
@@ -288,7 +304,7 @@
         "fire"
       ],
       "petting": {
-        "date": "2026-12-30",
+        "date": "2027-01-02",
         "count": 2
       },
       "sigil": {
@@ -320,7 +336,7 @@
         "water"
       ],
       "petting": {
-        "date": "2026-12-30",
+        "date": "2027-01-02",
         "count": 2
       },
       "sigils": [],
@@ -328,8 +344,8 @@
     },
     {
       "id": "dragon-61",
-      "level": 26,
-      "xp": 57,
+      "level": 28,
+      "xp": 79,
       "skills": [
         "ancient",
         "light"
@@ -352,7 +368,7 @@
         "light"
       ],
       "petting": {
-        "date": "2026-12-30",
+        "date": "2027-01-02",
         "count": 2
       },
       "sigil": {
@@ -372,8 +388,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 26,
-      "xp": 702,
+      "level": 27,
+      "xp": 75,
       "skills": [
         "ancient",
         "light"
@@ -661,6 +677,46 @@
       "skillLevels": {},
       "masteries": {},
       "trinkets": [],
+      "owned": true,
+      "trinketEnhancements": {
+        "hp": 0,
+        "attack": 0,
+        "defense": 0
+      },
+      "elements": [
+        "wind"
+      ],
+      "sigils": [],
+      "sigil": null
+    },
+    {
+      "id": "dragon-71",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-59",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-22",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
       "owned": true
     }
   ],
@@ -670,7 +726,7 @@
     "dragon-70"
   ],
   "game": "Dragon Battle",
-  "version": "1.2",
+  "version": "1.3",
   "format": "DBSAVE",
   "academyJob": null
 }
