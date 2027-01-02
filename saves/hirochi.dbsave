@@ -3,18 +3,18 @@
   "version": "1.3",
   "format": "DBSAVE",
   "player": {
-    "level": 45,
-    "xp": 4125,
-    "coins": 3279,
+    "level": 47,
+    "xp": 1152,
+    "coins": 62,
     "gems": 0,
-    "food": 27,
+    "food": 4,
     "energy": 5,
     "energyAt": 1798010541937,
-    "arenaEnergy": 5,
-    "arenaEnergyAt": 1798889922840,
-    "expeditionEnergy": 5,
-    "expeditionEnergyAt": 1798889785173,
-    "trophies": 3154,
+    "arenaEnergy": 0,
+    "arenaEnergyAt": 1798890014906,
+    "expeditionEnergy": 0,
+    "expeditionEnergyAt": 1798890100648,
+    "trophies": 3242,
     "giftedLevels": [
       2,
       3,
@@ -59,7 +59,9 @@
       42,
       43,
       44,
-      45
+      45,
+      46,
+      47
     ]
   },
   "dragons": [
@@ -89,7 +91,7 @@
         "defense": 0
       },
       "petting": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "count": 2
       },
       "sigils": [
@@ -125,7 +127,7 @@
         "defense": 0
       },
       "petting": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "count": 2
       },
       "sigils": [
@@ -157,7 +159,7 @@
         "rank": "Hyper"
       },
       "petting": {
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "count": 2
       },
       "sigils": [
@@ -208,8 +210,8 @@
     },
     {
       "id": "dragon-03",
-      "level": 1,
-      "xp": 0,
+      "level": 10,
+      "xp": 199,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -376,8 +378,8 @@
     },
     {
       "id": "dragon-70",
-      "level": 27,
-      "xp": 1029,
+      "level": 30,
+      "xp": 15,
       "skills": [
         "light",
         "ancient"
@@ -764,7 +766,7 @@
     {
       "id": "dragon-71",
       "level": 20,
-      "xp": 189,
+      "xp": 1237,
       "skills": [],
       "skillLevels": {},
       "masteries": {},
@@ -894,13 +896,42 @@
       ],
       "sigils": [],
       "sigil": null
+    },
+    {
+      "id": "dragon-35",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
+    },
+    {
+      "id": "dragon-37",
+      "level": 1,
+      "xp": 0,
+      "skills": [],
+      "skillLevels": {},
+      "masteries": {},
+      "trinkets": [],
+      "owned": true
     }
   ],
   "inventory": {
     "eggs": [],
     "potions": 0,
-    "trinkets": [],
-    "sigilTrinkets": 35,
+    "trinkets": [
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      },
+      {
+        "name": "ちからのトリンケット",
+        "quality": "normal"
+      }
+    ],
+    "sigilTrinkets": 40,
     "sigils": {
       "Common": 16,
       "Normal": 6,
@@ -926,7 +957,7 @@
   "island": {
     "habitat": 13,
     "training": 4,
-    "market": 5,
+    "market": 7,
     "academy": 6,
     "temples": {
       "ice": {
@@ -957,19 +988,19 @@
         "level": 1
       }
     },
-    "farm": 18,
-    "farmAt": 1798890007798,
-    "coinAt": 1798889992727,
-    "coinFraction": 0.9520231999963471,
-    "farmStored": 480,
+    "farm": 19,
+    "farmAt": 1798890157821,
+    "coinAt": 1798890127798,
+    "coinFraction": 0.6950077999963433,
+    "farmStored": 0.8859383333333333,
     "gemMine": 3,
     "tree": 6,
     "treeAt": 1798880956205,
     "mineAt": 1798841356205
   },
   "progress": {
-    "wins": 258,
-    "battles": 264,
+    "wins": 268,
+    "battles": 274,
     "stageUnlocked": 72,
     "stageCleared": [
       1,
@@ -1054,8 +1085,8 @@
     ],
     "name": "Hirochi",
     "seasonSettled": false,
-    "trophies": 3145,
-    "updatedAt": 1798861132171,
+    "trophies": 3242,
+    "updatedAt": 1798890056080,
     "seasonChecking": true,
     "ancientGift": true,
     "reward": "ウペリドラゴン"
@@ -1076,10 +1107,10 @@
         "id": "pet",
         "name": "ドラゴンをなでる 1かい",
         "goal": 1,
-        "progress": 0,
+        "progress": 1,
         "reward": 47,
         "rewardType": "food",
-        "claimed": false
+        "claimed": true
       },
       {
         "id": "battle",
@@ -1094,7 +1125,7 @@
         "id": "farm",
         "name": "のうじょうからえさをうけとる 2かい",
         "goal": 2,
-        "progress": 0,
+        "progress": 1,
         "reward": 41,
         "rewardType": "food",
         "claimed": false
